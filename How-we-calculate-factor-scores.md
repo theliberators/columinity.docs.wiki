@@ -42,7 +42,7 @@ Sharp users have wondered why it is that the scores of the various core factors 
 
 You will find the correct result if you calculate the *median* of 72, 72, and 62. The reason for this is that we used medians to calculate the individual 
 
-
+b0983c9c-39f3-47df-9fd9-b807146e1256
 
 
 
