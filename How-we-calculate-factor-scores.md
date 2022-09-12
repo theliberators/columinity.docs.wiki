@@ -11,8 +11,7 @@ Below is a screenshot of one core factor - team effectiveness - and three of its
 
 ![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
 
-| Participant    | Team Effectiveness | Team Morale (mean of 2 questions) | Stakeholder Experience (mean of 3 questions) | Stakeholder Happiness (mean of 
- 3 questions) |
+| Participant    | Team Effectiveness | Team Morale | Stakeholder Experience | Stakeholder Happiness |
 |----------------|--------------------|-------------|------------------------|-----------------------|
 | TeamMember 1  | 77,3               | 68,5        |                        | 86,2                  |
 | TeamMember 2  | 77,7               | 74,7        |                        | 80,5                  |
