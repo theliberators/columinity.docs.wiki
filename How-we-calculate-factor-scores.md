@@ -25,7 +25,7 @@ If you look at the model under 'Insights', you may notice that the score for a c
 | Stakeholder 3 | 58,3               |             | 58,3                   |                       |
 | Stakeholder 4 | 66,7               |             | 66,7                   |                       |
 |                |                    |             |                        |                       |
-| **Median**         | 72,2               | 72,2        | 62,5                   | 72,2                  |
+| **Factor Score (Median)**         | **72,2**               | **72,2**        | **62,5**                   | **72,2**                  |
 
 
 
