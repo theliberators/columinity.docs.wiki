@@ -2,9 +2,11 @@
 
 ## How we calculate scores for core factors for individual teams
 
+Below is a screenshot of one core factor - team effectiveness - and three of its lower-order factors. How do we calculate these scores? First, we calculate the scores for the individual factors by taking all the questions that load on them. ''Team Morale'' has two questions
 
-
-
+1. Pull all the individual answers to all the individual questions that load on a factor
+2. Apply a bias correction to reduce social desirability bias
+3. For each participant, calculate their score on each factor by calculating the average of the individual questions
  
 
 ![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
@@ -27,6 +29,9 @@
 
 
 
+## Why is the score for a core factor not the mean of its lower-order factors?
+
+Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. Is this a bug?
 
 
 
