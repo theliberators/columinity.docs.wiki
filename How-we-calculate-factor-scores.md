@@ -33,16 +33,16 @@ With this approach, the result for the three lower-order factors and for the cor
 |----------------------------|---------------|---------------|
 | **Team Morale**            |               |               |
 | Mean (1-7 scale)           | 5.1           |               |
-| Normalized (1-100 scale)   | 68.5          |               |
+| Transformed (1-100 scale)   | 68.5          |               |
 | **Stakeholder Happiness**  |               |               |
 | Mean (1-7 scale)           | 6.2           |               |
-| Normalized (1-100 scale)   | 86.2          |               |
+| Transformed (1-100 scale)   | 86.2          |               |
 | **Stakeholders: Team Value**|               |               |
 | Mean (1-7 scale)           |               | 5.5           |
-| Normalized (1-100 scale)   |               | 75.0          |
+| Transformed (1-100 scale)   |               | 75.0          |
 | **Team Effectiveness**     |               |               |
 | Mean (1-7 scale)           | 5.6           | 5.5           |
-| Normalized (1-100 scale)   | 77.3          | 75.0          |
+| Transformed (1-100 scale)   | 77.3          | 75.0          |
 
 ## How we calculate scores for core factors for teams?
 In this section, we explain how we arrive at the team-level scores for the various factors in our model.
