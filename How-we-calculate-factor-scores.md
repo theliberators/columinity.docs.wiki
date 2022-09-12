@@ -1,3 +1,10 @@
+## How we calculate factor scores
+
+## How we calculate scores for core factors
+
+## How we calculate period scores
+
+
 ## Why core factors are not the average of the sub-factors
  
 If you look at the model under 'Insights', you may notice that the score for a core factor (e.g. team effectiveness) is not always the same as the average of its sub-factors (e.g. team morale, stakeholder satisfaction). This is not a mistake. It is the result of how we carefully weigh the scores to ensure that the scores of every participant weigh equally toward the total.
