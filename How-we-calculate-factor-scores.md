@@ -18,21 +18,18 @@ Below is a breakdown of scores for two participants of a team, one team member, 
 | Stakeholders: Team Value 1 |               | 6             |
 | Stakeholders: Team Value 2 |               | 5             |
 
-This table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions of the lower-order factors together. This grouping is not arbitrary, but we use Exploratory Factor Analysis (EFA), Confirmatory Factor Analysis (CFA) and Statistical Equation Modelling (SEM) to identify clusters of questions and factors in the data. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for all the technical details.
+This table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions of the lower-order factors together. Note that team members and stakeholders receive different questions, hence the empty cells.
 
+The grouping of questions into lower-order factors and a core factor is not arbitrary. We use Exploratory Factor Analysis (EFA), Confirmatory Factor Analysis (CFA), and Statistical Equation Modelling (SEM) to identify clusters of questions and factors in the data. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for all excruciating technical details.
 
-Team members and stakeholders get different questions, so they don't both have answers to all questions. 
-
-These are the squares in our model at the start of this page. 
-
-To arrive at the individual-level scores, we:
+So how we do we calculate the score for **Team Morale** for a member of your team? We:
 
 - Take all the answers that were given for questions that load on a factor
 - Perform a bias correction to adjust for social desirability (measured separately). We already applied this correction to the scores in the table above.
 - Calculate the mean average of the available answers
 - Transform the mean average from a 7-point Likert scale to a 100-point scale
 
-With this approach, the result for the three lower-order factors and for the core factor are:
+This approach is the same for all factors. For core factors, we simply take all questions associated with the lower-order factors. So **Team Effectiveness** is measured 3+3+2 = 8 questions. This results in the following scores:
 
 | *Factor**            | Team Member 1       | Stakeholder 1  |
 |----------------------------|---------------|---------------|
