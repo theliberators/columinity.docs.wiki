@@ -3,8 +3,9 @@ The Scrum Team Survey allows you to visualize how your teams are doing. We use a
 ## Underlying principles
 
 1. Present data on a scale that is meaningful to people (1-100 is easier than 1-7)
-2. Reduce bias in the results as much as possible
-3. Prefer robust statistics over very sensitive statistics to avoid leading teams on goose chases
+2. Reduce bias in the results as much as possible (e.g. social bias)
+3. Prefer robust statistics over very sensitive statistics to avoid leading teams on goose chases (e.g. median versus mean)
+4. Prefer statistics that include more data over less data (e.g. weighing of averages versus not weighing)
 
 ## Example model
 
@@ -124,7 +125,7 @@ You will find the correct result if you calculate the *median* of 72, 72, and 62
 
 ## How do we reduce bias from social desirability?
 
-A problem with self-reported questionnaires is that they are sensitive to bias. Some participants may be eager to "do well" on a survey, whereas others are overly optimistic or overly pessimistic. There is no perfect way to prevent this. But a well-known method in survey design is to include some questions in the survey that allow us to measure some of this bias and then control for it in our calculations. For this, we use 2 questions from the SDRS-5 scale for social desirability by Hays, Hayashi & Steward (1989).
+A problem with self-reported questionnaires is that they are sensitive to bias. Some participants may be eager to "do well" on a survey, whereas others are overly optimistic or overly pessimistic. There is no perfect way to prevent this. A well-known method in survey design is to include some questions in the survey that allow us to measure some of this bias and then control for it in our calculations. For this, we use 2 questions from the SDRS-5 scale for social desirability by Hays, Hayashi & Steward (1989).
 
 We use a "common-method factor" approach to control for social desirability. In practice, it means that we dampen the deviation of answers from the average based on how each participant scores on the factor **Social Desirability**. The more socially biased a participant is, the stronger we dampen the difference between the answer and the average. How strong this damping effect is varied by question, as some questions have shown to be more or less susceptible to social bias than others. The details of this are explained in [our research paper](https://arxiv.org/pdf/1801.06475.pdf). 
 
