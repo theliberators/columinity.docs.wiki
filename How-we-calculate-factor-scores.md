@@ -13,7 +13,7 @@ Below is a screenshot of one core factor - team effectiveness - and three of its
 
 | Participant    | Team Effectiveness | Team Morale | Stakeholder Experience | Stakeholder Happiness |
 |----------------|--------------------|-------------|------------------------|-----------------------|
-| Questions in scale  | 7 (all)               | 2        | 2                       | 3                  |
+| Questions in scale  | 7 (2+2+3)               | 2        | 2                       | 3                  |
 |                |                    |             |                        |                       |
 | TeamMember 1  | 77,3               | 68,5        |                        | 86,2                  |
 | TeamMember 2  | 77,7               | 74,7        |                        | 80,5                  |
