@@ -11,30 +11,21 @@ If you look at the model under 'Insights', you may notice that the score for a c
 
 ![image](https://user-images.githubusercontent.com/39433533/189667326-113ddac2-2be4-4dad-91f7-021fd65069b3.png)
 
-
-| Participant        | Team Effectiveness | Team Morale | Stakeholder Happiness | Stakeholder Experience
-|--------------|-------|------|------|-------|
-|  Team Member #1 | 63,7  | 63,5 | 63,8 |       |
-|  Team Member #2 | 79,7  | 78,5 | 80,8 |       |
-|  Team Member #3 | 69,0  | 74,2 | 64,0 |       |
-|  Team Member #4 | 83,2  | 96,8 | 69,5 |       |
-|  Team Member #5 | 77,3  | 74,2 | 80,7 |       |
-|  Team Member | 71,3  | 73,0 | 69,7 |       |
-|  Team Member | 71,8  | 79,7 | 64,0 |       |
-|  Team Member | 43,5  | 45,2 | 42,0 |       |
-|  Team Member | 74,3  | 74,2 | 75,3 |       |
-|  Team Member | 69,0  | 74,2 | 64,0 |       |
-|  Stakeholder | 75,0  |      |      | 75,0  |
-|  Stakeholder | 100,0 |      |      | 100,0 |
-|  Stakeholder | 66,7  |      |      | 66,7  |
-|  Stakeholder | 100,0 |      |      | 100,0 |
-
-
-
-
-
-
-
+| Participant    | Team Effectiveness | Team Morale | Stakeholder Experience | Stakeholder Happiness |
+|----------------|--------------------|-------------|------------------------|-----------------------|
+| TeamMember 1  | 77,3               | 68,5        |                        | 86,2                  |
+| TeamMember 2  | 77,7               | 74,7        |                        | 80,5                  |
+| TeamMember 3  | 75,0               | 83,3        |                        | 66,7                  |
+| TeamMember 4  | 75,0               | 77,8        |                        | 72,2                  |
+| TeamMember 5  | 66,5               | 69,2        |                        | 63,8                  |
+| TeamMember 6  | 63,7               | 63,5        |                        | 63,8                  |
+| TeamMember 7  | 72,2               | 72,2        |                        | 72,2                  |
+| Stakeholder 1 | 75,0               |             | 75,0                   |                       |
+| Stakeholder 2 | 50,0               |             | 50,0                   |                       |
+| Stakeholder 3 | 58,3               |             | 58,3                   |                       |
+| Stakeholder 4 | 66,7               |             | 66,7                   |                       |
+|                |                    |             |                        |                       |
+| *Median*         | 72,2               | 72,2        | 62,5                   | 72,2                  |
 
 
 
