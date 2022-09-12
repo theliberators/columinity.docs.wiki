@@ -2,6 +2,8 @@
  
 If you look at the model under 'Insights', you may notice that the score for a core factor (e.g. team effectiveness) is not always the same as the average of its sub-factors (e.g. team morale, stakeholder satisfaction). This is not a mistake. It is the result of how we carefully weigh the scores to ensure that the scores of every participant weigh equally toward the total.
 
+![image](https://user-images.githubusercontent.com/39433533/189667326-113ddac2-2be4-4dad-91f7-021fd65069b3.png)
+
 
 | Participant        | Team Effectiveness | Team Morale | Stakeholder Happiness | Stakeholder Experience
 |--------------|-------|------|------|-------|
