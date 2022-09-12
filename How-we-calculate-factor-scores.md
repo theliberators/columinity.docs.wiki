@@ -3,7 +3,7 @@
 
 
 | Participant        | Team Effectiveness | Team Morale | Stakeholder Happiness | Stakeholder Experience
-| ------------- |:-------------:| -----:|
+|--------------|-------|------|------|-------|
 |  Team Member | 63,7  | 63,5 | 63,8 |       |
 |  Team Member | 79,7  | 78,5 | 80,8 |       |
 |  Team Member | 69,0  | 74,2 | 64,0 |       |
