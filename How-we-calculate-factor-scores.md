@@ -78,17 +78,25 @@ We arrive at the team-level score for **Team Effectiveness** by:
 2. Calculating the median average
 3. Round to the nearest integer
 
-So this results in a score of 72 for **Team Effectiveness** for this team. And also 72 for **Team Morale**, 63 for **Stakeholder Happiness** and 72 for **Stakeholders: Team Value**. 
+So this results in a score of 72 for **Team Effectiveness** for this team. And also 72 for **Team Morale**, 63 for **Stakeholder Happiness**, and 72 for **Stakeholders: Team Value**. This matches the scores in the screenshot.
 
+## How do we calculate scores for multiple teams together?
 
+If you use the Team Dashboard that is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers?
 
-## Why is the score for a core factor not the mean of its lower-order factors?
+## Question: Why do we calculate team-level averages with medians?
+
+Why do we calculate the *median* and not the *mean* for the team-level average? The reason is that median averages are much less susceptible to extreme scores, especially for smaller groups of scores (~20). A mean-based average can dive down or soar up due to a single highly dissatisfied or satisfied participant, whereas a median remains more stable and requires more low or high scores to tilt more strongly up or down. 
+
+Note that this is the only area where we use *median averages*. We calculate 
+
+## Question: Why is the score for a core factor not the mean of its lower-order factors?
+
+A so
 
 Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug. 
 
 You will find the correct result if you calculate the *median* of 72, 72, and 62. The reason for this is that we used medians to calculate the individual 
-
-b0983c9c-39f3-47df-9fd9-b807146e1256
 
 
 
