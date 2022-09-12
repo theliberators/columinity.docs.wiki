@@ -29,23 +29,18 @@ To arrive at the individual-level scores, we:
 
 With this approach, the result for the three lower-order factors and for the core factor are:
 
-| **Team Morale**            |               |               |
+| *Factor**            | Team Member 1       | Stakeholder 1  |
 |----------------------------|---------------|---------------|
+| **Team Morale**            |               |               |
 | Mean (1-7 scale)           | 5.1           |               |
 | Transformed (1-100 scale)   | 68.5          |               |
-
 | **Stakeholder Happiness**  |               |               |
-|----------------------------|---------------|---------------|
 | Mean (1-7 scale)           | 6.2           |               |
 | Transformed (1-100 scale)   | 86.2          |               |
-
 | **Stakeholders: Team Value**|               |               |
-|----------------------------|---------------|---------------|
 | Mean (1-7 scale)           |               | 5.5           |
 | Transformed (1-100 scale)   |               | 75.0          |
-
 | **Team Effectiveness**     |               |               |
-|----------------------------|---------------|---------------|
 | Mean (1-7 scale)           | 5.6           | 5.5           |
 | Transformed (1-100 scale)   | 77.3          | 75.0          |
 
