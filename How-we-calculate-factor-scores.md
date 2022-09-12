@@ -108,7 +108,7 @@ The procedure is quite straightforward. We:
 2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
 3. Round to the nearest integer for readability
 
-Why do we use a *weighted* mean average, and not a regular one? We do this to create more robust results that are less sensitive to small (but strong) deviations. In unweighted averages, each value that is included in the calculation makes the same contribution. This means that a very small team (of 2 members) makes the same impact as a large team (of 12 members).
+Why do we use a *weighted* mean average, and not a regular one? We do this to create more robust results that are less sensitive to small (but strong) deviations. In unweighted averages, each value that is included in the calculation makes the same contribution. This means that a very small team (of 2 members) makes the same impact as a large team (of 12 members) on the overall result. But we feel this is unfair to individual participants, as the results of the 12 in the large team contribute less to the overall result than the 2 members in the small team. So we calculate a weighted mean average to control for this.
 
 ## What does the thickness of the arrows mean in the model?
 
