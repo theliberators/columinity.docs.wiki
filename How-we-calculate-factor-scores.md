@@ -2,14 +2,11 @@
 
 ## How we calculate scores for core factors for individual teams
 
-Below is a screenshot of one core factor - team effectiveness - and three of its lower-order factors. How do we calculate these scores? First, we calculate the scores for the individual factors by taking all the questions that load on them. ''Team Morale'' has two questions
-
-1. Pull all the individual answers to all the individual questions that load on a factor
-2. Apply a bias correction to reduce social desirability bias
-3. For each participant, calculate their score on each factor by calculating the mean of the individual questions
-4. 
+Below is a screenshot of one core factor - team effectiveness - and three of its lower-order factors. How do we calculate these scores?
 
 ![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
+
+The participant-level data behind these scores is shown in the table below:
 
 | Participant    | Team Effectiveness | Team Morale | Stakeholder Experience | Stakeholder Happiness |
 |----------------|--------------------|-------------|------------------------|-----------------------|
