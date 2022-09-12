@@ -1,5 +1,6 @@
 
 ![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
+Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see further down).
 
 The Scrum Team Survey is based on psychometric scales. Each scale consists of two or more questions that are designed to measure a concept. Examples of such concepts are **Team Morale**, **Team Effectiveness**, and so on.
 
@@ -48,10 +49,10 @@ We follow this approach for all lower-order factors. For the core factor **Team 
 
 We round the scores to the nearest integer for easier readability. So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Happiness** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
 
-## How we calculate scores for core factors for teams?
-In this section, we explain how we arrive at the team-level scores for the various factors in our model.
+## How do we calculate the scores per participant?
 
-Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see further down).
+So now that we have individual-level scores for the factors, we can aggregate this to the team level. Below is a table of individual-level scores from 7 team members and 4 stakeholders from our demo team.
+
 
 The participant-level data behind these scores is shown in the table below:
 
@@ -59,13 +60,13 @@ The participant-level data behind these scores is shown in the table below:
 |----------------|--------------------|-------------|------------------------|-----------------------|
 | Questions in scale  | 7 (2+2+3)               | 2        | 2                       | 3                  |
 |                |                    |             |                        |                       |
-| TeamMember 1  | 77,3               | 68,5        |                        | 86,2                  |
-| TeamMember 2  | 77,7               | 74,7        |                        | 80,5                  |
-| TeamMember 3  | 75,0               | 83,3        |                        | 66,7                  |
-| TeamMember 4  | 75,0               | 77,8        |                        | 72,2                  |
-| TeamMember 5  | 66,5               | 69,2        |                        | 63,8                  |
-| TeamMember 6  | 63,7               | 63,5        |                        | 63,8                  |
-| TeamMember 7  | 72,2               | 72,2        |                        | 72,2                  |
+| Team Member 1  | 77,3               | 68,5        |                        | 86,2                  |
+| Team Member 2  | 77,7               | 74,7        |                        | 80,5                  |
+| Team Member 3  | 75,0               | 83,3        |                        | 66,7                  |
+| Team Member 4  | 75,0               | 77,8        |                        | 72,2                  |
+| Team Member 5  | 66,5               | 69,2        |                        | 63,8                  |
+| Team Member 6  | 63,7               | 63,5        |                        | 63,8                  |
+| Team Member 7  | 72,2               | 72,2        |                        | 72,2                  |
 | Stakeholder 1 | 75,0               |             | 75,0                   |                       |
 | Stakeholder 2 | 50,0               |             | 50,0                   |                       |
 | Stakeholder 3 | 58,3               |             | 58,3                   |                       |
