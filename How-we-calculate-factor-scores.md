@@ -100,67 +100,14 @@ The procedure is quite straightforward. We:
 2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
 3. Round to the nearest integer for readability
 
-## Question: Why do we calculate team-level averages with medians?
+## What does the thickness of the arrows mean in the model?
 
-Why do we calculate the *median* and not the *mean* for the team-level average? The reason is that median averages are much less susceptible to extreme scores, especially for smaller groups of scores (~20). A mean-based average can dive down or soar up due to a single highly dissatisfied or satisfied participant, whereas a median remains more stable and requires more low or high scores to tilt more strongly up or down. 
 
-## Question: Why is the score for a core factor not the mean of its lower-order factors?
+
+## Why is the score for a core factor not the mean of its lower-order factors?
 
 Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug. 
 
-You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The break-down into lower-order factors still allows you to see those big differences, however. 
+You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The breakdown into lower-order factors still allows you to see those big differences, however. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## How we calculate period scores
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## See improvements? Let us know
