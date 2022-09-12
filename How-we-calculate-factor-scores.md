@@ -66,8 +66,6 @@ So now that we have individual-level scores for the factors, we can aggregate th
 
 | Participant    | Team Effectiveness | Team Morale | Stakeholders: Team Value | Stakeholder Happiness |
 |----------------|--------------------|-------------|------------------------|-----------------------|
-| Questions in scale  | 7 (2+2+3)               | 2        | 2                       | 3                  |
-|                |                    |             |                        |                       |
 | Team Member 1  | 77,3               | 68,5        |                        | 86,2                  |
 | Team Member 2  | 77,7               | 74,7        |                        | 80,5                  |
 | Team Member 3  | 75,0               | 83,3        |                        | 66,7                  |
