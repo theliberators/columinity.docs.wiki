@@ -25,15 +25,12 @@ The table shows the questions and results for three lower-order factors, **Team 
 | **Team Morale**            |               |               |
 | Mean (1-7 scale)           | 5.1           |               |
 | Normalized (1-100 scale)   | 68.5          |               |
-|                            |               |               |
 | **Stakeholder Happiness**  |               |               |
 | Mean (1-7 scale)           | 6.2           |               |
 | Normalized (1-100 scale)   | 86.2          |               |
-|                            |               |               |
 | **Stakeholders: Team Value**|               |               |
 | Mean (1-7 scale)           |               | 5.5           |
 | Normalized (1-100 scale)   |               | 75.0          |
-|                            |               |               |
 | **Team Effectiveness**     |               |               |
 | Mean (1-7 scale)           | 5.6           | 5.5           |
 | Normalized (1-100 scale)   | 77.3          | 75.0          |
