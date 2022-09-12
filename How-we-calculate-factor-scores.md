@@ -80,6 +80,8 @@ We arrive at the team-level score for **Team Effectiveness** by:
 
 So this results in a score of 72 for **Team Effectiveness** for this team. And also 72 for **Team Morale**, 63 for **Stakeholder Happiness**, and 72 for **Stakeholders: Team Value**. This matches the scores in the screenshot.
 
+Why do we calculate the *median* and not the *mean* for the team-level average? The reason is that median averages are much less susceptible to extreme scores, especially for smaller groups of scores (~20). A mean-based average can dive down or soar up due to a single highly dissatisfied or satisfied participant, whereas a median remains more stable and requires more low or high scores to tilt more strongly up or down. We felt that this was a particular risk for team-level scores, so we used *medians* here.
+
 ## How do we calculate scores for multiple teams together?
 
 If you use the Team Dashboard that is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers? Here are the scores for three teams on **Team Effectiveness**:
@@ -102,15 +104,11 @@ The procedure is quite straightforward. We:
 
 Why do we calculate the *median* and not the *mean* for the team-level average? The reason is that median averages are much less susceptible to extreme scores, especially for smaller groups of scores (~20). A mean-based average can dive down or soar up due to a single highly dissatisfied or satisfied participant, whereas a median remains more stable and requires more low or high scores to tilt more strongly up or down. 
 
-Note that this is the only area where we use *median averages*. We calculate 
-
 ## Question: Why is the score for a core factor not the mean of its lower-order factors?
-
-A so
 
 Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug. 
 
-You will find the correct result if you calculate the *median* of 72, 72, and 62. The reason for this is that we used medians to calculate the individual 
+You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The break-down into lower-order factors still allows you to see those big differences, however. 
 
 
 
