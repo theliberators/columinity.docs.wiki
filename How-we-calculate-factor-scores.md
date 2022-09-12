@@ -29,6 +29,7 @@ So how we do we calculate the score for **Team Morale** for a member of your tea
 - Perform a bias correction to adjust for social desirability (measured separately). We already applied this correction to the scores in the table above.
 - Calculate the mean average of the available answers
 - Transform the mean average from a 7-point Likert scale to a 100-point scale, with `((mean - 1) / 6) * 100`.
+- Round to the nearest integer for readability
 
 We follow this approach for all lower-order factors. For the core factor **Team Effectiveness**, we take all answers to all questions of the lower-order factors. So this is theoretically 8 for this core factor (3+3+2), but in practice 6 questions for team members and 2 questions for stakeholders. This approach results in the following outcomes:
 
@@ -47,16 +48,13 @@ We follow this approach for all lower-order factors. For the core factor **Team 
 | Mean (1-7 scale)           | 5.6           | 5.5           |
 | Transformed (1-100 scale)   | 77.3          | 75.0          |
 
-We round the scores to the nearest integer for easier readability. So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Happiness** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
+So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Happiness** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
 
 ## How do we calculate the scores per participant?
 
 So now that we have individual-level scores for the factors, we can aggregate this to the team level. Below is a table of individual-level scores from 7 team members and 4 stakeholders from our demo team.
 
-
-The participant-level data behind these scores is shown in the table below:
-
-| Participant    | Team Effectiveness | Team Morale | Stakeholder Experience | Stakeholder Happiness |
+| Participant    | Team Effectiveness | Team Morale | Stakeholders: Team Value | Stakeholder Happiness |
 |----------------|--------------------|-------------|------------------------|-----------------------|
 | Questions in scale  | 7 (2+2+3)               | 2        | 2                       | 3                  |
 |                |                    |             |                        |                       |
@@ -74,38 +72,13 @@ The participant-level data behind these scores is shown in the table below:
 |                |                    |             |                        |                       |
 | **Factor Score (Median)**         | **72,2**               | **72,2**        | **62,5**                   | **72,2**                  |
 
-This is a breakdown of the scores for two participants, Team Member 1 and Stakeholder 1:
-
-| Question                   | Team Member 1 | Stakeholder 1 |
-|----------------------------|---------------|---------------|
-| Team Morale 1              | 4.5           |               |
-| Team Morale 2              | 5.4           |               |
-| Team Morale 3              | 5.4           |               |
-| Stakeholder Happiness 1    | 5.5           |               |
-| Stakeholder Happiness 2    | 6.5           |               |
-| Stakeholder Happiness 3    | 6.5           |               |
-| Stakeholders: Team Value 1 |               | 6             |
-| Stakeholders: Team Value 2 |               | 5             |
-|                            |               |               |
-| Team Morale                |               |               |
-| Mean (1-7 scale)           | 5.1           |               |
-| Normalized (1-100 scale)   | 68.5          |               |
-|                            |               |               |
-| Stakeholder Happiness      |               |               |
-| Mean (1-7 scale)           | 6.2           |               |
-| Normalized (1-100 scale)   | 86.2          |               |
-|                            |               |               |
-| Stakeholders: Team Value   |               |               |
-| Mean (1-7 scale)           |               | 5.5           |
-| Normalized (1-100 scale)   |               | 75.0          |
-
-
 We arrive at the team-level score for **Team Effectiveness** by:
 
-1. Load all participants of a team for a particular measurement moment (or 'snapshot'). This includes team members, stakeholders, and supporters.
-2. For each participant:
-   1. Load all the answers to questions from the survey that load on the factors. For this example, team members answer 2 questions about **Team Morale** and 3 about **Stakeholder Happiness**. Stakeholders answer 2 questions about **Stakeholder Experience**. Because **Team Effectiveness** is a higher-order factor, we take all the answers to all questions of lower-order factors that were answered. So 2 for stakeholders and 5 for team members.
-   2. Calculate the mean for the lower-order factors and the higher-order factors.
+1. Taking all the individual-level scores for this core factor for each participant.
+2. Calculating the median average
+3. Round to the nearest integer
+
+So this results in a score of 72 for **Team Effectiveness** for this team. And also 72 for **Team Morale**, 63 for **Stakeholder Happiness** and 72 for **Stakeholders: Team Value**. 
 
 
 
