@@ -18,7 +18,17 @@ Below is a breakdown of scores for two participants of a team, one team member, 
 | Stakeholders: Team Value 1 |               | 6             |
 | Stakeholders: Team Value 2 |               | 5             |
 
-The table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. These are identifiable as the squares in the screenshot of our model at the start of this page. The core factor **Team Effectiveness** is not measured with separate questions, but is the aggregation of all questions for the lower-order factors. Thus, it is measured through 8 questions.
+The table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. These are the squares in our model at the start of this page. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions for the lower-order factors.
+
+To arrive at the individual-level scores, we:
+
+- Take all the answers that were given for questions that load on a factor
+- Perform a bias correction to adjust for social desirability (measured separately)
+- Calculate the mean average of the available answers
+- Transform the mean average from a 7-point Likert scale to a 100-point scale
+
+
+
 
 | Question                   | Team Member 1 | Stakeholder 1 |
 |----------------------------|---------------|---------------|
