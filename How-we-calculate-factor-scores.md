@@ -1,3 +1,13 @@
+The Scrum Team Survey allows you to visualize how your teams are doing. We use a lot of data from individual participants and aggregate it into snapshots, teams, and even entire organizations. There are a lot of statistics and rules involved in that process. And we don't want that to be a black box. So this page describes how the results come about.
+
+## Underlying principles
+
+1. Present data on a scale that is meaningful to people (1-100 is easier than 1-7)
+2. Reduce bias in the results as much as possible
+3. Prefer robust statistics over very sensitive statistics to avoid leading teams on goose chases
+
+## Example model
+
 Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see further down).
 
 <img src="https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png" alt="drawing" width="100%"/>
@@ -23,10 +33,10 @@ This table shows the questions and results for three lower-order factors, **Team
 
 The grouping of questions into lower-order factors and a core factor is not arbitrary. We use Exploratory Factor Analysis (EFA), Confirmatory Factor Analysis (CFA), and Statistical Equation Modelling (SEM) to identify clusters of questions and factors in the data. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for all excruciating technical details.
 
-So how we do we calculate the score for **Team Morale** for a member of your team? We:
+So how do we calculate the score for **Team Morale** for a member of your team? We:
 
 - Take all the answers that were given for questions that load on a factor
-- Perform a bias correction to adjust for social desirability (measured separately). We already applied this correction to the scores in the table above.
+- Perform a bias correction for social desirability (measured separately). We already applied this correction to the scores in the table above.
 - Calculate the mean average of the available answers
 - Transform the mean average from a 7-point Likert scale to a 100-point scale, with `((mean - 1) / 6) * 100`.
 - Round to the nearest integer for readability
@@ -111,6 +121,10 @@ Why is this helpful? We feel it offers evidence-based guidance on what is most l
 Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug. 
 
 You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The breakdown into lower-order factors still allows you to see those big differences, however. 
+
+## How do we reduce bias from social desirability?
+
+
 
 ## See improvements? Let us know
 
