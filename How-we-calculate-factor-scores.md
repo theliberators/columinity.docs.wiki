@@ -1,5 +1,5 @@
-# 1. Why are the scores of a core factor not the average of its sub-factors?
-
+## Why core factors are not the average of the sub-factors
+ 
 
 
 | Participant        | Team Effectiveness | Team Morale | Stakeholder Happiness | Stakeholder Experience
