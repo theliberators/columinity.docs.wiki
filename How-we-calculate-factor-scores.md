@@ -114,3 +114,4 @@ You will find the correct result if you calculate the *median* of 72, 72, and 62
 
 ## See improvements? Let us know
 
+All the statistics on this page are ultimately aimed at summarizing complex data into something more digestible. Although we follow statistical recommendations where they exist, there is a gray area where we are making judgment calls on what we feel is most valuable to you. So we are always curious to hear about ideas that you have, improvements that you see, or even mistakes in our approach. Let us know!
