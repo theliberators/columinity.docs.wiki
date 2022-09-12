@@ -1,11 +1,45 @@
-## How we calculate factor scores for teams?
+
+![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
+
+The Scrum Team Survey is based on psychometric scales. Each scale consists of two or more questions that are designed to measure a concept. Examples of such concepts are **Team Morale**, **Team Effectiveness**, and so on.
+
+## How do we calculate the scores per participant?
+
+Below is a breakdown of scores for two participants of a team, one team member, and one stakeholder. We will use this table to explain how we calculate scores for participants, which are then used to calculate team-level scores and even organization-level scores.
+
+| Question                   | Team Member 1 | Stakeholder 1 |
+|----------------------------|---------------|---------------|
+| Team Morale 1              | 4.5           |               |
+| Team Morale 2              | 5.4           |               |
+| Team Morale 3              | 5.4           |               |
+| Stakeholder Happiness 1    | 5.5           |               |
+| Stakeholder Happiness 2    | 6.5           |               |
+| Stakeholder Happiness 3    | 6.5           |               |
+| Stakeholders: Team Value 1 |               | 6             |
+| Stakeholders: Team Value 2 |               | 5             |
+|                            |               |               |
+| Team Morale                |               |               |
+| Mean (1-7 scale)           | 5.1           |               |
+| Normalized (1-100 scale)   | 68.5          |               |
+|                            |               |               |
+| Stakeholder Happiness      |               |               |
+| Mean (1-7 scale)           | 6.2           |               |
+| Normalized (1-100 scale)   | 86.2          |               |
+|                            |               |               |
+| Stakeholders: Team Value   |               |               |
+| Mean (1-7 scale)           |               | 5.5           |
+| Normalized (1-100 scale)   |               | 75.0          |
+|                            |               |               |
+| Stakeholders: Team Value   |               |               |
+| Mean (1-7 scale)           | 5.6           | 5.5           |
+| Normalized (1-100 scale)   | 77.3          | 75.0          |
+
+The table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. These are identifiable as the squares in the screenshot of our model at the start of this page. The core factor **Team Effectiveness** is not measured with separate questions, but is the aggregation of all questions for the lower-order factors. Thus, it is measured through 8 questions.
 
 ## How we calculate scores for core factors for teams?
 In this section, we explain how we arrive at the team-level scores for the various factors in our model.
 
 Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see further down).
-
-![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
 
 The participant-level data behind these scores is shown in the table below:
 
