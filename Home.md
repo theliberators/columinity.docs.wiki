@@ -1,5 +1,7 @@
+Welcome to our Wiki! We use this wiki for more in-depth discussions of the functioning and application of our tool.
+
 ![image](https://user-images.githubusercontent.com/39433533/189743909-1418db39-a8fa-45c4-9a06-03d34fe3cc7e.png)
 
-Welcome to our Wiki! We use this wiki for more in-depth discussions of the functioning and application of our tool.
+# Index
 
 - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
