@@ -27,7 +27,7 @@ So how we do we calculate the score for **Team Morale** for a member of your tea
 - Take all the answers that were given for questions that load on a factor
 - Perform a bias correction to adjust for social desirability (measured separately). We already applied this correction to the scores in the table above.
 - Calculate the mean average of the available answers
-- Transform the mean average from a 7-point Likert scale to a 100-point scale
+- Transform the mean average from a 7-point Likert scale to a 100-point scale, ((mean - 1) / 6) * 10.
 
 This approach is the same for all factors. For core factors, we simply take all questions associated with the lower-order factors. So **Team Effectiveness** is measured 3+3+2 = 8 questions. This results in the following scores:
 
