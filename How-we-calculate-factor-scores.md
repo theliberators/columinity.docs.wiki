@@ -1,15 +1,11 @@
 ## How we calculate factor scores
 
-## How we calculate scores for core factors
-
-## How we calculate period scores
+## How we calculate scores for core factors for individual teams
 
 
-## Why core factors are not the average of the sub-factors
+
+
  
-
-
-
 
 ![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
 
@@ -66,6 +62,9 @@
 
 
 
+
+
+## How we calculate period scores
 
 
 
