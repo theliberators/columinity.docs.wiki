@@ -102,7 +102,9 @@ The procedure is quite straightforward. We:
 
 ## What does the thickness of the arrows mean in the model?
 
+The thickness of the arrows represents the overall strength of the effects across most Scrum/Agile teams. So in the model, the effect of **Continuous Improvement** on **Stakeholder Concern** is much stronger than from **Team Autonomy** to **Responsiveness**. We derived these effects from a sample of close to 2.000 Scrum/Agile teams. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for the details.
 
+Why is this helpful? We feel it offers evidence-based guidance on what is most likely to improve as improvements elsewhere. Say that your team is struggling with low **Stakeholder Concern**. A clear opportunity is to invest in low-scoring lower-order factors of this core factor, like **Sprint Goals** of **Value Focus**. But the thick arrow from **Continuous Improvement** means that improvements in that area *also* tend to improve **Stakeholder Concern**. So it's a good alternative option to invest in. 
 
 ## Why is the score for a core factor not the mean of its lower-order factors?
 
@@ -111,3 +113,4 @@ Sharp users have wondered why it is that the scores of the various core factors 
 You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The breakdown into lower-order factors still allows you to see those big differences, however. 
 
 ## See improvements? Let us know
+
