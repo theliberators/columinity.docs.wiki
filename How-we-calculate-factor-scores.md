@@ -29,16 +29,29 @@ The participant-level data behind these scores is shown in the table below:
 
 This is a breakdown of the scores for two participants, Team Member 1 and Stakeholder 1:
 
-| Question                 | Team Member 1 | Stakeholder 1 |
-|--------------------------|---------------|---------------|
-| Team Morale 1            | 4.5           |               |
-| Team Morale 2            | 5.4           |               |
-| Team Morale 3            | 5.4           |               |
-| Perceived Stakeholder Happiness 1  | 5.5           |               |
-| Perceived Stakeholder Happiness 2  | 6.5           |               |
-| Perceived Stakeholder Happiness 3  | 6.5           |               |
-| Actual Stakeholder Happiness 1 |               | 6             |
-| Actual Stakeholder Happiness 2 |               | 5             |
+| Question                   | Team Member 1 | Stakeholder 1 |
+|----------------------------|---------------|---------------|
+| Team Morale 1              | 4.5           |               |
+| Team Morale 2              | 5.4           |               |
+| Team Morale 3              | 5.4           |               |
+| Stakeholder Happiness 1    | 5.5           |               |
+| Stakeholder Happiness 2    | 6.5           |               |
+| Stakeholder Happiness 3    | 6.5           |               |
+| Stakeholders: Team Value 1 |               | 6             |
+| Stakeholders: Team Value 2 |               | 5             |
+|                            |               |               |
+| Team Morale                |               |               |
+| Mean (1-7 scale)           | 5.1           |               |
+| Normalized (1-100 scale)   | 68.5          |               |
+|                            |               |               |
+| Stakeholder Happiness      |               |               |
+| Mean (1-7 scale)           | 6.2           |               |
+| Normalized (1-100 scale)   | 86.2          |               |
+|                            |               |               |
+| Stakeholders: Team Value   |               |               |
+| Mean (1-7 scale)           |               | 5.5           |
+| Normalized (1-100 scale)   |               | 75.0          |
+
 
 We arrive at the team-level score for **Team Effectiveness** by:
 
