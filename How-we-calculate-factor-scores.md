@@ -82,7 +82,21 @@ So this results in a score of 72 for **Team Effectiveness** for this team. And a
 
 ## How do we calculate scores for multiple teams together?
 
-If you use the Team Dashboard that is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers?
+If you use the Team Dashboard that is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers? Here are the scores for three teams on **Team Effectiveness**:
+
+| Participant      | Team Effectiveness | Size |
+|------------------|--------------------|------|
+| Team 1           | 50.0               | 10   |
+| Team 2           | 75.0               | 5    |
+| Team 3           | 66.0               | 3    |
+|                  |                    |      |
+| Weighted Average | 60
+
+The procedure is quite straightforward. We:
+
+1. For each team in the selection, we load the most recent measurement/snapshot of this team within the requested date range
+2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
+3. Round to the nearest integer for readability
 
 ## Question: Why do we calculate team-level averages with medians?
 
