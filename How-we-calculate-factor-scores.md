@@ -1,5 +1,6 @@
 ## Why core factors are not the average of the sub-factors
  
+If you look at the model under 'Insights', you may notice that the score for a core factor (e.g. team effectiveness) is not always the same as the average of its sub-factors (e.g. team morale, stakeholder satisfaction). This is not a mistake. But it can be confusing.
 
 
 | Participant        | Team Effectiveness | Team Morale | Stakeholder Happiness | Stakeholder Experience
