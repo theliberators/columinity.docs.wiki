@@ -18,7 +18,12 @@ Below is a breakdown of scores for two participants of a team, one team member, 
 | Stakeholders: Team Value 1 |               | 6             |
 | Stakeholders: Team Value 2 |               | 5             |
 
-The table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. These are the squares in our model at the start of this page. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions for the lower-order factors.
+This table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions of the lower-order factors together. This grouping is not arbitrary, but we use Exploratory Factor Analysis (EFA), Confirmatory Factor Analysis (CFA) and Statistical Equation Modelling (SEM) to identify clusters of questions and factors in the data. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for all the technical details.
+
+
+Team members and stakeholders get different questions, so they don't both have answers to all questions. 
+
+These are the squares in our model at the start of this page. 
 
 To arrive at the individual-level scores, we:
 
