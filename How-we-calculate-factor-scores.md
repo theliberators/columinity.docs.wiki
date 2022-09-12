@@ -20,20 +20,21 @@ Below is a breakdown of scores for two participants of a team, one team member, 
 
 The table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. These are identifiable as the squares in the screenshot of our model at the start of this page. The core factor **Team Effectiveness** is not measured with separate questions, but is the aggregation of all questions for the lower-order factors. Thus, it is measured through 8 questions.
 
+| Question                   | Team Member 1 | Stakeholder 1 |
 |----------------------------|---------------|---------------|
-| **Team Morale**                |               |               |
+| **Team Morale**            |               |               |
 | Mean (1-7 scale)           | 5.1           |               |
 | Normalized (1-100 scale)   | 68.5          |               |
 |                            |               |               |
-| **Stakeholder Happiness**      |               |               |
+| **Stakeholder Happiness**  |               |               |
 | Mean (1-7 scale)           | 6.2           |               |
 | Normalized (1-100 scale)   | 86.2          |               |
 |                            |               |               |
-| **Stakeholders: Team Value**   |               |               |
+| **Stakeholders: Team Value**|               |               |
 | Mean (1-7 scale)           |               | 5.5           |
 | Normalized (1-100 scale)   |               | 75.0          |
 |                            |               |               |
-| **Team Effectiveness**   |               |               |
+| **Team Effectiveness**     |               |               |
 | Mean (1-7 scale)           | 5.6           | 5.5           |
 | Normalized (1-100 scale)   | 77.3          | 75.0          |
 
