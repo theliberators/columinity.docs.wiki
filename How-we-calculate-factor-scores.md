@@ -35,11 +35,11 @@ The grouping of questions into lower-order factors and a core factor is not arbi
 
 So how do we calculate the score for **Team Morale** for a member of your team? We:
 
-- Take all the answers that were given for questions that load on a factor
-- Perform a bias correction for social desirability (measured separately). We already applied this correction to the scores in the table above.
-- Calculate the mean average of the available answers
-- Transform the mean average from a 7-point Likert scale to a 100-point scale, with `((mean - 1) / 6) * 100`.
-- Round to the nearest integer for readability
+1. Take all the answers that were given for questions that load on a factor
+2. Perform a bias correction for social desirability (measured separately). We already applied this correction to the scores in the table above.
+3. Calculate the mean average of the available answers
+4. Transform the mean average from a 7-point Likert scale to a 100-point scale, with `((mean - 1) / 6) * 100`.
+5. Round to the nearest integer for readability
 
 We follow this approach for all lower-order factors. For the core factor **Team Effectiveness**, we take all answers to all questions of the lower-order factors. So this is theoretically 8 for this core factor (3+3+2), but in practice 6 questions for team members and 2 questions for stakeholders. This approach results in the following outcomes:
 
