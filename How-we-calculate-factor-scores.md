@@ -1,6 +1,6 @@
-## How we calculate factor scores
+## How we calculate factor scores for teams?
 
-## How we calculate scores for core factors for individual teams
+## How we calculate scores for core factors for teams?
 In this section, we explain how we arrive at the team-level scores for the various factors in our model.
 
 Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see further down).
@@ -26,6 +26,12 @@ The participant-level data behind these scores is shown in the table below:
 | Stakeholder 4 | 66,7               |             | 66,7                   |                       |
 |                |                    |             |                        |                       |
 | **Factor Score (Median)**         | **72,2**               | **72,2**        | **62,5**                   | **72,2**                  |
+
+We arrive at the team-level score for **Team Effectiveness** by:
+
+1. Load all participants of a team for a particular measurement moment (or 'snapshot'). This includes team members, stakeholders, and supporters.
+2. For each participant:
+   1. Load all the answers to questions from the survey that load on the factors. For this example, team members answer 2 questions about **Team Morale** and 3 about **Stakeholder Happiness**. Stakeholders answers 2 questions about **Stakeholder Experience**.
 
 
 
