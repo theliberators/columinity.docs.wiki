@@ -1,7 +1,9 @@
 ## How we calculate factor scores
 
 ## How we calculate scores for core factors for individual teams
-How do we arrive at the team-level scores for the various factors in our model? Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. The same principle applies to all factors and core factors, except **Management Support** (see further down).
+In this section, we explain how we arrive at the team-level scores for the various factors in our model.
+
+Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. The same principle applies to all factors and core factors, except **Management Support** (see further down).
 
 ![image](https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png)
 
