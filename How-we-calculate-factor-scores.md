@@ -108,6 +108,8 @@ The procedure is quite straightforward. We:
 2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
 3. Round to the nearest integer for readability
 
+Why do we use a *weighted* mean average, and not a regular one? We do this to create more robust results that are less sensitive to small (but strong) deviations. In unweighted averages, each value that is included in the calculation makes the same contribution. This means that a very small team (of 2 members) makes the same impact as a large team (of 12 members).
+
 ## What does the thickness of the arrows mean in the model?
 
 The thickness of the arrows represents the overall strength of the effects across most Scrum/Agile teams. So in the model, the effect of **Continuous Improvement** on **Stakeholder Concern** is much stronger than from **Team Autonomy** to **Responsiveness**. We derived these effects from a sample of close to 2.000 Scrum/Agile teams. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for the details.
