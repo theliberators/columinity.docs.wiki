@@ -23,12 +23,11 @@ The table shows the questions and results for three lower-order factors, **Team 
 To arrive at the individual-level scores, we:
 
 - Take all the answers that were given for questions that load on a factor
-- Perform a bias correction to adjust for social desirability (measured separately)
+- Perform a bias correction to adjust for social desirability (measured separately). We already applied this correction to the scores in the table above.
 - Calculate the mean average of the available answers
 - Transform the mean average from a 7-point Likert scale to a 100-point scale
 
-
-
+With this approach, the result for the three lower-order factors and for the core factor are:
 
 | Question                   | Team Member 1 | Stakeholder 1 |
 |----------------------------|---------------|---------------|
