@@ -31,7 +31,8 @@ We arrive at the team-level score for **Team Effectiveness** by:
 
 1. Load all participants of a team for a particular measurement moment (or 'snapshot'). This includes team members, stakeholders, and supporters.
 2. For each participant:
-   1. Load all the answers to questions from the survey that load on the factors. For this example, team members answer 2 questions about **Team Morale** and 3 about **Stakeholder Happiness**. Stakeholders answers 2 questions about **Stakeholder Experience**.
+   1. Load all the answers to questions from the survey that load on the factors. For this example, team members answer 2 questions about **Team Morale** and 3 about **Stakeholder Happiness**. Stakeholders answer 2 questions about **Stakeholder Experience**. Because **Team Effectiveness** is a higher-order factor, we take all the answers to all questions of lower-order factors that were answered. So 2 for stakeholders and 5 for team members.
+   2. Calculate the mean for the lower-order factors and the higher-order factors.
 
 
 
