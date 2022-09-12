@@ -27,6 +27,23 @@ The participant-level data behind these scores is shown in the table below:
 |                |                    |             |                        |                       |
 | **Factor Score (Median)**         | **72,2**               | **72,2**        | **62,5**                   | **72,2**                  |
 
+This is a breakdown of the scores for two participants, Team Member 1 and Stakeholder 1:
+
+| Question                 | Team Member 1 | Stakeholder 1 |
+|--------------------------|---------------|---------------|
+| Team Morale 1            | 4.5           |               |
+| Team Morale 2            | 5.4           |               |
+| Team Morale 3            | 5.4           |               |
+| Stakeholder Happiness 1  | 5.5           |               |
+| Stakeholder Happiness 2  | 6.5           |               |
+| Stakeholder Happiness 3  | 6.5           |               |
+| Stakeholder Experience 1 |               | 6             |
+| Stakeholder Experience 2 |               | 5             |
+|                          |               |               |
+| Mean (1-7 scale)         | 5.6           | 5.5           |
+| Normalized (1-100 scale) | 77.3          | 75.0          |
+
+
 We arrive at the team-level score for **Team Effectiveness** by:
 
 1. Load all participants of a team for a particular measurement moment (or 'snapshot'). This includes team members, stakeholders, and supporters.
