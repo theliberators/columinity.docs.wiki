@@ -29,7 +29,7 @@ So how we do we calculate the score for **Team Morale** for a member of your tea
 - Calculate the mean average of the available answers
 - Transform the mean average from a 7-point Likert scale to a 100-point scale, with `((mean - 1) / 6) * 100`.
 
-This approach is the same for all factors. For core factors, we simply take all questions associated with the lower-order factors. So **Team Effectiveness** is measured 3+3+2 = 8 questions. This results in the following scores:
+We follow this approach for all lower-order factors. For the core factor **Team Effectiveness**, we take all answers to all questions of the lower-order factors. So this is theoretically 8 for this core factor (3+3+2), but in practice 6 questions for team members and 2 questions for stakeholders. This approach results in the following outcomes:
 
 | *Factor**            | Team Member 1       | Stakeholder 1  |
 |----------------------------|---------------|---------------|
@@ -45,6 +45,8 @@ This approach is the same for all factors. For core factors, we simply take all 
 | **Team Effectiveness**     |               |               |
 | Mean (1-7 scale)           | 5.6           | 5.5           |
 | Transformed (1-100 scale)   | 77.3          | 75.0          |
+
+We round the scores to the nearest integer for easier readability. So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Happiness** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
 
 ## How we calculate scores for core factors for teams?
 In this section, we explain how we arrive at the team-level scores for the various factors in our model.
