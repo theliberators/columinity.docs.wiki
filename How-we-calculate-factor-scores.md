@@ -31,7 +31,10 @@ Below is a screenshot of one core factor - team effectiveness - and three of its
 
 ## Why is the score for a core factor not the mean of its lower-order factors?
 
-Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. Is this a bug?
+Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported.
+
+This isn't a bug. You will find the correct result if you calculate the *median* of 72, 72, and 62.
+
 
 
 
