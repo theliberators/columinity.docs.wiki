@@ -12,7 +12,7 @@ In the model visualization, team effectiveness is represented with the blue sphe
 
 What makes some teams more effective than others? With data from over 2.000 teams, we identified five core factors that explain a large chunk of team effectiveness. These are: stakeholder concern, responsiveness, continuous improvement, team autonomy, and management support. Each core factor represents several lower-order factors.
 
-The gray spheres in the model visualization represent the core factors. The score for each is calculated from the lower-order factors. For example, 'Team Autonomy' is based on 'Self-Management' and 'Cross-Functionality'.
+The gray spheres in the model visualization represent the core factors. The score for each is calculated from the lower-order factors, which are represented as the white squares. For example, 'Team Autonomy' is based on 'Self-Management' and 'Cross-Functionality'.
 
 ## Effects
 
@@ -34,5 +34,4 @@ Our model covers the areas that we found to be most relevant to the effectivenes
 
 ## How do we measure this model?
 
-The Scrum Team Survey is based on psychometric scales. Each scale consists of two or more questions that are designed to measure a concept. Examples of such concepts are **Team Morale**, **Team Effectiveness**, and so on.
-
+We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions in [our research](https://arxiv.org/pdf/1801.06475.pdf)
