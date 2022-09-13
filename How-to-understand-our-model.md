@@ -12,21 +12,13 @@ In the model visualization, team effectiveness is represented with the blue sphe
 
 What makes some teams more effective than others? With data from over 2.000 teams, we identified five core factors that explain a large chunk of team effectiveness. These are: stakeholder concern, responsiveness, continuous improvement, team autonomy, and management support. Each core factor represents several lower-order factors.
 
-The gray spheres in the model visualization represent the core factors. The score for each is calculated from the lower-order factors, which are represented as the white squares. For example, 'Team Autonomy' is based on 'Self-Management' and 'Cross-Functionality'.
+The gray spheres in the model visualization represent the core factors. The score for each is calculated from the lower-order factors, which are represented as the white squares. For example, **Team Autonomy** is based on **Self-Management** and **Cross-Functionality**.
 
 ## Effects
 
-We also investigated how the core factors work together to determine how effective teams can be. For example, 'Stakeholder Concern' and 'Responsiveness' contribute directly to team effectiveness. But the effect of 'Team Autonomy' is indirect. It encourages 'Continuous Improvement' in teams, which in turn increases 'Stakeholder Concern' and 'Responsiveness'. 'Management Support' boosts all core factors, but particularly 'Team Autonomy'. These effects can guide our improvements.
+We also investigated how the core factors work together to determine how effective teams can be. For example, **Stakeholder Concern** and **Responsiveness** contribute directly to team effectiveness. But the effect of **Team Autonomy** is indirect. It encourages **Continuous Improvement** in teams, which in turn increases **Stakeholder Concern** and **Responsiveness**. **Management Support** boosts all core factors, but particularly **Team Autonomy**. These effects can guide our improvements.
 
 In the model visualization, the arrows between the core factors indicate their direction and strength. We derived these values from our research, and they represent the average strength in most teams.
-
-## How to read the results
-
-You can find detailed results under 'Insights' in the sidebar. We show the results for each factor on a scale from 1 to 100, with higher being better. The spread of scores is indicated by the band if you have data from multiple teams.
-
-If you have survey data for the previous period, as indicated at the top of 'Insights', we show the 'delta' with the previous period for each factor. You can set a shorter or longer comparison period under 'Settings'.
-
-You can click on any factor for a breakdown of the score.
 
 ## Models are always incomplete simplifications
 
@@ -35,3 +27,9 @@ Our model covers the areas that we found to be most relevant to the effectivenes
 ## How do we measure this model?
 
 We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions through [our research](https://arxiv.org/pdf/1801.06475.pdf).
+
+Learn more about how we calculate the results [here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores).
+
+## Why are there no arrows from various management factors to Management Support?
+
+This is temporary. We originally measured management support with 3 questions that aimed to understand to what extent teams felt understood and supported by management. This is the score we still show under **Management Support**.
