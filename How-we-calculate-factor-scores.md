@@ -117,6 +117,10 @@ The thickness of the arrows represents the overall strength of the effects acros
 
 Why is this helpful? We feel it offers evidence-based guidance on what is most likely to improve as improvements elsewhere. Say that your team is struggling with low **Stakeholder Concern**. A clear opportunity is to invest in low-scoring lower-order factors of this core factor, like **Sprint Goals** of **Value Focus**. But the thick arrow from **Continuous Improvement** means that improvements in that area *also* tend to improve **Stakeholder Concern**. So it's a good alternative option to invest in. 
 
+## How do we calculate the improvement since the previous period?
+
+The screenshot at the top of this post shows the **Stakeholder Concern** improved by 6 points, and that **Team Effectiveness** improved by 14 points. There is little magic behind this calculation. We simply take the current factor score for each factor and compare it to the factor score from the previous period (e.g. 3 months before, 6 months before).
+
 ## Why is the score for a core factor not the mean of its lower-order factors?
 
 Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug. 
