@@ -1,11 +1,11 @@
 The Scrum Team Survey allows you to visualize how your teams are doing. We use a lot of data from individual participants and aggregate it into snapshots, teams, and even entire organizations. There are a lot of statistics and rules involved in that process. And we don't want that to be a black box. So this page describes how the results come about.
 
-## TLDR
+## TLDR;
 
 - For individual participants, we calculate the mean average for each factor based on the questions that are connected to it.
-- For teams, we calculate the median average from the factor scores of all individual participants for that team
-- For groups of teams, we calculate the mean average from the factor scores of all teams in the selection (their most recent measurement)
-- We calculate the delta (improvement) by subtracting the factor score of the current period from the factor score of the previous period
+- For teams, we calculate the median average from the factor scores of all individual participants for that team.
+- For groups of teams, we calculate the mean average from the factor scores of all teams in the selection (their most recent measurement).
+- We calculate the delta (improvement) by subtracting the factor score of the current period from the factor score of the previous period.
 
 ## Underlying principles
 
