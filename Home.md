@@ -2,7 +2,7 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 ![image](https://user-images.githubusercontent.com/39433533/189743909-1418db39-a8fa-45c4-9a06-03d34fe3cc7e.png)
 
-# Index
+# Topics
 
 - [How to understand our model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model)
 - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
