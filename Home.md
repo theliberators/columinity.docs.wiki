@@ -4,4 +4,5 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 # Index
 
+- [How to understand our model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model)
 - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
