@@ -34,4 +34,4 @@ Our model covers the areas that we found to be most relevant to the effectivenes
 
 ## How do we measure this model?
 
-We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions in [our research](https://arxiv.org/pdf/1801.06475.pdf)
+We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions through [our research](https://arxiv.org/pdf/1801.06475.pdf).
