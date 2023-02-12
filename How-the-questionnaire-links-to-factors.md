@@ -1,6 +1,12 @@
-Some teams are interested to know how the various questions in the questionnaire link back to the results we show in the model. The tables below show how the various questions load on sub- and core factors. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). 
+The tables below show how the questions in our questionnaires for team members, stakeholders, and supporters link to the various factors in our model. We omitted questions that serve a technical purpose or are designed to reduce response bias. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). 
 
 **IMPORTANT: We are making these tables available to facilitate learning. You do NOT have permission to use all or a selection of these questions in your own (internal or commercial) tool without our explicit permission**
+
+## A validated survey and attribution
+
+The majority of the questions were [developed as part of a peer-reviewed scientific study](https://dl.acm.org/doi/10.1145/3571849) that includes 13 case studies and data from 2.000 Scrum/Agile teams.
+
+The process of developing reliable questionnaires is very difficult and time-consuming. 
 
 ## Team Member Questionnaire
 
