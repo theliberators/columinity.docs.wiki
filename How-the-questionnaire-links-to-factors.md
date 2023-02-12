@@ -1,6 +1,6 @@
 Some teams are interested to know how the various questions in the questionnaire link back to the results we show in the model. The tables below show how the various questions load on sub- and core factors. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). 
 
-**IMPORTANT: We are making these tables available to facilitate learning. You do NOT have permission to use them in your own (internal or commercial) tool**
+**IMPORTANT: We are making these tables available to facilitate learning. You do NOT have permission to use all or a selection of these questions in your own (internal or commercial) tool without our explicit permission**
 
 ## Team Member Questionnaire
 
