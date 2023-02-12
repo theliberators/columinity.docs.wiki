@@ -4,7 +4,7 @@ The tables below show how the questions in our questionnaires for team members, 
 
 The majority of the questions were [developed as part of a peer-reviewed scientific study](https://dl.acm.org/doi/10.1145/3571849) that includes 13 case studies and data from 2.000 Scrum/Agile teams. Where possible, we adapted items from existing studies. A [full attribution](https://scrumteamsurvey.org/attribution) is available here. We also published a blog post that [outlines the process of how to develop a questionnaire](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf).
 
-**IMPORTANT: We are making these tables available to facilitate learning. These questions, like our study, are licensed under [**Creative Commons BY-NC-ND 4.0**](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+**IMPORTANT: We are making these tables available to facilitate learning. These questions, like our study, are licensed under [Creative Commons BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 ## Team Member Questionnaire
 
