@@ -1,4 +1,8 @@
-|Category                    |Question Name                          |Question Label                                                                                                                         |Scrum (Software)|Scrum (Non-Software)|Agile|
+## Team Member Questionnaire
+
+The table below shows the questions we include in the questionnaire for team members. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). Each question loads on a factor
+
+|Core Factor                    |Question Name / Factor                          |Question Label                                                                                                                         |Scrum (Software)|Scrum (Non-Software)|Agile|
 |----------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------|-----|
 |About You                   |Certification                          |Have you received a Scrum or Agile certification from an organization like Scrum.org, Scrum Alliance, ProKanban, PMI or Agile Alliance?|X               |X                   |X    |
 |About You                   |Role                                   |What role best describes what you do in this team? (why we ask this)                                                                   |X               |X                   |X    |
