@@ -97,3 +97,46 @@ The table below shows the questions we include in the questionnaire for team mem
 |Outcomes                    |Team Morale 1                          |I am proud of the work that I do for this team.                                                                                        |X               |X                   |X    |
 |Outcomes                    |Team Morale 2                          |I am enthusiastic about the work that I do for this team.                                                                              |X               |X                   |X    |
 |Outcomes                    |Team Morale 3                          |I find the work that I do for this team full of meaning and purpose.                                                                   |X               |X                   |X    |
+
+## Supporter Questionnaire
+
+|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
+|--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
+|Stakeholder Feedback|Quality 1            |What this team delivers is of high quality.                                          |X               |X                   |X    |
+|Stakeholder Feedback|Quality 2            |I am satisfied with the quality of what this team delivers.                          |X               |X                   |X    |
+|Stakeholder Feedback|Quality 3            |When the team delivers a new version, it is usually free of serious bugs.            |X               |                    |X    |
+|Stakeholder Feedback|Quality 4            |When the team delivers a new version, it is usually free of serious issues.          |                |X                   |     |
+|Stakeholder Feedback|Responsiveness 1          |I frequently meet or interact with members of this team.                             |X               |X                   |X    |
+|Stakeholder Feedback|Responsiveness 2          |I have a good sense of what this team is working on.                                 |X               |X                   |X    |
+|Stakeholder Feedback|Responsiveness 3         |When I have an idea or suggestion, members of the team are available to listen to me.|X               |X                   |X    |
+|Stakeholder Feedback|Responsiveness 4          |The team frequently asks for my feedback, ideas or thoughts.                         |X               |X                   |X    |
+|Stakeholder Feedback|Release Frequency 1           |This team frequently delivers new versions.                                          |X               |X                   |X    |
+|Stakeholder Feedback|Release Frequency 2           |I am satisfied with how often new versions are released.                             |X               |X                   |X    |
+|Stakeholder Feedback|Release Frequency 3           |The frequency of new releases is good enough for my needs.                           |X               |X                   |X    |
+|Stakeholder Feedback|Team Value 1           |I am satisfied with the value that this teams delivers.                              |X               |X                   |X    |
+|Stakeholder Feedback|Team Value 2           |I am happy with the value that this team delivers every Sprint.                      |X               |X                   |     |
+|Stakeholder Feedback|Team Value 3         |I am happy with the value that this team delivers every iteration.                   |                |                    |X    |
+|Stakeholders Context|Stakeholder Type|What best describes your stake in what this team delivers?                           |X               |X                   |X    |
+
+## Supporter Questionnaire
+|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
+|--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
+|Management Support  |Management Support 1|People in a management position generally understand why this team works with Scrum. |X               |X                   |     |
+|Management Support  |Management Support 2|People in a management position help this team work with Scrum.                      |X               |X                   |     |
+|Management Support  |Management Support 3|People in a management position generally understand why this team uses an Agile approach.|                |                    |X    |
+|Management Support  |Management Support 4|People in a management position help this team work with Agile.                      |                |                    |X    |
+|Management Support  |Support For Continuous Improvement 1|I encourage this team to improve their processes, technologies and work methods.     |X               |X                   |X    |
+|Management Support  |Support For Continuous Improvement 2|I create an environment for this team where they can learn, experiment and improve.  |X               |X                   |X    |
+|Management Support  |Support For Responsiveness 1|I do what I can to help this team to release more frequently.                        |X               |X                   |X    |
+|Management Support  |Support For Responsiveness 2|I remove obstacles that make it hard for this team to release (more) frequently.     |X               |X                   |X    |
+|Management Support  |Support For Stakeholder Collaboration 1|I actively support this team to work (more) closely with stakeholders.               |X               |X                   |X    |
+|Management Support  |Support For Stakeholder Collaboration 2|I make sure that this team knows why their work is important.                        |X               |X                   |X    |
+|Management Support  |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.   |X               |X                   |X    |
+|Management Support  |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                       |X               |X                   |X    |
+|Management Support  |Benefits of Agile 1|Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies.|X               |X                   |X    |
+|Management Support  |Benefits of Agile 2|Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies.|X               |X                   |X    |
+|Management Support  |Benefits of Agile 3|Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product.|X               |X                   |X    |
+|Management Support  |Supporting Leadership 1|It is important for me to create a sense of community among employees.               |X               |X                   |X    |
+|Management Support  |Supporting Leadership 2|I spend time to form quality relationships with this team.                           |X               |X                   |X    |
+|Management Support  |Supporting Leadership 3|I frequently interact with this team to learn where they need my support.            |X               |X                   |X    |
+
