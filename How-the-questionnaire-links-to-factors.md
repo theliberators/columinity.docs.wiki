@@ -1,6 +1,8 @@
-## Team Member Questionnaire
+Some teams are interested to know how the various questions in the questionnaire link back to the results we show in the model. The tables below show how the various questions load on sub- and core factors. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). 
 
-The table below shows the questions we include in the questionnaire for team members. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). Each question loads on a factor
+**IMPORTANT: We are making these tables available to facilitate learning. You do not have permission to use them in your own (internal or commercial) tool**
+
+## Team Member Questionnaire
 
 |Core Factor                    |Question Name / Factor                          |Question Label                                                                                                                         |Scrum (Software)|Scrum (Non-Software)|Agile|
 |----------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------|-----|
@@ -98,7 +100,7 @@ The table below shows the questions we include in the questionnaire for team mem
 |Outcomes                    |Team Morale 2                          |I am enthusiastic about the work that I do for this team.                                                                              |X               |X                   |X    |
 |Outcomes                    |Team Morale 3                          |I find the work that I do for this team full of meaning and purpose.                                                                   |X               |X                   |X    |
 
-## Supporter Questionnaire
+## Stakeholder Questionnaire
 
 |Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
 |--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
