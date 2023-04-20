@@ -41,18 +41,8 @@ We ignore missing values in the calculation. A missing value isn't treated as a 
 |**Occurances** | **3** | | |
 |**Normalized Median** | **25.00** | | |
 
-
 ## Consideration: median averages instead of mean averages
 For participant-level data, we use a median average instead of a mean average. The latter is very sensitive to a few extreme answers. For example, if all answers would be 7 except for one answer with a score of 1, the mean would already drop to 6.33, and 5.67 with two scores of 1. Medians are less sensitive to this and will start going down if the scores go down more overall. 
 
 ## Consideration: don't calculate a participant-level median as an intermediary step
 Another strategy would be to calculate a median average for each participant first, and then calculate another median of participant-level scores. Instead, we take all available answers (in this case 9) and calculate a median from that. This offers more data points (9 in the example) than a two-step process (two times 3 data points), and arguably more accurate results.
-
-## Consideration: ignore missing values
-
-
-
-
-## A few considerations
-- 
-- We ignore empty answers
