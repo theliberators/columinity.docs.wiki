@@ -62,9 +62,9 @@ We can't just calculate the average from these scores. Both factors 1 and 2 have
 
 | Snapshot | Date | Participants | Factor 1 | Factor 2 | Factor 3
 | --- | --- | :---: | :---: | :---: | :---: |
-| team1-snapshot1 | 2 months ago | 3 | 3 | 3 | **3** |
-| team1-snapshot2 | 1 month ago | 6 | | **5** | | 
-| team1-snapshot3 | yesterday | 7 | **4** | | |
+| team1-snapshot1 | 2 months ago | 3 | 3 | 3 | *3* |
+| team1-snapshot2 | 1 month ago | 6 | | *5* | | 
+| team1-snapshot3 | yesterday | 7 | *4* | | |
 
 
 
