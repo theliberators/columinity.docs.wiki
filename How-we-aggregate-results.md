@@ -49,3 +49,6 @@ Another strategy would be to calculate a median average for each participant fir
 
 # From snapshots to teams
 
+# From teams to an organization
+
+# From one organization to many organizations
