@@ -15,7 +15,7 @@ At the most detailed level in our tool, participants fill in questionnaires for 
 
 How do we aggregate the individual answers to scores for a factor? The table below shows demo answers from three participants to a 3-question scale. We derive a score for the factor by calculating the median average of all provided answers for that scale in the snapshot.
 
-|testcase-team1-snapshot1 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
+|team1-snapshot1 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
 |--- | --- | --- | --- |
 |participant 1 | 4 | 4 | 4 |
 |participant 2 | 3 | 5 | 1 |
@@ -32,7 +32,7 @@ The calculation follows these steps:
 
 We ignore missing values in the calculation. A missing value isn't treated as a 0 but as a NULL. This means it also won't bias any calculations that divide or multiply by the number of observations (like a mean average). 
 
-|testcase-team1-snapshot2 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
+|team1-snapshot2 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
 |--- | --- | --- | --- |
 |participant 1 | 4 | | |
 |participant 2 | 1 | 2 | 1 |
@@ -48,7 +48,21 @@ For participant-level data, we use a median average instead of a mean average. T
 Another strategy would be to calculate a median average for each participant first, and then calculate another median of participant-level scores. Instead, we take all available answers (in this case 9) and calculate a median from that. This offers more data points (9 in the example) than a two-step process (two times 3 data points), and arguably more accurate results.
 
 # From snapshots to teams
+Teams generally inspect the results of a questionnaire in the Team Report (https://results.theliberatorsimproveyourteam.com). The Team Report shows the results of a selected snapshot to reflect the situation in a team at a particular moment in time. There are two scenarios where we aggregate multiple snapshots to the team level. The first is when teams used different selections of questions for different snapshots, and need to effectively merge the snapshots. The second scenario is when we want to show results across teams in the Team Dashboard and the Coaching Center, and we want to have data from all snapshots of all teams in a specific date range included.
+
+For each team, we aggregate the snapshots in range as the table below shows:
+
+| Snapshot | N | Factor 1 | Factor 2 |
+|--- | --- | --- | --- |
+| team1-snapshot1 | 6 | 4 | 3 |
+| team1-snapshot2 | 6 | | 5 |
+| team1-snapshot3 (most recent) | 6 | 4 | |
+|**Unweighted average** | | **4.00** | **4.00** |
+|**Weighted average** | | **4.00** | **4.00** |
+|**Normalized Average (1-100)** | | **50** | **50** |
 
 # From teams to an organization
+
+sliding periods
 
 # From one organization to many organizations
