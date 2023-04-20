@@ -100,3 +100,6 @@ Not all teams are of equal size. So we are weighing the mean average by the size
 
 # From one organization to many organizations
 In the Coaching Center, it is possible to aggregate the results from several organizations (i.e. clients or organizational units). This effectively works the same way as described in "From teams to an organization". But instead of team aggregates, we first calculate a mean-based weighed aggregate for each organization and then aggregate those into a final mean-based weighed aggregate.
+
+# Questions or feedback?
+The aim of the Scrum Team Survey is to provide you with the most actionable data possible. We aggregate data at various points in the platform and at various levels. As this page shows, the process varies based on where aggregation happens and what it's used for. We want to be explicit about our considerations. If you thoughts, feedback or see improvements, please don't hesistate to contact us at info@theliberatorsimproveyourteam.com.
