@@ -57,9 +57,9 @@ For each team, we aggregate the snapshots in range as the table below shows:
 | team1-snapshot1 | 6 | 4 | 3 |
 | team1-snapshot2 | 6 | | 5 |
 | team1-snapshot3 (most recent) | 6 | 4 | |
-|**Unweighted average** | **4.00** | **4.00** | |
-|**Weighted average** | **4.00** | **4.00** | |
-|**Normalized Average (1-100)** | **50** | **50** | |
+|**Unweighted average**  | | **4.00** | **4.00** |
+|**Weighted average**  | | **4.00** | **4.00** |
+|**Normalized Average (1-100)** | | **50** | **50** |
 
 # From teams to an organization
 
