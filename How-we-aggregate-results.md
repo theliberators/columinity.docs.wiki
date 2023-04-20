@@ -22,6 +22,28 @@ How do we aggregate the individual answers to scores for a factor? The table bel
 |**Occurances** | **3** | | |
 |**Normalized Median** | **33.33** | | |
 
+The calculation follows these steps:
+
+1. Take all non-empty answers for a scale from all participants in the snapshot
+2. Calculate the median average
+3. Normalize the median average to a 0-100 scale (0 means that the median is 1, and 100 means the median is 7)
+
+We use a median average here instead of a mean average. The latter is very sensitive to a few extreme answers. For example, if all answers would be 7 except for one answer with a score of 1, the mean would already drop to 6.33, and 5.67 with two scores of 1. Medians are less sensitive to this and will start going down if the scores go down more overall. 
+
+### Missing values
+Below is a table and calculation example of a scenario where participants did not answer all questions.
+
+|testcase-team1-snapshot2 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
+|--- | --- | --- | --- |
+|participant 1 | 4 | | |
+|participant 2 | 1 | 2 | 1 |
+|participant 3 | 3 | | 3 |
+|**Average (Median)** | **2.50** | | |
+|**Occurances** | **3** | | |
+|**Normalized Median** | **25.00** | | |
+
+
+
 ## A few considerations
-- Note that we do not use a mean average here. Mean averages are very sensitive to a few extreme answers in relatively small samples. For example, if all answers would be 7 except for one answer with a score of 1, the mean average would already drop to 6.33, and 5.67 with two scores of 1. Medians are less prone to this. Both techniques are statistically proper, but we prefer one that doesn't cause worry where it isn't necessary yet.
-- Empty answers are ignored
+- 
+- We ignore empty answers
