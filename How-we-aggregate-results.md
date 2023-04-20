@@ -99,5 +99,4 @@ Instead of the mean average we use here, we could also use a median average like
 Not all teams are of equal size. So we are weighing the mean average by the size of the team. This effectively means that the scores of larger teams have a bit more weight than the results of very small teams. This makes sense as larger teams reflect the viewpoints of more participants. 
 
 # From one organization to many organizations
-
-## Consideration: calculate intermediate organization-level aggregates
+In the Coaching Center, it is possible to aggregate the results from several organizations (i.e. clients or organizational units). This effectively works the same way as described in "From teams to an organization". But instead of team aggregates, we first calculate a mean-based weighed aggregate for each organization and then aggregate those into a final mean-based weighed aggregate.
