@@ -53,7 +53,7 @@ Teams generally inspect the results of a questionnaire in the Team Report (https
 A complication here is that a team may have several snapshots in a given period (say 3 months) that partially overlap. The table below shows an example:
 
 | Snapshot | Date | Participants | Factor 1 | Factor 2 |
-|--- | --- | :---: | :---: | :---: |
+| --- | --- | :---: | :---: | :---: |
 | team1-snapshot1 | (2 months ago) | 3 | 3 | 3 |
 | team1-snapshot2 | (1 month ago) | 6 | | 5 |
 | team1-snapshot3 | (yesterday) | 7 | 4 | |
