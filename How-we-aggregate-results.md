@@ -58,7 +58,13 @@ A complication here is that a team may have several snapshots in a given period 
 | team1-snapshot2 | 1 month ago | 6 | | 5 | | 
 | team1-snapshot3 | yesterday | 7 | 4 | | |
 
-We can't just calculate the average from these scores. Both factors 1 and 2 have more recent scores that should supersede earlier results. 
+We can't just calculate the average from these scores. Both factors 1 and 2 have more recent scores that should supersede earlier results. Effectively, the scores we should use when we calculate an aggregate for team1 for these snapshots should include the bold values only:
+
+| Snapshot | Date | Participants | Factor 1 | Factor 2 | Factor 3
+| --- | --- | :---: | :---: | :---: | :---: |
+| team1-snapshot1 | 2 months ago | 3 | 3 | 3 | **3** |
+| team1-snapshot2 | 1 month ago | 6 | | **5** | | 
+| team1-snapshot3 | yesterday | 7 | **4** | | |
 
 
 
