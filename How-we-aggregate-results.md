@@ -50,16 +50,28 @@ Another strategy would be to calculate a median average for each participant fir
 # From snapshots to teams
 Teams generally inspect the results of a questionnaire in the Team Report (https://results.theliberatorsimproveyourteam.com). The Team Report shows the results of a selected snapshot to reflect the situation in a team at a particular moment in time. There are two scenarios where we aggregate multiple snapshots to the team level. The first is when teams used different selections of questions for different snapshots, and need to effectively merge the snapshots. The second scenario is when we want to show results across teams in the Team Dashboard and the Coaching Center, and we want to have data from all snapshots of all teams in a specific date range included.
 
-For each team, we aggregate the snapshots in range as the table below shows:
+A complication here is that a team may have several snapshots in a given period (say 3 months) that partially overlap. The table below shows an example:
 
-| Snapshot | Participants | Factor 1 | Factor 2 |
-|--- | :---: | :---: | :---: |
-| team1-snapshot1 | 6 | 4 | 3 |
-| team1-snapshot2 | 6 | | 5 |
-| team1-snapshot3 (most recent) | 6 | 4 | |
-|**Unweighted average**  | | **4.00** | **4.00** |
-|**Weighted average**  | | **4.00** | **4.00** |
-|**Normalized Average (1-100)** | | **50** | **50** |
+| Snapshot | N | Factor 1 | Factor 2 |
+|--- | --- | --- | --- |
+| team1-snapshot1 (2 months ago) | 3 | 3 | 3 |
+| team1-snapshot2 (1 month ago) | 6 | | 5 |
+| team1-snapshot3 (yesterday) | 7 | 4 | |
+
+ Since we always want to use the most recent data available, we have to intelligently 
+
+
+The calculation follows these steps:
+
+1. Take all non-empty scores
+2. Calculate the median average
+3. Normalize the median average to a 0-100 scale (0 means that the median is 1, and 100 means the median is 7)
+
+
+|**Unweighted average** | | **3.50** | **4.00** |
+|**Weighted average** | | **3.70** | **4.33** |
+|**Normalized Average (1-100)** | | **45** | **56** |
+
 
 # From teams to an organization
 
