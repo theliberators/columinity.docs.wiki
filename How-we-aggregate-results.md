@@ -1,6 +1,8 @@
 A strength of the Scrum Team Survey is its ability to aggregate from participants to snapshots, from snapshots to teams, from teams to organizations, and even to multiple organizations. This aggregation allows you to identify patterns, opportunities, and impediments across different systemic levels. 
 
-Aggregation is the statistical process of summarizing complex, detailed lower-level data into courser, less-detailed higher-level data. The aim is to reduce unnecessary details and retain important patterns. There are many techniques to aggregate data, from very simple ones (like a mean average) to very complex ones. On this page, we explain how we aggregate data at various levels in the Scrum Team Survey. We don't want our tool to be a black box.
+Aggregation is the statistical process of summarizing complex, detailed lower-level data into courser, less-detailed higher-level data. The aim is to reduce unnecessary details and retain important patterns. There are many techniques to aggregate data, from very simple ones (like a mean average) to very complex ones. 
+
+On this page, we explain how we aggregate data at various levels in the Scrum Team Survey. We also want to be open about the decisions we made when multiple strategies were possible. This reflects the trade-offs we make to provide you with the most useful data possible. If you see issues, please don't hesitate to reach out to us.
 
 # Principles
 
@@ -28,11 +30,7 @@ The calculation follows these steps:
 2. Calculate the median average
 3. Normalize the median average to a 0-100 scale (0 means that the median is 1, and 100 means the median is 7)
 
-## Consideration: median averages instead of mean averages
-For participant-level data, we use a median average instead of a mean average. The latter is very sensitive to a few extreme answers. For example, if all answers would be 7 except for one answer with a score of 1, the mean would already drop to 6.33, and 5.67 with two scores of 1. Medians are less sensitive to this and will start going down if the scores go down more overall. 
-
-### Missing values
-Below is a table and calculation example of a scenario where participants did not answer all questions.
+We ignore missing values in the calculation. A missing value isn't treated as a 0 but as a NULL. This means it also won't bias any calculations that divide or multiply by the number of observations (like a mean average). 
 
 |testcase-team1-snapshot2 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
 |--- | --- | --- | --- |
@@ -42,6 +40,16 @@ Below is a table and calculation example of a scenario where participants did no
 |**Average (Median)** | **2.50** | | |
 |**Occurances** | **3** | | |
 |**Normalized Median** | **25.00** | | |
+
+
+## Consideration: median averages instead of mean averages
+For participant-level data, we use a median average instead of a mean average. The latter is very sensitive to a few extreme answers. For example, if all answers would be 7 except for one answer with a score of 1, the mean would already drop to 6.33, and 5.67 with two scores of 1. Medians are less sensitive to this and will start going down if the scores go down more overall. 
+
+## Consideration: don't calculate a participant-level median as an intermediary step
+Another strategy would be to calculate a median average for each participant first, and then calculate another median of participant-level scores. Instead, we take all available answers (in this case 9) and calculate a median from that. This offers more data points (9 in the example) than a two-step process (two times 3 data points), and arguably more accurate results.
+
+## Consideration: ignore missing values
+
 
 
 
