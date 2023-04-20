@@ -47,7 +47,7 @@ For participant-level data, we use a median average instead of a mean average. T
 ## Consideration: don't calculate a participant-level median as an intermediary step
 Another strategy would be to calculate a median average for each participant first, and then calculate another median of participant-level scores. Instead, we take all available answers (in this case 9) and calculate a median from that. This offers more data points (9 in the example) than a two-step process (two times 3 data points), and arguably more accurate results.
 
-# From snapshots to teams
+# From snapshots to teams (Stacking)
 Teams generally inspect the results of a questionnaire in the Team Report (https://results.theliberatorsimproveyourteam.com). The Team Report shows the results of a selected snapshot to reflect the situation in a team at a particular moment in time. There are two scenarios where we aggregate multiple snapshots to the team level. The first is when teams used different selections of questions for different snapshots, and need to effectively merge the snapshots. The second scenario is when we want to show results across teams in the Team Dashboard and the Coaching Center, and we want to have data from all snapshots of all teams in a specific date range included.
 
 A complication here is that a team may have several snapshots in a given period (say 3 months) that partially overlap. For example, a team may take a full questionnaire that measures all factors at one point and then use shorter versions that target specific factors at other points. The table below shows an example:
@@ -66,20 +66,9 @@ We can't just calculate the average from these scores. Both factors 1 and 2 have
 | team1-snapshot2 | 1 month ago | 6 | | *5* | | 
 | team1-snapshot3 | yesterday | 7 | *4* | | |
 
-We call this procedure 'Stacking'. It allows us to combine multiple snapshots from a period (say the last 3 months) and use the most recent value for each factor that we find in all measures combined. The benefit of stacking is that it offers more information to analyses but at the cost of some added complexity. Without stacking, we would simply use the most recent snapshot for a team in a certain period (so only the score of 4 for factor 1).
+## Consideration: use stacking to increase available information
+We call this procedure 'Stacking'. It allows us to combine multiple snapshots from a period (say the last 3 months) and use the most recent value for each factor that we find in all measures combined. The benefit of stacking is that it offers more information at the cost of added complexity. Without stacking, we would use the most recent snapshot for a team in a certain period (so only the score of 4 for factor 1).
 
-
-
-The calculation follows these steps:
-
-1. Take all non-empty scores
-2. Calculate the median average
-3. Normalize the median average to a 0-100 scale (0 means that the median is 1, and 100 means the median is 7)
-
-
-|**Unweighted average** | | **3.50** | **4.00** |
-|**Weighted average** | | **3.70** | **4.33** |
-|**Normalized Average (1-100)** | | **45** | **56** |
 
 
 # From teams to an organization
