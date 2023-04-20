@@ -7,4 +7,15 @@ Aggregation is the statistical process of summarizing complex, detailed lower-le
 - We want to balance the simplicity of calculation with the accuracy of results
 - We want to use as much recent information as possible in our aggregation
 
+## From participants to snapshots
 
+At the most detailed level in our tool, participants fill in questionnaires for their team. We call these "snapshots", and teams can have one or more over time. Each participant provides answers to one or more of the 20+ factors that we can measure with our tool, ranging form "Team Morale" to "Release Automation". We use at least 2 questions to measure each factor
+
+|testcase-team1-snapshot1 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
+|--- | --- | --- | --- |
+|participant 1 | 4 | 4 | 4 |
+|participant 2 | 3 | 5 | 1 |
+|participant 3 | 3 | 2 | 3 |
+|**Average (Median)** | **3.00** | | |
+|**Occurances** | **3** | | |
+|**Normalized Median** | **33.33** | | |
