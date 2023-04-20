@@ -21,3 +21,4 @@ How do we aggregate the individual answers to scores for a factor? The table bel
 |**Average (Median)** | **3.00** | | |
 |**Occurances** | **3** | | |
 |**Normalized Median** | **33.33** | | |
+
