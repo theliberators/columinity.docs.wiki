@@ -15,7 +15,7 @@ At the most detailed level in our tool, participants fill in questionnaires for 
 
 How do we aggregate the individual answers to scores for a factor? The table below shows demo answers from three participants to a 3-question scale. We derive a score for the factor by calculating the median average of all provided answers for that scale in the snapshot.
 
-|team1-snapshot1 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
+|team1-snapshot1 | Centered  Scale 1 Question 1 | Centered  Scale 1 Question 2 | Centered  Scale 1 Question 3 |
 |--- | --- | --- | --- |
 |participant 1 | 4 | 4 | 4 |
 |participant 2 | 3 | 5 | 1 |
