@@ -33,7 +33,7 @@ The calculation follows these steps:
 We ignore missing values in the calculation. A missing value isn't treated as a 0 but as a NULL. This means it also won't bias any calculations that divide or multiply by the number of observations (like a mean average). 
 
 |team1-snapshot2 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
-|--- | --- | --- | --- |
+|--- | :---: | :---: | :---: |
 |participant 1 | 4 | | |
 |participant 2 | 1 | 2 | 1 |
 |participant 3 | 3 | | 3 |
@@ -52,8 +52,8 @@ Teams generally inspect the results of a questionnaire in the Team Report (https
 
 For each team, we aggregate the snapshots in range as the table below shows:
 
-| Snapshot | N | Factor 1 | Factor 2 |
-|--- | --- | --- | --- |
+| Snapshot | Participants | Factor 1 | Factor 2 |
+|--- | :---: | :---: | :---: |
 | team1-snapshot1 | 6 | 4 | 3 |
 | team1-snapshot2 | 6 | | 5 |
 | team1-snapshot3 (most recent) | 6 | 4 | |
