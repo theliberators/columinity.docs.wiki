@@ -9,7 +9,9 @@ Aggregation is the statistical process of summarizing complex, detailed lower-le
 
 ## From participants to snapshots
 
-At the most detailed level in our tool, participants fill in questionnaires for their team. We call these "snapshots", and teams can have one or more over time. Each participant provides answers to one or more of the 20+ factors that we can measure with our tool, ranging form "Team Morale" to "Release Automation". We use at least 2 questions to measure each factor
+At the most detailed level in our tool, participants fill in questionnaires for their team. We call these "snapshots". Teams can have one or more over time. Each participant provides answers to one or more of the 20+ factors that we can measure with our tool, ranging from "Team Morale" to "Release Automation". Factors are measured with sets of 2 or more questions, called "Scales". 
+
+How do we aggregate the individual answers to scores for a factor? The table below shows demo answers from three participants to a 3-question scale. We derive a score for the factor by calculating the median average of all provided answers for that scale in the snapshot. We use a median average here - and not the mean average - because means are very sensitive to extreme answers in relatively small samples. For example, if all answers would be 7 except for one with a score of 1, the mean average would already be 6.33.
 
 |testcase-team1-snapshot1 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
 |--- | --- | --- | --- |
