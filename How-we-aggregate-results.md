@@ -46,3 +46,6 @@ For participant-level data, we use a median average instead of a mean average. T
 
 ## Consideration: don't calculate a participant-level median as an intermediary step
 Another strategy would be to calculate a median average for each participant first, and then calculate another median of participant-level scores. Instead, we take all available answers (in this case 9) and calculate a median from that. This offers more data points (9 in the example) than a two-step process (two times 3 data points), and arguably more accurate results.
+
+# From snapshots to teams
+
