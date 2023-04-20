@@ -50,7 +50,7 @@ Another strategy would be to calculate a median average for each participant fir
 # From snapshots to teams
 Teams generally inspect the results of a questionnaire in the Team Report (https://results.theliberatorsimproveyourteam.com). The Team Report shows the results of a selected snapshot to reflect the situation in a team at a particular moment in time. There are two scenarios where we aggregate multiple snapshots to the team level. The first is when teams used different selections of questions for different snapshots, and need to effectively merge the snapshots. The second scenario is when we want to show results across teams in the Team Dashboard and the Coaching Center, and we want to have data from all snapshots of all teams in a specific date range included.
 
-A complication here is that a team may have several snapshots in a given period (say 3 months) that partially overlap. The table below shows an example:
+A complication here is that a team may have several snapshots in a given period (say 3 months) that partially overlap. For example, a team may take a full questionnaire that measures all factors at one point and then use shorter versions that target specific factors at other points. The table below shows an example:
 
 | Snapshot | Date | Participants | Factor 1 | Factor 2 | Factor 3
 | --- | --- | :---: | :---: | :---: | :---: |
@@ -58,7 +58,7 @@ A complication here is that a team may have several snapshots in a given period 
 | team1-snapshot2 | 1 month ago | 6 | | 5 | | 
 | team1-snapshot3 | yesterday | 7 | 4 | | |
 
-We can't just calculate the average from these scores. Both factors 1 and 2 have more recent scores that should supersede earlier results. Effectively, the scores we should use when we calculate an aggregate for team1 for these snapshots should include the bold values only:
+We can't just calculate the average from these scores. Both factors 1 and 2 have more recent scores that should supersede earlier results. Effectively, the scores we should use when we calculate an aggregate for team1 should include the italic values only:
 
 | Snapshot | Date | Participants | Factor 1 | Factor 2 | Factor 3
 | --- | --- | :---: | :---: | :---: | :---: |
@@ -66,9 +66,8 @@ We can't just calculate the average from these scores. Both factors 1 and 2 have
 | team1-snapshot2 | 1 month ago | 6 | | *5* | | 
 | team1-snapshot3 | yesterday | 7 | *4* | | |
 
+We call this procedure 'Stacking'. It allows us to combine multiple snapshots from a period (say the last 3 months) and use the most recent value for each factor that we find in all measures combined. The benefit of stacking is that it offers more information to analyses but at the cost of some added complexity. Without stacking, we would simply use the most recent snapshot for a team in a certain period (so only the score of 4 for factor 1).
 
-
- Since we always want to use the most recent data available, we have to intelligently 
 
 
 The calculation follows these steps:
