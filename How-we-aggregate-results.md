@@ -28,7 +28,8 @@ The calculation follows these steps:
 2. Calculate the median average
 3. Normalize the median average to a 0-100 scale (0 means that the median is 1, and 100 means the median is 7)
 
-We use a median average here instead of a mean average. The latter is very sensitive to a few extreme answers. For example, if all answers would be 7 except for one answer with a score of 1, the mean would already drop to 6.33, and 5.67 with two scores of 1. Medians are less sensitive to this and will start going down if the scores go down more overall. 
+## Consideration: median averages instead of mean averages
+For participant-level data, we use a median average instead of a mean average. The latter is very sensitive to a few extreme answers. For example, if all answers would be 7 except for one answer with a score of 1, the mean would already drop to 6.33, and 5.67 with two scores of 1. Medians are less sensitive to this and will start going down if the scores go down more overall. 
 
 ### Missing values
 Below is a table and calculation example of a scenario where participants did not answer all questions.
