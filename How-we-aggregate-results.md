@@ -69,10 +69,35 @@ We can't just calculate the average from these scores. Both factors 1 and 2 have
 ## Consideration: use stacking to increase available information
 We call this procedure 'Stacking'. It allows us to combine multiple snapshots from a period (say the last 3 months) and use the most recent value for each factor that we find in all measures combined. The benefit of stacking is that it offers more information at the cost of added complexity. Without stacking, we would use the most recent snapshot for a team in a certain period (so only the score of 4 for factor 1).
 
-
-
 # From teams to an organization
+With the Team Dashboard, it is possible to aggregate the results of multiple teams to organization-level results. It is also possible to group teams (e.g. into value streams) and see the aggregated results for each value stream. Thus, here we need to aggregate the results from multiple teams.
 
-sliding periods
+The table below shows how we aggregate teams. For each team, we calculate factor scores from all the snapshots of that team in the selected period (i.e. past 3 months). We use "Stacking" to use the most recent measure for each factor from those snapshots (see above).
+
+| Team | Size | Factor A | Factor B |
+| --- | --- | --- | --- |
+| Team 1 | 7 | 7 | 6 |
+| Team 2 | 4 | 5 | 5 |
+| Team 3 | 3 | 3 | 4 |
+|**Unweighted average** | | **5.00** | **5.00** |
+|**Weighted average** | | **5.57** | **5.29** |
+|**Normalized Average (1-100)** | | **76** | **71** |
+
+The calculation follows these steps:
+
+1. Take all non-empty scores for a factor
+2. Calculate the mean average and weigh it by the size of each team
+3. Normalize the mean average to a 0-100 scale (0 means that the mean is 1, and 100 means the mean is 7)
+
+## Consideration: use mean averages instead of median averages
+Instead of the mean average we use here, we could also use a median average like we did when aggregating participants into snapshots. It is true that mean averages are more susceptible to extreme scores. We opted for mean averages nonetheless for two reasons:
+
+1. Means are more intuitive than medians to most users. Whereas the aggregation of participants into snapshots isn't reproducible to users in the UI as we never show individual-level scores, the aggregation of teams into higher-level groupings (like the organization) can be reproduced.
+2. Second, we don't use raw participant-level scores for this calculation, but rather median-based aggregates from teams. Extreme scores will already be dampened to quite an extent because of this aggregation and the weighing. With that in mind, we prefer a well-known statistic (mean) over a less-known one (median).
+
+## Consideration: weigh results by team size
+Not all teams are of equal size. So we are weighing the mean average by the size of the team. This effectively means that the scores of larger teams have a bit more weight than the results of very small teams. This makes sense as larger teams reflect the viewpoints of more participants. 
 
 # From one organization to many organizations
+
+## Consideration: calculate intermediate organization-level aggregates
