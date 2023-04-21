@@ -142,7 +142,7 @@ In very rare instances, you may encounter a scenario like this:
 
 <img src="https://user-images.githubusercontent.com/39433533/233637935-e5362af7-e416-43e2-ba6b-540a2007f3cc.png" alt="drawing" width="100%"/>
 
-Why does this happen? This is the result of how we calculate factor scores for lower-order and core factors. Consult the topic "How do we calculate the improvement since the previous period?" for more detail. One caveat of our approach is that its increased accuracy comes at the cost of less intuitive results in some scenarios that manifest like the picture above.
+Why does this happen? This is the result of how we calculate factor scores for lower-order and core factors. Consult [this topic](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores#why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower-order-factors) for more detail. One caveat of our approach is that its increased accuracy comes at the cost of less intuitive results in some scenarios that manifest like the picture above.
 
 In some teams, one set of members may rate a factor very high whereas another set rates it very low (e.g. three scores of 10 and four scores of 90). Averages, like means and medians, lose their meaning in such cases because there isn't an actual "average". In such teams, the results for lower-order factors, that rely on 2, 3, or 4 questions, will be much more prone to statistical bias in such teams than the higher-order factors that rely on many more data points (12 in the case of **Stakeholder Concern**). This statistical bias can lead to the erratic results shown above. 
 
