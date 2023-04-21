@@ -137,11 +137,16 @@ A challenge of data aggregation is that you're trying to summarize detailed, low
 In the aforementioned simple calculation of **Team Effectiveness**, we would calculate its score for each participant by averaging the participants' score for **Team morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. But this average would be based on only 3 data points and prone to bias. Instead, for each participant we take all 8 responses to the lower-order factors and calculate a mean average from that. This gives us 8 data points per participant and less bias.
 
 ## Why are lower-order factors all trending up or down while the higher-order factor is trending in the other direction?
-One caveat of the previous point is that its increased accuracy comes with a less intuitive result. For one, it isn't possible to calculate the score for **Team Effectiveness** by hand. Second, if there is a wide disagreement between team members on how they rate various factors, it is possible that the lower-order factors all trend up or down while the higher-order factor trends in another direction:
+
+In very rare instances, you may encounter a scenario like this:
 
 <img src="https://user-images.githubusercontent.com/39433533/233637935-e5362af7-e416-43e2-ba6b-540a2007f3cc.png" alt="drawing" width="100%"/>
 
-Why does this happen? In some teams, one set of members may rate a factor very high whereas another set rates it very low (e.g. three scores of 10 and four scores of 90). Averages, like means and medians, lose their meaning in such cases because there isn't an actual "average". In such teams, the results for lower-order factors, that rely on 2, 3, or 4 questions, will be much more prone to statistical bias in such teams than the higher-order factors that rely on many more data points (12 in the case of **Stakeholder Concern**). This statistical bias can lead to seemingly erratic results as shown above. 
+Why does this happen? This is the result of how we calculate factor scores for lower-order and core factors. Consult the topic "How do we calculate the improvement since the previous period?" for more detail. One caveat of our approach is that its increased accuracy comes at the cost of less intuitive results in some scenarios that manifest like the picture above.
+
+In some teams, one set of members may rate a factor very high whereas another set rates it very low (e.g. three scores of 10 and four scores of 90). Averages, like means and medians, lose their meaning in such cases because there isn't an actual "average". In such teams, the results for lower-order factors, that rely on 2, 3, or 4 questions, will be much more prone to statistical bias in such teams than the higher-order factors that rely on many more data points (12 in the case of **Stakeholder Concern**). This statistical bias can lead to the erratic results shown above. 
+
+We could resolve this issue superficially by simplifying our calculation of scores for core factors. Instead of using the full information, we could simply calculate the average of the lower-order factors. This would make the picture more intuitive. But it would also hide the erratic nature of the data underneath it. 
 
 To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team". Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar) you should interpret the average score with caution. It is more helpful in such cases to first talk with your team about why the scores vary so wildly. The experience of members can be very different indeed, or people interpret the questions very differently.
 
