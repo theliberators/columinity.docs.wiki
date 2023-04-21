@@ -130,7 +130,17 @@ The screenshot at the top of this post shows the **Stakeholder Concern** improve
 
 ## Why is the score for a core factor not the mean of its lower-order factors?
 
-Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug. 
+Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug but a conscious decision on our part.
+
+A challenge of data aggregation is that you're trying to summarize detailed, low-level data with a single number. The quality of the resulting number depends on the quality and spread of underlying data points. For example, most of us know that averages are sensitive to extreme scores. A mean average can take a nosedive when even a single very low score exists in a larger set of high scores. One way to dampen this kind of bias is to maximize the number of data points used in analyses, which is what we always strive for. 
+
+In the aforementioned simple calculation of **Team Effectiveness**, we would calculate its score for each participant by averaging the score for team morale, stakeholder happiness and stakeholders: 
+
+
+ we used 3 data points (3 factors). Since this is a small set of data points, one very low score can pull everything down. So instead we use 
+
+
+
 
 You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The breakdown into lower-order factors still allows you to see those big differences, however. 
 
