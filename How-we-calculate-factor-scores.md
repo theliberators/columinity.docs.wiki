@@ -116,7 +116,7 @@ The procedure is quite straightforward. We:
 2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
 3. Round to the nearest integer for readability
 
-Why do we use a *weighted* mean average, and not a regular one? We do this to create more robust results that are less sensitive to small (but strong) deviations. In unweighted averages, each value that is included in the calculation makes the same contribution. This means that a very small team (of 2 members) makes the same impact as a large team (of 12 members) on the overall result. But we feel this is unfair to individual participants, as the results of the 12 in the large team contribute less to the overall result than the 2 members in the small team. So we calculate a weighted mean average to control for this.
+Why do we use a *weighted* mean average and not a regular one? We do this to create more robust results that are less sensitive to small (but strong) deviations. In unweighted averages, each value that is included in the calculation makes the same contribution. This means that a very small team (of 2 members) makes the same impact as a large team (of 12 members) on the overall result. But we feel this is unfair to individual participants, as the results of the 12 in the large team contribute less to the overall result than the 2 members in the small team. So we calculate a weighted mean average to control for this.
 
 ## What does the thickness of the arrows mean in the model?
 
@@ -134,15 +134,16 @@ Sharp users have wondered why it is that the scores of the various core factors 
 
 A challenge of data aggregation is that you're trying to summarize detailed, low-level data with a single number. The quality of the resulting number depends on the quality and spread of underlying data points. For example, most of us know that averages are sensitive to extreme scores. A mean average can take a nosedive when even a single very low score exists in a larger set of high scores. One way to dampen this kind of bias is to maximize the number of data points used in analyses, which is what we always strive for. 
 
-In the aforementioned simple calculation of **Team Effectiveness**, we would calculate its score for each participant by averaging the score for team morale, stakeholder happiness and stakeholders: 
+In the aforementioned simple calculation of **Team Effectiveness**, we would calculate its score for each participant by averaging the participants' score for **Team morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. But this average would be based on only 3 data points and prone to bias. Instead, for each participant we take all 8 responses to the lower-order factors and calculate a mean average from that. This gives us 8 data points per participant and less bias.
 
+## Why are lower-order factors all trending up or down while the higher-order factor is trending in the other direction?
+One caveat of the previous point is that its increased accuracy comes with a less intuitive result. For one, it isn't possible to calculate the score for **Team Effectiveness** by hand. Second, if there is a wide disagreement between team members on how they rate various factors, it is possible that the lower-order factors all trend up or down while the higher-order factor trends in another direction:
 
- we used 3 data points (3 factors). Since this is a small set of data points, one very low score can pull everything down. So instead we use 
+[]
 
+Why does this happen? In some teams, one set of members may rate a factor very high whereas another set rates it very low (e.g. three scores of 10 and four scores of 90). Averages, like means and medians, lose their meaning in such cases because there isn't an actual "average". In such teams, the results for lower-order factors, that rely on 2, 3, or 4 questions, will be much more prone to statistical bias in such teams than the higher-order factors that rely on many more data points (12 in the case of **Stakeholder Concern**). This statistical bias can lead to seemingly erratic results as shown above. 
 
-
-
-You will find the correct result if you calculate the *median* of 72, 72, and 62. This is a consequence of how we use median averages to calculate the scores at the team level. A clear benefit is that it makes **Team Effectiveness** less susceptible to violent swings, or big differences between the team-reported effectiveness and the effectiveness as reported by stakeholders. The breakdown into lower-order factors still allows you to see those big differences, however. 
+To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team". Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar) you should interpret the average score with caution. It is more helpful in such cases to first talk with your team about why the scores vary so wildly. The experience of members can be very different indeed, or people interpret the questions very differently.
 
 ## How do we reduce bias from social desirability?
 
