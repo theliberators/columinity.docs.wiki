@@ -150,6 +150,24 @@ We could resolve this issue superficially by simplifying our calculation of scor
 
 To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team". Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar) you should interpret the average score with caution. It is more helpful in such cases to first discuss with your team why the scores vary so wildly. The experience of members can be very different indeed, or people interpret the questions very differently.
 
+## Why is the average score not always in the middle of the range?
+
+Teams with a subscription can see the range of scores for their team in addition to the average result. This is useful to get a sense of the distribution of scores. If the average score is 70 and the range falls between 65 and 75, this indicates a high level of consensus in the team. But if the range goes from 30 to 90 with the same average, it means that some people gave very low scores and others gave very high ones.
+
+An extreme example is shown below and is useful to explain why this happens. 
+
+![image002](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/46944234-494e-4264-b73c-a5bdc99d6f64)
+
+In the example, the stakeholders (yellow) score a 70 on average for "Stakeholder Concern". The range of their scores (the yellow bar) ranges from 7 to about 9. So the average is clearly not in the middle of the yellow bar. Why does this happen?
+
+The (fictional) data for this snapshot shows that the three stakeholders gave an average score of 70, 70, and 100. This results in:
+
+- A median average of 70 
+- The lowest end of the range is calculated with the 15% percentile and is 70
+- The highest end of the range is calculated with the 85% percentile and is 91
+
+These results correspond with the screenshot. The fact that the average falls all the way on the left of its range indicates that the underlying [distribution is strongly positively skewed](https://en.wikipedia.org/wiki/Skewness). Or more simply put, most scores cluster around the low end (or the high end) instead of somewhere in the middle. The range is helpful in this case because it helps us understand the distribution of scores and how to interpret it. If the average score falls somewhere in the middle of the range, this indicates a [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution). The scores in such distributions cluster around the middle with a few at the lower end and a similar number at the higher end. In our tool, distributions often become more normal as more people participate. So the more participants you have, the more normal the distribution tends to be. On the other hand, with relatively few participants you often end up with a positively or negatively skewed distribution. This doesn't impact the meaning of your scores, but you do have to interpret them with a bit more caution as you simply have less data to rely on.
+
 ## How do we reduce bias from social desirability?
 
 A problem with self-reported questionnaires is that they are sensitive to bias. Some participants may be eager to "do well" on a survey, whereas others are overly optimistic or overly pessimistic. There is no perfect way to prevent this. A well-known method in survey design is to include some questions in the survey that allow us to measure some of this bias and then control for it in our calculations. For this, we use 2 questions from the SDRS-5 scale for social desirability by Hays, Hayashi & Steward (1989).
