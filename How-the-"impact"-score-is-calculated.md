@@ -1,2 +1,20 @@
-The Team Report and Teams Dashboard show an "impact" for each of the tips under "Tips". The screenshot below illustrates one example:
+The Team Report and Teams Dashboard show an "impact" for each of the tips under "Tips". An example is shown below:
 ![image](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/4f7d0dcb-ce1b-4984-bb0a-bb5e7cb64a43)
+
+## What is the purpose of the "Impact" score?
+Where do you start improving? We created our platform to help teams to make this easier based on data and great conversations. However, even our model provides over twenty different areas for improvement. Particularly when teams are only just getting started, there may be many areas of the model where improvement is useful and relevant. To not overwhelm teams, we order feedback under "Tips" based on their expected impact on a range from 100 (the top tip) to (close to) 0.
+
+So "Impact" is important for the ordering of feedback. Two things are important here:
+
+1. The "Impact" score is just a rough approximation based on the data your team provided. If you feel you should improve elsewhere as a team, definitely do so. However, there is a reasoning behind how we calculate the "Impact" score that may help find overlooked areas (see below).
+2. We are still learning how to improve and tweak the calculations behind this score. So the algorithm may change over time.
+
+## How is "Impact" calculated?
+A simple way to calculate the impact would be to identify the area with the lowest relative score and assign that a score of 100. While that would allow prioritization, it is also quite one-dimensional. For example, it is 
+
+
+![image](https://user-images.githubusercontent.com/39433533/189829902-6cc42234-ad15-4302-a2f3-71201b7461e6.png)
+
+
+
+
