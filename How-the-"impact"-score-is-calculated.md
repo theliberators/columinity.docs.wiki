@@ -10,10 +10,11 @@ So "Impact" is important for the ordering of feedback. Two things are important 
 2. We are still learning how to improve and tweak the calculations behind this score. So the algorithm may change over time.
 
 ## How is "Impact" calculated?
-A simple way to calculate the impact would be to identify the area with the lowest relative score and assign that a score of 100. While that would allow prioritization, it is also quite one-dimensional. For example, it is 
+A simple way to calculate the impact would be to identify the area with the lowest relative score and assign that a score of 100. While that would allow prioritization, it is also quite one-dimensional. Take this example of a Team Report:
+
+![image](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/a20e9557-a421-40c7-a5ad-6fe6ea447ce7)
 
 
-![image](https://user-images.githubusercontent.com/39433533/189829902-6cc42234-ad15-4302-a2f3-71201b7461e6.png)
 
 
 
