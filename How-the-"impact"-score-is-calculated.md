@@ -31,8 +31,7 @@ The above is a rough description of the algorithm. What it allows is:
 - A prediction of expected impact that is based on empirically observed effects from ~2.000 other teams
 - A prediction that takes into account the areas where you need the most work
 
-
-
+We are still figuring out how to improve and tweak this algorithm. But we hope it already offers some helpful guidance on where to start.
 
 
 
