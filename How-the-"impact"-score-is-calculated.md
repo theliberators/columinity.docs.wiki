@@ -19,6 +19,17 @@ This team clearly has a lot of work to do. Many areas are red and indicate that 
 
 ## How is "Impact" calculated in practice?
 
+1. We begin with the top-level factor "Team Effectiveness"
+2. For "Team Effectiveness", we identify all factors that have a direct arrow to it in our model (e.g. "Stakeholder Concern", "Responsiveness") and collect their most recent scores for a team or multiple teams.
+3. We calculate the difference (delta) for each factor identified under 2. If a previous snapshot is available for a team, we calculate the difference as (current score - previous score). Otherwise, we use the benchmark (current score - benchmark score).
+4. We calculate the actual impact score for the factors identified under 2 by taking their delta. We multiply the delta by the empirical standardized effect sizes we found in our studies. For example, we know that "Team Effectiveness" goes up by 0.53 points if "Stakeholder Concern" goes up by 1 point. So we multiply the delta by (1 + effect size). This effectively means that our algorithm takes into consideration the observed empirical effect in the full sample of our study (~2,000 teams). 
+5. We then repeat steps 2-4 by recursing through all preceding factors. So for "Team Effectiveness", we go through "Stakeholder Concern" "Responsiveness" and also "Team Morale" and "Stakeholder Satisfaction". We then recurse further back by looking at the factors that have arrows to "Stakeholder Concern", "Responsiveness" and so on. The end result of this is a list of all factors in our model with an impact score that represents how much impact they (very, very roughly) have on team effectiveness if they were to improve.
+6. Finally, we also apply a primacy bonus to all factors. Basically, factors that come earlier in the recursion weigh heavier in our calculations. 
+
+The above is a rough description of the algorithm. What it allows is:
+
+- A prediction of expected impact that is based on empirically observed effects from ~2.000 other teams
+- A prediction that takes into account the areas where you need the most work
 
 
 
