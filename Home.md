@@ -13,4 +13,4 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 # How to 
 
-- [Invite your team by uploading email addresses](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Importing-participant-invitations)
+- [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
