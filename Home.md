@@ -10,3 +10,7 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 - [How the "Impact" scores are calculated](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-%22impact%22-score-is-calculated)
 - [How questions link to factors](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)
 - [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
+
+# How to 
+
+- [Invite your team by uploading email addresses](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Importing-participant-invitations)
