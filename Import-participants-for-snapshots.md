@@ -12,6 +12,8 @@ Before you upload the .csv file, ensure that:
 - The file is comma-separated, meaning that columns are separated by commas and each line ends with a line break;
 - The file cannot contain more than 50 invites or be larger than 500Kb;
 - If the file contains any validation errors, they will be returned;
-- Any email addresses already invited, won't be invited again. If you want to re-invite someone, remove any existing invite first.
+- Any email addresses already invited won't be invited again. If you want to re-invite someone, remove any existing invite first.
 
-## Why can't I automatic
+If you keep an updated list of members, stakeholders and supporters on a local storage device, you can easily re-invite the same people again for any new snapshots. 
+
+
