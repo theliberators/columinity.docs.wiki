@@ -10,11 +10,9 @@ Columinity allows all participants to take a survey fully anonymously. We do not
 - Allowing a participant to come back and change their answers later.
 - When someone sends you an invite through Columinity to participate, we use the e-mail address as an additional way to determine if the invite is fulfilled.
 
-When participants choose to leave their email addresses, they are stored with strong encryption in our database. We never allow teams, their parent organizations, or customers to see individual answers, and certainly not related to 
+E-mail addresses are stored with strong encryption. We automatically remove them after six months of completion.
 
 ## Only participants can see their answers
-
-On a technical level
 
 
 
