@@ -12,7 +12,7 @@ Columinity allows all participants to take a survey fully anonymously. We may as
 
 E-mail addresses are stored with strong encryption. We automatically remove them after six months of completion.
 
-## Only participants can see their answers
+## Only participants can see their answers / factor scores:
 
 As a rule, only the person who provides the answers can see them. We never share individual answers with teams, managers, clients, or customers. Any data we show in the Team Report, Teams Dashboard, or Coaching Center is based on aggregated data from teams. We also do not show personal average scores for factors (e.g., "Team Morale") to anyone who provided the answers.
 
@@ -26,5 +26,6 @@ There are three important notes about this:
 
 We adhere to a "Rule of 3" in Columinity. We only show scores when at least 3 people have provided data. This applies to the team report (at least 3 respondents needed) and to the scores for segments (team members, stakeholders, or supporters). This provides anonymity by making it difficult to reverse-engineer the scores of the other participants if you are one of them. 
 
-Participants can opt out of this protection. This is useful when a team has only two participants, or you can only invite two stakeholders or supporters, and you still want to be able to inspect the results. This is only possible when the other participants (if fewer than 3) also opt out of this protection. The choice always lies with the participants; there is no technical or functional way to override this.
+Participants can opt out of this protection at the end of each survey they fill in. This is useful when a team has only two participants or you can only invite two stakeholders or supporters and still want to inspect the results. However, this is only possible when the other participants (if fewer than 3) also opt out of this protection. The choice always lies with the participants; there is no technical or functional way to override this.
 
+We recommend that participants not opt out of the "Rule of 3" protection unless safety in and around the team is very high and people trust each other.
