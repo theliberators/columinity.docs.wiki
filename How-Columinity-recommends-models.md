@@ -2,5 +2,10 @@ Columinity offers several scientific models to analyze your team. Each model pro
 
 As this brief overview shows, not all models are equally relevant to your team. If your team does not use an Agile methodology, they stand to gain more from the 'Teamwork Quality' model. Similarly, if your team does use an Agile methodology, the 'Scrum/Agile Team Effectiveness' model is probably more relevant.
 
-To help you pick the best model, Columinity will suggest the most relevant model based on what we know about your team:
+To help you pick the most relevant model, Columinity suggests a model based on the following considerations:
 
+- Team type (Agile, non-Agile, software or non-software team)
+- Improvement goals
+- Other factors may be added in the future
+
+You are of course free to deviate from the suggestion and pick another model.
