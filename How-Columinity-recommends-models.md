@@ -5,7 +5,7 @@ As this brief overview shows, not all models are equally relevant to your team. 
 To help you pick the most relevant model, Columinity suggests a model based on the following considerations:
 
 - Team type (Agile, non-Agile, software or non-software team)
-- Improvement goals
+- Soon: Improvement goals
 - Other factors may be added in the future
 
 You are of course free to deviate from the suggestion and pick another model.
