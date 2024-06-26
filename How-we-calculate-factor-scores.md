@@ -1,4 +1,4 @@
-The Scrum Team Survey allows you to visualize how your teams are doing. We use a lot of data from individual participants and aggregate it into snapshots, teams, and even entire organizations. There are a lot of statistics and rules involved in that process. And we don't want that to be a black box. So this page describes how the results come about.
+Columinity allows you to visualize how your teams are doing. We use a lot of data from individual participants and aggregate it into snapshots, teams, and even entire organizations. There are a lot of statistics and rules involved in that process. And we don't want that to be a black box. So this page describes how the results come about.
 
 ## TLDR;
 
@@ -20,7 +20,7 @@ Below is a screenshot of one core factor (**Team Effectiveness**) and three of i
 
 <img src="https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png" alt="drawing" width="100%"/>
 
-The Scrum Team Survey is based on psychometric scales. Each scale consists of two or more questions that are designed to measure a concept. Examples of such concepts are **Team Morale**, **Team Effectiveness**, and so on. Learn more about our model [here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model).
+Columinity is based on psychometric scales. Each scale consists of two or more questions that are designed to measure a concept. Examples of such concepts are **Team Morale**, **Team Effectiveness**, and so on. Learn more about our model [here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model).
 
 ## How do we calculate the scores per participant?
 
