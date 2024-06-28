@@ -20,7 +20,12 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 # Frequently Asked Questions
 
-- [Why are there no arrows from various management factors to Management Support?](wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support%3F)
+- About the model
+  - [Why are there no arrows from various management factors to Management Support?](wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support%3F)
+- About calculations
+  - [Why are higher‐order factors all trending up or down while team effectiveness goes in the other direction?](wiki/Why-are-higher‐order-factors-all-trending-up-or-down-while-team-effectiveness-goes-in-the-other-direction%3F)
+  - [Why are lower‐order factors all trending up or down while the higher‐order factor is trending in the other direction?](wiki/Why-are-lower‐order-factors-all-trending-up-or-down-while-the-higher‐order-factor-is-trending-in-the-other-direction%3F)
+  - [Why can a personal score for a factor fall outside the range of scores for that team?](wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team%3F)
 
 # Support 
 
