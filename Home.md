@@ -5,7 +5,7 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 # About our models
   - [How to understand our model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model)
   - [How questions link to factors](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)
-# How we calculate things
+# How we calculate scores
   - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
   - [How we aggregate results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
   - [How the "Impact" scores are calculated](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-%22impact%22-score-is-calculated)
