@@ -2,16 +2,25 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 ![image](https://user-images.githubusercontent.com/39433533/189743909-1418db39-a8fa-45c4-9a06-03d34fe3cc7e.png)
 
-# Topics
+# About our models
 
 - [How to understand our model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model)
+- [How questions link to factors](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)
+
+# How we calculate things
+
 - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
 - [How we aggregate results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
 - [How the "Impact" scores are calculated](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-%22impact%22-score-is-calculated)
-- [How questions link to factors](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)
+
+# Security & Privacy
+
 - [Privacy & anonymity protections](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections)
-- [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
 
 # How to 
 
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
+
+# Support 
+
+- [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
