@@ -136,60 +136,6 @@ A challenge of data aggregation is that you're trying to summarize detailed, low
 
 In the aforementioned simple calculation of **Team Effectiveness**, we would calculate its score for each participant by averaging the participants' score for **Team morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. But this average would be based on only 3 data points and prone to bias. Instead, for each participant we take all 8 responses to the lower-order factors and calculate a mean average from that. This gives us 8 data points per participant and less bias.
 
-## Why can a personal score for a factor fall outside the range of scores for that team?
-
-This is a screenshot from a personal team report that illustrates a scenario where the personal score (in blue) falls outside of the range of scores for that team (in green)
-
-![image](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/009144d6-e8f6-4f71-9067-b5cc6f61c69e)
-
-While it may seem odd, it is designed to protect anonymity. If you hover over the green bar with the cursor, you learn that the green bar represents the 15 to 85% percentiles of scores. Thus, the green bar does not reflect the full range of scores in a team, but rather the scores above the lowest 15% and the scores below the highest 15%.
-
-We did this to protect the anonimity of members of your team who gave very low (or very high) scores. If teams know the full range of scores, they might be tempted to try to figure out who gave that lowest or highest score. By showing the 15-85% percentile instead, we offer a good impression of the range (15 to 85%) of most scores in the team, while avoiding singling out individuals with extreme scores.
-
-## Why are lower-order factors all trending up or down while the higher-order factor is trending in the other direction?
-
-In rare instances, you may encounter a scenario like this:
-
-<img src="https://user-images.githubusercontent.com/39433533/233637935-e5362af7-e416-43e2-ba6b-540a2007f3cc.png" alt="drawing" width="100%"/>
-
-Why does this happen? This results from how we calculate factor scores for lower-order and core factors. Consult [this topic](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores#why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower-order-factors) for more detail. One caveat of our approach is that its increased accuracy comes at the cost of less intuitive results in some scenarios like the abovementioned picture.
-
-In some teams, one set of members may rate a factor very high, whereas another set rates it very low (e.g., three scores of 10 and four scores of 90). Averages, like means and medians, lose meaning in such cases because there isn't an actual "average." In such teams, the results for lower-order factors that rely on 2, 3, or 4 questions will be much more prone to statistical bias than the higher-order factors that rely on many more data points (12 in the case of **Stakeholder Concern**). This statistical bias can lead to the erratic results shown above.
-
-We could resolve this issue superficially by simplifying our calculation of scores for core factors. Instead of using the full information, we could calculate the average of the lower-order factors. This would make the picture more intuitive. But it would also hide the erratic nature of the data underneath it. It would fix the visual issue but obscure a real problem in a team.
-
-To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team." Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar), you should interpret the average score with caution. It is more helpful in such cases to first discuss with your team why the scores vary so wildly. The members' experiences can differ, or people interpret the questions differently.
-
-## Why are higher-order factors all trending up or down while team effectiveness goes in the other direction?
-
-You may encounter a situation in which the five core factors of Agile/Scrum Team Effectiveness show a negative or positive trend, whereas "Team Effectiveness" shows the opposite trend. This may seem odd; if "Continuous Improvement," "Team Autonomy," "Stakeholder Concern," and other core factors show a positive (or negative) trend, how can team effectiveness show an opposite trend?
-
-To better understand this, it's important to understand that we calculate "Team Effectiveness" independently from the five core factors, meaning that "Team Effectiveness" is not calculated from those five preceding factors. Although we measure "Team Effectiveness" independently, our research shows that the five factors (e.g., "Management Support," "Responsiveness," etc.) predict a lot (between 60-75%) of the variance in "Team Effectiveness" on average across teams and organizations. So for a fairly simple model - with five factors - we can predict quite a substantial amount of the actual team effectiveness. At the same time, any model is necessarily a simplification of a much more complex world. Other factors outside our model also influence team effectiveness. While increases in the five core factors are usually accompanied by increases in effectiveness (and vice versa), this is not always the case.
-
-If you find you have results like this, the following is useful to do with teams:
-
-- Explore what else seems to be going on in or around this team that may influence the results beyond the model. If you discover an important factor that isn't included in the model, please let us know at info@columinity.com. We're always trying to make the model more comprehensive.
-- If "Team Effectiveness" is entirely based on surveys from team members, it is possible that the results are biased. Sometimes, team members are overly optimistic or pessimistic, which may influence their self-rated scores for "Team Morale" and "Stakeholder Satisfaction." We highly recommend also inviting stakeholders to offer their perspectives, as they can counter such biases.
-- "Team Effectiveness" may lag in trends on other factors. So the five core factors trends may manifest more clearly for Team Effectiveness a few months from now. 
-
-## Why is the average score not always in the middle of the range?
-
-Teams with a subscription can see their team's range of scores in addition to the average result. This is useful for getting a sense of the distribution of scores. If the average score is 70 and the range falls between 65 and 75, the team has a high level of consensus. But if the range goes from 30 to 90 with the same average, it means that some people gave very low scores and others gave very high ones.
-
-An extreme example is shown below and is useful to explain why this happens. 
-
-![image002](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/46944234-494e-4264-b73c-a5bdc99d6f64)
-
-In the example, the stakeholders (yellow) score 70 on average for "Stakeholder Concern." Their scores (the yellow bar) range from 7 to about 9, so the average is clearly not in the middle of the yellow bar. Why does this happen?
-
-This snapshot's (fictional) data shows that the three stakeholders gave an average score of 70, 70, and 100. This results in:
-
-- A median average of 70 
-- The lowest end of the range is calculated with the 15% percentile and is 70
-- The highest end of the range is calculated with the 85% percentile and is 91
-
-These results correspond with the screenshot. The fact that the average falls all the way on the left of its range indicates that the underlying [distribution is strongly positively skewed](https://en.wikipedia.org/wiki/Skewness). Or, more simply put, most scores cluster around the low end (or the high end) instead of somewhere in the middle. The range is helpful in this case because it helps us understand the distribution of scores and how to interpret it. If the average score falls in the middle of the range, this indicates a [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution). The scores in such distributions cluster around the middle with a few at the lower end and a similar number at the higher end. In our tool, distributions often become more normal as more people participate. So the more participants you have, the more normal the distribution tends to be. On the other hand, with relatively few participants you often end up with a positively or negatively skewed distribution. This doesn't impact the meaning of your scores.
-
 ## How do we reduce bias from social desirability?
 
 A problem with self-reported questionnaires is that they are sensitive to bias. Some participants may be eager to "do well" on a survey, whereas others are overly optimistic or overly pessimistic. There is no perfect way to prevent this. A well-known method in survey design is to include some questions in the survey that allow us to measure some of this bias and then control for it in our calculations. For this, we use 2 questions from the SDRS-5 scale for social desirability by Hays, Hayashi & Steward (1989).
