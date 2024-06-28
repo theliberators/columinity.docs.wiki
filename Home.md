@@ -21,6 +21,9 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
+# Frequently Asked Questions
+
+
 # Support 
 
 - [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
