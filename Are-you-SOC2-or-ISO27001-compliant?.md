@@ -1,7 +1,7 @@
 We take security and data protection very seriously at Columinity:
 
 - We fully comply with the European General Data Protection Regulation (GPDR), the world's strongest privacy and data protection law. This law restricts our ability to collect personal data and requires strong protections. Moreover, it requires full transparency in what kind of personal data we collect and how we process it, as we do in our [data protection agreements](https://columinity.com/legal) (DPA).
-- We are compliant with IASME Institute Cyber Essentials. Our company has been audited. The report is [available here](https://columinity.com/assets/security/cyberessentials.pdf).
+- We are compliant with [IASME Institute Cyber Essentials](https://iasme.co.uk/cyber-essentials/). Our company has been audited. The report is [available here](https://columinity.com/assets/security/cyberessentials.pdf).
 - Each year, an external security firm attempts to breach our systems. No serious issues have been found, and we are happy to share their findings in a personal Zoom call.
 - We have an expansive internal security policy to ensure that we are aware of attack surfaces and limit them as much as possible.
 - We have designed Columinity from the ground up to collect as little personal data as possible. Our principle is: "The less we know about you, the better". At the time of writing, this concerns only optional email addresses.
