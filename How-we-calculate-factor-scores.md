@@ -128,14 +128,6 @@ Why is this helpful? We feel it offers evidence-based guidance on what is most l
 
 The screenshot at the top of this post shows the **Stakeholder Concern** improved by 6 points, and that **Team Effectiveness** improved by 14 points. There is little magic behind this calculation. We simply take the current factor score for each factor and compare it to the factor score from the previous period (e.g. 3 months before, 6 months before).
 
-## Why is the score for a core factor not the mean of its lower-order factors?
-
-Sharp users have wondered why it is that the scores of the various core factors are different from the means of their lower-order factors. The screenshot provides a nice example of this. The scores for the lower-order factors of **Team Effectiveness** are 72, 72, and 62 respectively. The mean of this is 68.6, which is indeed different from the score of 72 that is reported. This isn't a bug but a conscious decision on our part.
-
-A challenge of data aggregation is that you're trying to summarize detailed, low-level data with a single number. The quality of the resulting number depends on the quality and spread of underlying data points. For example, most of us know that averages are sensitive to extreme scores. A mean average can take a nosedive when even a single very low score exists in a larger set of high scores. One way to dampen this kind of bias is to maximize the number of data points used in analyses, which is what we always strive for. 
-
-In the aforementioned simple calculation of **Team Effectiveness**, we would calculate its score for each participant by averaging the participants' score for **Team morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. But this average would be based on only 3 data points and prone to bias. Instead, for each participant we take all 8 responses to the lower-order factors and calculate a mean average from that. This gives us 8 data points per participant and less bias.
-
 ## How do we reduce bias from social desirability?
 
 A problem with self-reported questionnaires is that they are sensitive to bias. Some participants may be eager to "do well" on a survey, whereas others are overly optimistic or overly pessimistic. There is no perfect way to prevent this. A well-known method in survey design is to include some questions in the survey that allow us to measure some of this bias and then control for it in our calculations. For this, we use 2 questions from the SDRS-5 scale for social desirability by Hays, Hayashi & Steward (1989).
