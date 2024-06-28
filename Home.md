@@ -27,6 +27,7 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
   - [Why are lower‐order factors all trending up or down while the higher‐order factor is trending in the other direction?](wiki/Why-are-lower‐order-factors-all-trending-up-or-down-while-the-higher‐order-factor-is-trending-in-the-other-direction%3F)
   - [Why can a personal score for a factor fall outside the range of scores for that team?](wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team%3F)
   - [Why is the score for a core factor not the mean of its lower‐order factors?](wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors%3F)
+  - [Why is the average score not always in the middle of the range?](wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range%3F)
 
 # Support 
 
