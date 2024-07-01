@@ -20,6 +20,8 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 
 # Frequently Asked Questions
 
+- About features
+  - [How can I demo Columinity?](wiki/How-can-I-demo-Columinity%3F)
 - About the model
   - [Why are there no arrows from various management factors to Management Support?](wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support%3F)
 - About calculations
