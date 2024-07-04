@@ -3,16 +3,17 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
 ![image](https://user-images.githubusercontent.com/39433533/189743909-1418db39-a8fa-45c4-9a06-03d34fe3cc7e.png)
 
 # About our models
-  - [How to understand our model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-to-understand-our-model)
-  - [How questions link to factors](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)
+  - [How to understand our model](wiki/How-to-understand-our-model)
+  - [How questions link to factors](wiki/How-the-questionnaire-links-to-factors)
 # How we calculate scores
-  - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
-  - [How we aggregate results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
-  - [How the "Impact" scores are calculated](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-%22impact%22-score-is-calculated)
+  - [How we calculate factor scores](wiki/How-we-calculate-factor-scores)
+  - [How we aggregate results](wiki/How-we-aggregate-results)
+  - [How the "Impact" scores are calculated](wiki/How-the-%22impact%22-score-is-calculated)
+  - [How do the 15‐85 percentiles work for scoring ranges?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges%3F)
 
 # Security & Privacy
 
-- [Privacy & anonymity protections](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections)
+- [Privacy & anonymity protections](wiki/Privacy-&-anonymity-protections)
 
 # How to 
 
@@ -31,7 +32,7 @@ Welcome to our Wiki! We use this wiki for more in-depth discussions of the funct
   - [Why is the score for a core factor not the mean of its lower‐order factors?](wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors%3F)
   - [Why is the average score not always in the middle of the range?](wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range%3F)
 - About security & privacy
-  - [Are you SOC2 or ISO27001 compliant?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Are-you-SOC2-or-ISO27001-compliant%3F)
+  - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant%3F)
 
 # Support 
 
