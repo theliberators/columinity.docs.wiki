@@ -5,6 +5,15 @@ The tables below show how the questions in our questionnaires for team members, 
 The majority of the questions were [developed as part of a peer-reviewed scientific study](https://dl.acm.org/doi/10.1145/3571849) that includes 13 case studies and data from 2.000 Scrum/Agile teams. Where possible, we adapted items from existing studies. A [full attribution](https://scrumteamsurvey.org/attribution) is available here. We also published a blog post that [outlines the process of how to develop a questionnaire](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf).
 
 **IMPORTANT: Our questionnaires are licensed under [Creative Commons BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You can learn from them, but you're not allowed to develop derivates or use them for commercial purposes (i.e. in your own commercial tool) without permission.**
+## A validated survey and attribution
+
+The majority of the questions were [developed as part of a peer-reviewed scientific study](https://dl.acm.org/doi/10.1145/3571849) that includes 13 case studies and data from 2.000 Scrum/Agile teams. Where possible, we adapted items from existing studies. A [full attribution](https://scrumteamsurvey.org/attribution) is available here. We also published a blog post that [outlines the process of how to develop a questionnaire](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf).
+
+**IMPORTANT: Our questionnaires are licensed under [Creative Commons BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You can learn from them, but you're not allowed to develop derivates or use them for commercial purposes (i.e. in your own commercial tool) without permission.**
+
+## A cautionary note
+
+Sometimes, teams want to learn exactly how each question connect with each factor. However, we caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. Its also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations and cultural contexts. Some questions will work really well for some teams, and not so well for others. If you get results for some factors that don't match your shared experience as a team, acknowledge this and move on to another factor. Otherwise you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
 
 ## Team Member Questionnaire
 
