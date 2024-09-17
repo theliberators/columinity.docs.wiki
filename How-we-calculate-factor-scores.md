@@ -1,3 +1,4 @@
+cd D:\Checkouts\columinity\columinity.api\API.IntegrationTests
 Columinity allows you to visualize how your teams are doing. We use a lot of data from individual participants and aggregate it into snapshots, teams, and even entire organizations. There are a lot of statistics and rules involved in that process. And we don't want that to be a black box. So this page describes how the results come about.
 
 ## TLDR;
@@ -31,13 +32,13 @@ Below is a breakdown of scores for two participants of a team, one team member, 
 | Team Morale 1              | 4.5           |               |
 | Team Morale 2              | 5.4           |               |
 | Team Morale 3              | 5.4           |               |
-| Stakeholder Happiness 1    | 5.5           |               |
-| Stakeholder Happiness 2    | 6.5           |               |
-| Stakeholder Happiness 3    | 6.5           |               |
+| Stakeholder Satisfaction 1    | 5.5           |               |
+| Stakeholder Satisfaction 2    | 6.5           |               |
+| Stakeholder Satisfaction 3    | 6.5           |               |
 | Stakeholders: Team Value 1 |               | 6             |
 | Stakeholders: Team Value 2 |               | 5             |
 
-This table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Happiness**, and **Stakeholders: Team Value**. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions of the lower-order factors together. Note that team members and stakeholders receive different questions, hence the empty cells.
+This table shows the questions and results for three lower-order factors, **Team Morale**, **Stakeholder Satisfaction**, and **Stakeholders: Team Value**. The core factor **Team Effectiveness** is not measured with separate questions, but is based on all the questions of the lower-order factors together. Note that team members and stakeholders receive different questions, hence the empty cells.
 
 The grouping of questions into lower-order factors and a core factor is not arbitrary. We use Exploratory Factor Analysis (EFA), Confirmatory Factor Analysis (CFA), and Statistical Equation Modelling (SEM) to identify clusters of questions and factors in the data. [See our research paper](https://arxiv.org/pdf/1801.06475.pdf) for all excruciating technical details.
 
@@ -56,7 +57,7 @@ We follow this approach for all lower-order factors. For the core factor **Team 
 | **Team Morale**            |               |               |
 | Mean (1-7 scale)           | 5.1           |               |
 | Transformed (1-100 scale)   | 68.5          |               |
-| **Stakeholder Happiness**  |               |               |
+| **Stakeholder Satisfaction**  |               |               |
 | Mean (1-7 scale)           | 6.2           |               |
 | Transformed (1-100 scale)   | 86.2          |               |
 | **Stakeholders: Team Value**|               |               |
@@ -66,13 +67,13 @@ We follow this approach for all lower-order factors. For the core factor **Team 
 | Mean (1-7 scale)           | 5.6           | 5.5           |
 | Transformed (1-100 scale)   | 77.3          | 75.0          |
 
-So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Happiness** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
+So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Satisfaction** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
 
 ## How do we calculate the scores per team?
 
 So now that we have individual-level scores for the factors, we can aggregate this to the team level. Below is a table of individual-level scores from 7 team members and 4 stakeholders from our demo team.
 
-| Participant    | Team Effectiveness | Team Morale | Stakeholders: Team Value | Stakeholder Happiness |
+| Participant    | Team Effectiveness | Team Morale | Stakeholders: Team Value | Stakeholder Satisfaction |
 |----------------|--------------------|-------------|------------------------|-----------------------|
 | Team Member 1  | 77,3               | 68,5        |                        | 86,2                  |
 | Team Member 2  | 77,7               | 74,7        |                        | 80,5                  |
@@ -94,23 +95,25 @@ We arrive at the team-level score for **Team Effectiveness** by:
 2. Calculating the median average
 3. Round to the nearest integer
 
-So this results in a score of 72 for **Team Effectiveness** for this team. And also 72 for **Team Morale**, 63 for **Stakeholder Happiness**, and 72 for **Stakeholders: Team Value**. This matches the scores in the screenshot.
+So this results in a score of 72 for **Team Effectiveness** for this team. And also 72 for **Team Morale**, 63 for **Stakeholder Satisfaction**, and 72 for **Stakeholders: Team Value**. This matches the scores in the screenshot.
 
 Why do we calculate the *median* and not the *mean* for the team-level average? The reason is that median averages are much less susceptible to extreme scores, especially for smaller groups of scores (~20). A mean-based average can dive down or soar up due to a single highly dissatisfied or satisfied participant, whereas a median remains more stable and requires more low or high scores to tilt more strongly up or down. We felt that this was a particular risk for team-level scores, so we used *medians* here.
 
 ### When multiple snapshots for a team are combined (stacked)
 
-Under "Settings" in the Team Report, the option "Combine snapshots" allows teams to combine historical snapshots (up to 12 months) back into the same view. This is useful when a team does many partial measurements and wants to get an overall view that combines data from all those measurements. 
+Under "Settings" in the Team Report, the option "Combine snapshots" allows teams to combine historical snapshots (up to 12 months) back into the same view. This is useful when a team does many partial measurements and wants to get an overall view that combines data from all those measurements. Our algorithm stacks all historical snapshots for up to 12 months and takes each known factor's most recent value. See below:
 
-| Measurement | Team Effectiveness | Team Morale | Stakeholder Happiness |
+| Measurement | Team Effectiveness | Team Morale | Stakeholder Satisfaction |
 |----------------|--------------------|-------------|------------------------|
-| June  |                |         |                        | 40
-| July  |                | 80        |                        | 
+| June (N=10) | 40               |         |                        | 40
+| July (N=10)  | 80               | 80        |                        | 
 | **Reported score**         | **60**             | **80**        | **40**                   |
+
+You may notice in this table that the most recent value is used for "Team Morale" and "Stakeholder Satisfaction" but not for "Team Effectiveness". "Team Effectiveness" is a higher-order factor in our model, meaning that it is calculated from the results of its lower-order factors, "Team Morale" and "Stakeholder Satisfaction". Taking the most recent "Team Effectiveness" value only makes sense when all its lower-order factors are measured each time. However, since we can't assume that teams do this, we calculate "Team Effectiveness" as the mean average of the most recent value of its lower-order factors, weighted by the number of participants in each measurement (in this case, 40 + 80 / 2 = 60). This approach ensures that the core factors always represent a moving average of the most recent data and are not based only on partial results.
 
 ## How do we calculate scores for multiple teams together?
 
-If you use the Team Dashboard that is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers? Here are the scores for three teams on **Team Effectiveness**:
+If you use the Team Dashboard, which is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers? Here are the scores for three teams on **Team Effectiveness**:
 
 | Participant      | Team Effectiveness | Size |
 |------------------|--------------------|------|
@@ -122,7 +125,7 @@ If you use the Team Dashboard that is available to subscribers, you can also vie
 
 The procedure is quite straightforward. We:
 
-1. For each team in the selection, we load the most recent measurement/snapshot of this team within the requested date range
+1. For each team in the selection, we load the most recent measurement/snapshot of this team within the requested date range (if multiple snapshots for a team exist in the period, we combine their results as described here)
 2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
 3. Round to the nearest integer for readability
 
