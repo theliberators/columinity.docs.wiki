@@ -68,7 +68,7 @@ We follow this approach for all lower-order factors. For the core factor **Team 
 
 So Team Member 1 scores 69 for **Team Morale**, 86 for **Stakeholder Happiness** and 77 for **Team Effectiveness**. Stakeholder 1 scored a 75 on **Stakeholders: Team Value** and **Team Effectiveness**.
 
-## How do we calculate the scores per participant?
+## How do we calculate the scores per team?
 
 So now that we have individual-level scores for the factors, we can aggregate this to the team level. Below is a table of individual-level scores from 7 team members and 4 stakeholders from our demo team.
 
