@@ -98,6 +98,16 @@ So this results in a score of 72 for **Team Effectiveness** for this team. And a
 
 Why do we calculate the *median* and not the *mean* for the team-level average? The reason is that median averages are much less susceptible to extreme scores, especially for smaller groups of scores (~20). A mean-based average can dive down or soar up due to a single highly dissatisfied or satisfied participant, whereas a median remains more stable and requires more low or high scores to tilt more strongly up or down. We felt that this was a particular risk for team-level scores, so we used *medians* here.
 
+### When multiple snapshots for a team are combined (stacked)
+
+Under "Settings" in the Team Report, the option "Combine snapshots" allows teams to combine historical snapshots (up to 12 months) back into the same view. This is useful when a team does many partial measurements and wants to get an overall view that combines data from all those measurements. 
+
+| Measurement | Team Effectiveness | Team Morale | Stakeholder Happiness |
+|----------------|--------------------|-------------|------------------------|
+| June  |                |         |                        | 40
+| July  |                | 80        |                        | 
+| **Reported score**         | **60**             | **80**        | **40**                   |
+
 ## How do we calculate scores for multiple teams together?
 
 If you use the Team Dashboard that is available to subscribers, you can also view reports that aggregate multiple teams together. So how do we calculate these numbers? Here are the scores for three teams on **Team Effectiveness**:
