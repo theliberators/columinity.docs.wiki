@@ -107,6 +107,7 @@ Under "Settings" in the Team Report, the option "Combine snapshots" allows teams
 |----------------|--------------------|-------------|------------------------|
 | June (N=10) | 40               |         |                        | 40
 | July (N=10)  | 80               | 80        |                        | 
+| | | | 
 | **Reported score**         | **60**             | **80**        | **40**                   |
 
 You may notice in this table that the most recent value is used for "Team Morale" and "Stakeholder Satisfaction" but not for "Team Effectiveness". "Team Effectiveness" is a higher-order factor in our model, meaning that it is calculated from the results of its lower-order factors, "Team Morale" and "Stakeholder Satisfaction". Taking the most recent "Team Effectiveness" value only makes sense when all its lower-order factors are measured each time. However, since we can't assume that teams do this, we calculate "Team Effectiveness" as the mean average of the most recent value of its lower-order factors, weighted by the number of participants in each measurement (in this case, 40 + 80 / 2 = 60). This approach ensures that the core factors always represent a moving average of the most recent data and are not based only on partial results.
@@ -125,7 +126,7 @@ If you use the Team Dashboard, which is available to subscribers, you can also v
 
 The procedure is quite straightforward. We:
 
-1. For each team in the selection, we load the most recent measurement/snapshot of this team within the requested date range (if multiple snapshots for a team exist in the period, we combine their results as described here)
+1. For each team in the selection, we load the most recent measurement/snapshot of this team within the requested date range (if multiple snapshots for a team exist in the period, we combine their results as described under "When multiple snapshots for a team are combined (stacked)".
 2. For each factor in our model, we calculate a weighted mean average. The weight is determined by the size of each team.
 3. Round to the nearest integer for readability
 
