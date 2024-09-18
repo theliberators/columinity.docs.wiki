@@ -17,4 +17,5 @@ To diagnose this in your team, go to the Team Report and toggle "Show range of s
 
 - If a factor has a wide distribution of scores and is flagged for it, interpret the other factors first.
 - A wide distribution indicates disagreement or at least very different views on the same team. Addressing this is essential.
+- You may notice that different subgroups (e.g., team members and stakeholders) have different perspectives. This is useful information.
 - The conversation is ultimately more important than the actual number. Do the members in the team recognize the results? Why is it what it is? What can be done to improve it?
