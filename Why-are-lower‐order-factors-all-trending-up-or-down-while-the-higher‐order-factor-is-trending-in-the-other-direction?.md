@@ -8,19 +8,7 @@ In some teams, one set of members may rate a factor very high, whereas another s
 
 We could resolve this issue superficially by simplifying our calculation of scores for core factors. Instead of using the full information, we could calculate the average of the lower-order factors. This would make the picture more intuitive. However, it would also hide the complex nature of the data underneath it. It would fix the visual issue but obscure a real problem in a team.
 
-## Statistical example
-The histogram below shows the scores for 3 participants on five sub-factors of Stakeholder Concern. It is based on a real team.
-
-![unnamed](https://github.com/user-attachments/assets/c96a9ba3-1c61-4cc4-9d43-f93d8a042721)
-
-The histogram clearly shows substantial disagreement among participants or at least very different perspectives. More of the scores either fall on the left or the right than in the middle. With this distribution, what is the most accurate single number to summarize the "Stakeholder Concern" score?
-
-- Our current algorithm offers 3.15
-- The median average of all scores is 3.67
-- The mean average of all scores is 2.71
-- If we calculate median averages for each sub-factor first and then take the median average of those 5 values, we get 4.1
-
-Each strategy gives a slightly different number. Which is the most accurate? The most straightforward approach is the fourth option. You could take a calculator and average the values from the five sub-factors. However, this approach takes averages of averages and loses a lot of information about the underlying distribution in the process. The resulting 4.1 also gives more weight to the six higher scores than the nine lower scores and is thus biased. Similarly, the mean average (third approach) is too biased toward the other end. The 3.15 of our current approach is most reflective of the true "middle" of the scores, although it is less intuitive to calculate manually.
+A more detailed statistical explanation of why this happens is available [here](/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower%E2%80%90order-factors%3F#statistical-example)
 
 ## How to know if this is happening to your team
 To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team." Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar), you should interpret the average score with caution. It is more helpful in such cases to first discuss with your team why the scores vary so wildly. The members' experiences can differ, or people interpret the questions differently.
