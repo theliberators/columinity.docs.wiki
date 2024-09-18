@@ -5,7 +5,7 @@ A challenge of data aggregation is that you're trying to summarize detailed, low
 In the aforementioned simple calculation of Team Effectiveness, we would calculate its score for each participant by averaging the participants' score for Team morale, Stakeholder Happiness, and Stakeholders: Team Value. But this average would be based on only 3 data points and prone to bias. Instead, for each participant we take all 8 responses to the lower-order factors and calculate a mean average from that. This gives us 8 data points per participant and less bias.
 
 ## Statistical example
-The histogram below shows the scores for 3 participants on five sub-factors of Stakeholder Concern. It is based on a real team.
+The histogram below shows the scores for three participants on five sub-factors of "Stakeholder Concern" (15 data points). It is based on a real team.
 
 ![unnamed](https://github.com/user-attachments/assets/c96a9ba3-1c61-4cc4-9d43-f93d8a042721)
 
