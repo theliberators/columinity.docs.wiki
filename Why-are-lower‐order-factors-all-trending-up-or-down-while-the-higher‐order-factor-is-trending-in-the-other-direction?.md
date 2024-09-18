@@ -6,7 +6,7 @@ Why does this happen? This results from how we calculate factor scores for lower
 
 In some teams, one set of members may rate a factor very high, whereas another set rates it very low (e.g., three scores of 10 and four scores of 90). Averages, like means and medians, lose meaning in such cases because there isn't an actual "average." In such teams, the results for lower-order factors that rely on 2, 3, or 4 questions will be much more prone to statistical bias than the higher-order factors that depend on many more data points (12 in the case of **Stakeholder Concern**). This statistical bias can lead to the erratic results shown above.
 
-We could resolve this issue superficially by simplifying our calculation of scores for core factors. Instead of using the full information, we could calculate the average of the lower-order factors. This would make the picture more intuitive. However, it would also hide the complex nature of the data underneath it. It would fix the visual issue but obscure a real problem in a team.
+We could resolve this issue superficially by simplifying our calculation of scores for core factors. Instead of using the full information, we could calculate the average of the lower-order factors. This would make the picture more intuitive. However, it would also hide the complex nature of the data underneath it. It would fix the visual issue but obscure a real problem (disagreement & different perspectives) in a team.
 
 A more detailed statistical explanation of why this happens is available [here](Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower%E2%80%90order-factors%3F#statistical-example)
 
