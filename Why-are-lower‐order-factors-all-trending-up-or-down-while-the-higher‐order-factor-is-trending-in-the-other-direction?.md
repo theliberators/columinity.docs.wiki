@@ -8,7 +8,7 @@ In some teams, one set of members may rate a factor very high, whereas another s
 
 We could resolve this issue superficially by simplifying our calculation of scores for core factors. Instead of using the full information, we could calculate the average of the lower-order factors. This would make the picture more intuitive. However, it would also hide the complex nature of the data underneath it. It would fix the visual issue but obscure a real problem in a team.
 
-A more detailed statistical explanation of why this happens is available [here](/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower%E2%80%90order-factors%3F#statistical-example)
+A more detailed statistical explanation of why this happens is available [here](Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower%E2%80%90order-factors%3F#statistical-example)
 
 ## How to know if this is happening to your team
 To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team." Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar), you should interpret the average score with caution. It is more helpful in such cases to first discuss with your team why the scores vary so wildly. The members' experiences can differ, or people interpret the questions differently.
