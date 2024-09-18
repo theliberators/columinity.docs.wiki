@@ -12,3 +12,9 @@ A more detailed statistical explanation of why this happens is available [here](
 
 ## How to know if this is happening to your team
 To diagnose this in your team, go to the Team Report and toggle "Show range of scores in my team." Generally speaking, if the range of scores for a factor is very wide (most or two-thirds of the full bar), you should interpret the average score with caution. It is more helpful in such cases to first discuss with your team why the scores vary so wildly. The members' experiences can differ, or people interpret the questions differently.
+
+## Practical recommendations
+
+- If a factor has a wide distribution of scores and is flagged for it, interpret the other factors first.
+- A wide distribution indicates disagreement or at least very different views on the same team. Addressing this is essential.
+- The conversation is ultimately more important than the actual number. Do the members in the team recognize the results? Why is it what it is? What can be done to improve it?
