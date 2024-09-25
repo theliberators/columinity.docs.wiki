@@ -28,7 +28,7 @@ The calculation follows these steps:
 
 1. Take all non-empty answers for a scale from all participants in the snapshot
 2. Calculate the median average
-3. Normalize the median average to a 1-100 scale (0 means that the median is 1, and 100 means the median is 7)
+3. Normalize the median average to a 1-100 scale (1 means that the median is 1, and 100 means the median is 7)
 
 We ignore missing values in the calculation. A missing value isn't treated as a 0 but as a NULL. This means it won't bias any calculations that divide or multiply by the number of observations (like a mean average). 
 
