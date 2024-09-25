@@ -48,7 +48,7 @@ For participant-level data, we use a median average instead of a mean average. T
 Another strategy would be to calculate a median average for each participant first, and then calculate another median of participant-level scores. Instead, we take all available answers (in this case 9) and calculate a median from that. This offers more data points (9 in the example) than a two-step process (two times 3 data points), and arguably more accurate results.
 
 # From snapshots to teams (Stacking)
-Teams generally inspect the results of a questionnaire in the Team Report (https://results.theliberatorsimproveyourteam.com). The Team Report shows the results of a selected snapshot to reflect the situation in a team at a particular moment in time. There are two scenarios where we aggregate multiple snapshots to the team level. The first is when teams used different selections of questions for different snapshots, and need to effectively merge the snapshots. The second scenario is when we want to show results across teams in the Team Dashboard and the Coaching Center, and we want to have data from all snapshots of all teams in a specific date range included.
+Teams generally inspect the results of a questionnaire in the Team Report (https://teamreport.columinity.com). The Team Report shows the results of a selected snapshot to reflect the situation in a team at a particular moment in time. There are two scenarios where we aggregate multiple snapshots to the team level. The first is when teams used different selections of questions for different snapshots, and need to effectively merge the snapshots. The second scenario is when we want to show results across teams in the Team Dashboard and the Coaching Center, and we want to have data from all snapshots of all teams in a specific date range included.
 
 A complication here is that a team may have several snapshots in a given period (say 3 months) that partially overlap. For example, a team may take a full questionnaire that measures all factors at one point and then use shorter versions that target specific factors at other points. The table below shows an example:
 
@@ -58,7 +58,7 @@ A complication here is that a team may have several snapshots in a given period 
 | team1-snapshot2 | 1 month ago | 6 | | 5 | | 
 | team1-snapshot3 | yesterday | 7 | 4 | | |
 
-We can't just calculate the average from these scores. Both factors 1 and 2 have more recent scores that should supersede earlier results. Effectively, the scores we should use when we calculate an aggregate for team1 should include the italic values only:
+We can't just calculate the average from these scores. Both factors 1 and 2 have more recent scores that should supersede earlier results and not drag teams down when newer scores are better. Effectively, the scores we should use when we calculate an aggregate for team1 should include the italic values only:
 
 | Snapshot | Date | Participants | Factor 1 | Factor 2 | Factor 3
 | --- | --- | :---: | :---: | :---: | :---: |
@@ -67,10 +67,10 @@ We can't just calculate the average from these scores. Both factors 1 and 2 have
 | team1-snapshot3 | yesterday | 7 | *4* | | |
 
 ## Consideration: use stacking to increase available information
-We call this procedure 'Stacking'. It allows us to combine multiple snapshots from a period (say the last 3 months) and use the most recent value for each factor that we find in all measures combined. The benefit of stacking is that it offers more information at the cost of added complexity. Without stacking, we would use the most recent snapshot for a team in a certain period (so only the score of 4 for factor 1).
+We call this procedure 'Stacking'. It allows us to combine multiple snapshots from a period (typically the past 12 months) and use the most recent value for each factor that we find in all measures combined. The benefit of stacking is that it offers more information at the cost of added complexity. Without stacking, we would use the most recent snapshot for a team in a certain period (so only the score of 4 for factor 1).
 
 # From teams to an organization
-With the Team Dashboard, it is possible to aggregate the results of multiple teams to organization-level results. It is also possible to group teams (e.g. into value streams) and see the aggregated results for each value stream. Thus, here we need to aggregate the results from multiple teams.
+With the Team Dashboard, it is possible to aggregate the results of multiple teams to organization-level results. It is also possible to group teams (e.g. into value streams) and see the aggregated results for each value stream. Thus, we need to aggregate the results from multiple teams here.
 
 The table below shows how we aggregate teams. For each team, we calculate factor scores from all the snapshots of that team in the selected period (i.e. past 3 months). We use "Stacking" to use the most recent measure for each factor from those snapshots (see above).
 
