@@ -28,9 +28,9 @@ The calculation follows these steps:
 
 1. Take all non-empty answers for a scale from all participants in the snapshot
 2. Calculate the median average
-3. Normalize the median average to a 0-100 scale (0 means that the median is 1, and 100 means the median is 7)
+3. Normalize the median average to a 1-100 scale (0 means that the median is 1, and 100 means the median is 7)
 
-We ignore missing values in the calculation. A missing value isn't treated as a 0 but as a NULL. This means it also won't bias any calculations that divide or multiply by the number of observations (like a mean average). 
+We ignore missing values in the calculation. A missing value isn't treated as a 0 but as a NULL. This means it won't bias any calculations that divide or multiply by the number of observations (like a mean average). 
 
 |team1-snapshot2 | Scale 1 Question 1 | Scale 1 Question 2 | Scale 1 Question 3 |
 |--- | :---: | :---: | :---: |
@@ -87,7 +87,7 @@ The calculation follows these steps:
 
 1. Take all non-empty scores for a factor
 2. Calculate the mean average and weigh it by the size of each team
-3. Normalize the mean average to a 0-100 scale (0 means that the mean is 1, and 100 means the mean is 7)
+3. Normalize the mean average to a 1-100 scale (1 means that the mean is 1, and 100 means the mean is 7)
 
 ## Consideration: use mean averages instead of median averages
 Instead of the mean average we use here, we could also use a median average like we did when aggregating participants into snapshots. It is true that mean averages are more susceptible to extreme scores. We opted for mean averages nonetheless for two reasons:
