@@ -13,6 +13,7 @@ Before you upload the .csv file, ensure that:
 - Remove the three examples in participantinvites.csv;
 - The file is comma-separated, meaning that columns are separated by commas, and each line ends with a line break;
 - The file cannot contain more than 50 invites or be larger than 500Kb;
+- Each row cannot exceed 100 characters;
 - If the file contains any validation errors, they will be returned;
 - Any email addresses already invited won't be invited again. If you want to re-invite someone, remove any existing invite first;
 - For privacy and security reasons, we urge you not to add more information to this file, such as person names or comments. Just stick to a list of e-mail addresses and types.
