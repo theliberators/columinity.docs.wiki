@@ -6,7 +6,7 @@ You can quickly invite your team members, stakeholders, and supporters by upload
 
 Now, provide a list of email addresses and roles ("TeamMember", "Stakeholder" or "Supporter") in this template, and upload it:
 
-[participantinvites.csv](https://github.com/theliberators/scrumteamsurvey.docs/files/15420332/participantinvites.csv)
+[participantinvites.csv](https://github.com/user-attachments/files/17255745/participantinvites.csv)
 
 Before you upload the .csv file, ensure that:
 
