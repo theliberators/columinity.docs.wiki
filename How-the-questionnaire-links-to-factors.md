@@ -12,7 +12,7 @@ The majority of the questions for this model were [developed as part of a peer-r
 
 ### Team Member Questionnaire
 
-|Core Factor                    |Question Name / Factor              |Question Label                                                                                                                         |Scrum (Software)|Scrum (Non-Software)|Agile|
+|Core Factor                    |Question Name / Factor              |Question Label                                                                                                                         |Scrum (Software)|Scrum (Non-Software)|Agile/Other|
 |----------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------|-----|
 |About Team                  |Colocation                             |Are the members of this team generally in the same room?                                                                               |X               |X                   |X    |
 |About You                   |Training                               |Have you received training on how to work with Scrum or Agile?                                                                         |X               |X                   |X    |
@@ -110,7 +110,7 @@ The majority of the questions for this model were [developed as part of a peer-r
 
 ### Stakeholder Questionnaire
 
-|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
+|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile/Other|
 |--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
 |Stakeholder Feedback|Quality 1            |What this team delivers is of high quality.                                          |X               |X                   |X    |
 |Stakeholder Feedback|Quality 2            |I am satisfied with the quality of what this team delivers.                          |X               |X                   |X    |
@@ -129,7 +129,7 @@ The majority of the questions for this model were [developed as part of a peer-r
 |Stakeholders Context|Stakeholder Type|What best describes your stake in what this team delivers?                           |X               |X                   |X    |
 
 ### Supporter Questionnaire
-|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
+|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile/Other|
 |--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
 |Management Support  |Management Support 1|People in a management position generally understand why this team works with Scrum. |X               |X                   |     |
 |Management Support  |Management Support 2|People in a management position help this team work with Scrum.                      |X               |X                   |     |
