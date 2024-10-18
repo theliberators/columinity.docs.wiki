@@ -152,8 +152,72 @@ The majority of the questions for this model were [developed as part of a peer-r
 
 ## Teamwork Quality Model
 
-This model aims to assess the quality of teamwork. Teams are “bounded social systems whose members are interdependent for a shared purpose, and who interact as a unit with other individuals and groups in achieving that purpose” ([Hackman, in Tindale et. al., 1999](https://psycnet.apa.org/doi/10.1037/1089-2699.3.4.313)). [Gladstein, 1984](https://doi.org/10.2307/2392936) and [Sundstrom, De Meuse, & Futrell, 1990](https://%20https//doi.org/10.1037/0003-066X.45.2.120) offer similar definitions. With this model, we quantify factors that are commonly identified as contributing to high-quality teamwork, such as task cohesion, task interdependence, task goal commitment, social cohesion, and more.
+This model aims to assess the quality of teamwork. Teams are “bounded social systems whose members are interdependent for a shared purpose, and who interact as a unit with other individuals and groups in achieving that purpose” ([Hackman, in Tindale et. al., 1999](https://psycnet.apa.org/doi/10.1037/1089-2699.3.4.313)). [Gladstein, 1984](https://doi.org/10.2307/2392936) and [Sundstrom, De Meuse, & Futrell, 1990](https://%20https//doi.org/10.1037/0003-066X.45.2.120) offer similar definitions. With this model, we quantify factors that are commonly identified as contributing to high-quality teamwork, such as task cohesion, task interdependence, task goal commitment, social cohesion, and more. The attributions for the various adapted measurements are available in Columinity itself (hover over a factor to see its attribution).
 
 **IMPORTANT: We are working to publish this model to a peer-reviewed academic publication. Until then, we consider it 'beta' in our environment. However, the model has already passed three rounds of validation (with 50, 200, and 800 teams), so we're quite confident that it measures teamwork quality and its factors accurately and reliably.**
 
+
+### Team Member Questionnaire
+|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
+|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
+|Teaming Support Structures|Cross-Functionality (Pooling) 1      |The members of this team have a clear understanding of each other's skills and expertise.                      |X     |X                   |X          |
+|Teaming Support Structures|Cross-Functionality (Pooling) 2      |Within this team, members know how to effectively combine their skills to achieve team goals.                  |X     |X                   |X          |
+|Teaming Support Structures|Cross-Functionality (Pooling) 3      |There is a high level of coordination and integration of skills within the team.                               |X     |X                   |X          |
+|Teaming Support Structures|Cross-Functionality (Skill) 1        |The members of this team have the skills needed to overcome the issues they face in their work.                 |X     |X                   |X          |
+|Teaming Support Structures|Cross-Functionality (Skill) 2        |Everyone on this team has enough training and/or experience for the work they do.                              |X     |X                   |X          |
+|Teaming Support Structures|Cross-Functionality (Skill) 3        |This team has all the skills it needs to achieve its goals.                                                    |X     |X                   |X          |
+|Teaming Support Structures|Dynamic Reteaming 1                  |Teams in our organization generally remain together for a year or more.                                        |X     |X                   |X          |
+|Teaming Support Structures|Dynamic Reteaming 2                  |In our organization, teams change frequently.                                                                  |X     |X                   |X          |
+|Teaming Support Structures|Dynamic Reteaming 4                  |The members of a team mostly remain with that team for a long time.                                            |X     |X                   |X          |
+|Teaming Support Structures|Dynamic Reteaming Support Structures 1|This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements).        |X     |X                   |X          |
+|Teaming Support Structures|Dynamic Reteaming Support Structures 2|Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration).|X     |X                   |X      |
+|Teaming Support Structures|Dynamic Reteaming Support Structures 3|This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools).|X     |X                   |X      |
+|Teaming Support Structures|Support for Team Autonomy 1         |People in a management position encourage this team to make our own choices rather than being told what to do.  |X     |X                   |X          |
+|Teaming Support Structures|Support for Team Autonomy 2         |People in a management position actively support this team to manage how we do our work.                        |X     |X                   |X          |
+|Teaming Support Structures|Team Compositional Autonomy 1       |Team members have a say over who is part of a (new) team.                                                      |X     |X                   |X          |
+|Teaming Support Structures|Team Compositional Autonomy 2       |When a new team is formed, the preferences of potential members are considered.                                 |X     |X                   |X          |
+|Teaming Support Structures|Team Compositional Autonomy 3       |Members are involved in the decision over who is in a team.                                                    |X     |X                   |X          |
+|Teamwork Quality        |Psychological Safety 2                |Members of this team are understanding when someone makes a mistake.                                           |X     |X                   |X          |
+|Teamwork Quality        |Psychological Safety 3                |In this team, it is easy to give open and honest feedback to each other.                                       |X     |X                   |X          |
+|Teamwork Quality        |Psychological Safety 4                |Members of this team make an effort to listen to each other's views.                                           |X     |X                   |X          |
+|Teamwork Quality        |Psychological Safety 1                |In this team, it is easy for members to bring up concerns.                                                     |X     |X                   |X          |
+|Teamwork Quality        |Relational Conflict 1                 |The members of this team often experience moments of friction with each other.                                  |X     |X                   |X          |
+|Teamwork Quality        |Relational Conflict 2                 |Different personalities in this team often clash or disagree with each other.                                   |X     |X                   |X          |
+|Teamwork Quality        |Relational Conflict 3                 |There are often moments of tension between members of this team.                                               |X     |X                   |X          |
+|Teamwork Quality        |Social Cohesion 1                     |Our team celebrates personal milestones (e.g. birthdays, childbirth, weddings, etc).                           |X     |X                   |X          |
+|Teamwork Quality        |Social Cohesion 2                     |This team often engages in social activities (e.g. teambuilding, social outings, games).                        |X     |X                   |X          |
+|Teamwork Quality        |Social Cohesion 3                     |Our team celebrates individual and collective achievements together.                                           |X     |X                   |X          |
+|Teamwork Quality        |Social Cohesion 4                     |Team members frequently undertake social activities together (e.g. getting coffee, lunch, Friday drinks).       |X     |X                   |X          |
+|Teamwork Quality        |Social Identification 1               |I feel committed to my team.                                                                                   |X     |X                   |X          |
+|Teamwork Quality        |Social Identification 2               |I am glad to be on this team.                                                                                  |X     |X                   |X          |
+|Teamwork Quality        |Social Identification 3               |I identify with this team.                                                                                     |X     |X                   |X          |
+|Teamwork Quality        |Task Cohesion 1                       |Our team is united in trying to reach its performance goals.                                                   |X     |X                   |X          |
+|Teamwork Quality        |Task Cohesion 2                       |I'm happy with my team's level of commitment to the task.                                                      |X     |X                   |X          |
+|Teamwork Quality        |Task Cohesion 3                       |Our team members have similar ambitions for the performance of our team.                                        |X     |X                   |X          |
+|Teamwork Quality        |Task Interdependence 1                |The work done by members of this team depends on the progress of other members.                                 |X     |X                   |X          |
+|Teamwork Quality        |Task Interdependence 2                |Other members of my team depend on the work I do to perform their tasks.                                        |X     |X                   |X          |
+|Teamwork Quality        |Team Goal Commitment 1                |I am committed to pursuing the team's goal.                                                                    |X     |X                   |X          |
+|Teamwork Quality        |Team Goal Commitment 2                |I think it is important to reach the team's goal.                                                              |X     |X                   |X          |
+|Teamwork Quality        |Team Goal Commitment 3                |I really care about achieving the team's goal.                                                                 |X     |X                   |X          |
+|Teamwork Quality        |Work Disruptions 1                    |I am frequently interrupted in my work for this team by other issues.                                           |X     |X                   |X          |
+|Teamwork Quality        |Work Disruptions 2                    |I struggle to concentrate on tasks for this team due to disruptions (questions, meetings, emails, etc.).        |X     |X                   |X          |
+|Teamwork Quality        |Work Disruptions 3                    |Getting distracted from the work I do for this team is a common occurrence.                                     |X     |X                   |X          |
+|Teamwork Quality        |Work Focus 1                          |I am able to focus on high-priority tasks.                                                                     |X     |X                   |X          |
+|Teamwork Quality        |Work Focus 2                          |On most workdays, I can maintain focus on my tasks.                                                            |X     |X                   |X          |
+|Teamwork Quality        |Work Focus 3                          |On most workdays, I am able to sustain attention on my tasks without difficulty.                                |X     |X                   |X          |
+|Outcomes               |Stakeholder Satisfaction 1            |Stakeholders are generally happy with the software this team delivers.                                         |X     |                    |           |
+|Outcomes               |Stakeholder Satisfaction 2            |Stakeholders are generally happy with how fast this team responds to their needs.                               |X     |X                   |X          |
+|Outcomes               |Stakeholder Satisfaction 3            |Our stakeholders compliment us with the value that we deliver to them.                                         |X     |X                   |X          |
+|Outcomes               |Stakeholder Satisfaction 4            |Stakeholders are generally happy with what this team delivers.                                                 |      |X                   |           |
+|Outcomes               |Team Morale 1                         |I am proud of the work that I do for this team..                                                                                     |X     |X                   |X          |
+|Outcomes               |Team Morale 2                         |I am enthusiastic about the work that I do for this team..                                                                                       |X     |X                   |X          |
+|Outcomes               |Team Morale 3                         |I find the work that I do for this team full of meaning and purpose.                                                            |X     |X                   |X          |
+|Outcomes               |Team Performance 1                         |This team achieves its assigned performance goals.                                                                      |X     |X                   |X          |
+|Outcomes               |Team Performance 2                         |This team produces quality work.                                                                     |X     |X                   |X          |
+|Outcomes               |Team Performance 3                         |This team is productive..                                                                     |X     |X                   |X          |
+
+### Stakeholder Questionnaire
+
+
+### Supporter Questionnaire
 
