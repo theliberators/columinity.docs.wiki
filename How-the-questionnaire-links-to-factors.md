@@ -237,3 +237,10 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 
 ### Supporter Questionnaire
 
+|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
+|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
+|Supporting Leadership       |Supporting Leadership 1    |It is important for me to create a sense of community among employees.              |X                |X                   |X          |
+|Supporting Leadership       |Supporting Leadership 2    |I spend time to form quality relationships with this team.                          |X                |X                   |X          |
+|Supporting Leadership       |Supporting Leadership 3    |I frequently interact with this team to learn where they need my support.           |X                |X                   |X          |
+|Support For Team Autonomy   |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.  |X                |X                   |X          |
+|Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
