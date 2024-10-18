@@ -218,6 +218,22 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 
 ### Stakeholder Questionnaire
 
+|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
+|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
+|Stakeholder Feedback |Quality 1        |What this team delivers is of high quality.                                          |X                |X                   |X          |
+|Stakeholder Feedback |Quality 2        |I am satisfied with the quality of what this team delivers.                          |X                |X                   |X          |
+|Stakeholder Feedback |Quality 3        |When the team delivers a new version, it is usually free of serious bugs.            |X                |                    |X          |
+|Stakeholder Feedback |Quality 4        |When the team delivers a new version, it is usually free of serious issues.          |                 |X                   |           |
+|Stakeholder Feedback |Responsiveness 1 |I frequently meet or interact with members of this team.                             |X                |X                   |X          |
+|Stakeholder Feedback |Responsiveness 2 |I have a good sense of what this team is working on.                                 |X                |X                   |X          |
+|Stakeholder Feedback |Responsiveness 3 |When I have an idea or suggestion, members of the team are available to listen to me.|X                |X                   |X          |
+|Stakeholder Feedback |Responsiveness 4 |The team frequently asks for my feedback, ideas or thoughts.                         |X                |X                   |X          |
+|Stakeholder Feedback |Release Frequency 1|This team frequently delivers new versions.                                          |X                |X                   |X          |
+|Stakeholder Feedback |Release Frequency 2|I am satisfied with how often new versions are released.                             |X                |X                   |X          |
+|Stakeholder Feedback |Release Frequency 3|The frequency of new releases is good enough for my needs.                           |X                |X                   |X          |
+|Stakeholder Feedback |Team Value 1     |I am satisfied with the value that this teams delivers.                              |X                |X                   |X          |
+|Stakeholder Feedback |Team Value 2     |I am happy with the value that this team delivers every Sprint.                      |X                |X                   |           |
+|Stakeholder Feedback |Team Value 3     |I am happy with the value that this team delivers every iteration.                   |                 |                    |X          |
 
 ### Supporter Questionnaire
 
