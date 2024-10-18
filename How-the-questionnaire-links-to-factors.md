@@ -15,7 +15,9 @@ The majority of the questions were [developed as part of a peer-reviewed scienti
 
 Sometimes, teams want to learn exactly how each question connect with each factor. However, we caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. Its also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations and cultural contexts. Some questions will work really well for some teams, and not so well for others. We work hard to retain those questions that work best for most teams. If you get results for some factors that don't match your shared experience as a team, acknowledge this and move on to another factor. Otherwise you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
 
-## Team Member Questionnaire
+## Agile/Scrum Team Effectiveness Model
+
+### Team Member Questionnaire
 
 |Core Factor                    |Question Name / Factor              |Question Label                                                                                                                         |Scrum (Software)|Scrum (Non-Software)|Agile|
 |----------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|----------------|--------------------|-----|
@@ -113,7 +115,7 @@ Sometimes, teams want to learn exactly how each question connect with each facto
 |Outcomes                    |Team Morale 2                          |I am enthusiastic about the work that I do for this team.                                                                              |X               |X                   |X    |
 |Outcomes                    |Team Morale 3                          |I find the work that I do for this team full of meaning and purpose.                                                                   |X               |X                   |X    |
 
-## Stakeholder Questionnaire
+### Stakeholder Questionnaire
 
 |Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
 |--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
@@ -133,7 +135,7 @@ Sometimes, teams want to learn exactly how each question connect with each facto
 |Stakeholder Feedback|Team Value 3         |I am happy with the value that this team delivers every iteration.                   |                |                    |X    |
 |Stakeholders Context|Stakeholder Type|What best describes your stake in what this team delivers?                           |X               |X                   |X    |
 
-## Supporter Questionnaire
+### Supporter Questionnaire
 |Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile|
 |--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
 |Management Support  |Management Support 1|People in a management position generally understand why this team works with Scrum. |X               |X                   |     |
