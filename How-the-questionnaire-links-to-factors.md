@@ -6,6 +6,12 @@ The tables below show how the questions in our questionnaires for team members, 
 
 Sometimes, teams want to learn exactly how each question connect with each factor. However, we caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. Its also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations and cultural contexts. Some questions will work really well for some teams, and not so well for others. We work hard to retain those questions that work best for most teams. If you get results for some factors that don't match your shared experience as a team, acknowledge this and move on to another factor. Otherwise you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
 
+## Models
+
+- [Agile/Scrum Team Effectiveness Model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors#https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
+- [Teamwork Quality Model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
+
+
 ## Agile/Scrum Team Effectiveness Model
 
 The majority of the questions for this model were [developed as part of a peer-reviewed scientific study](https://dl.acm.org/doi/10.1145/3571849) that includes 13 case studies and data from 2.000 Scrum/Agile teams. Where possible, we adapted items from existing studies. A [full attribution](https://scrumteamsurvey.org/attribution) is available here. We also published a blog post that [outlines the process of how to develop a questionnaire](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf).
