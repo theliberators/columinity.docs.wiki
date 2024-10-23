@@ -1,4 +1,3 @@
-cd D:\Checkouts\columinity\columinity.api\API.IntegrationTests
 Columinity allows you to visualize how your teams are doing. We use a lot of data from individual participants and aggregate it into snapshots, teams, and even entire organizations. There are a lot of statistics and rules involved in that process. And we don't want that to be a black box. So this page describes how the results come about.
 
 ## TLDR;
