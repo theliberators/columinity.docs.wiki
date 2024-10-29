@@ -38,3 +38,6 @@ Columinity works best when at least the majority of a team, along with stakehold
 - **Let us send the invites**. The second approach is to let Columinity send personalized invitations. This necessarily requires the email addresses of the people to invite. They receive an email with a unique token that allows Columinity to link their answers to an open invite. For usability, we also report in the Teams Dashboard which invites have been fulfilled. But this is *never* linked to the answers provided for that invite. This approach is entirely anonymous from the perspective of anyone using Columinity. However, with our full access to the database and log files, we can theoretically identify an individual's answers with some effort if we know the full e-mail address used for the invite.
 
 When you choose to let us send invites, it is important to note that we do not store the actual email addresses you provide. Instead, we store a "hash" of the email address (with SHA256). This is a cryptographically irreversible code that is unique for each e-mail address. So, even we, with full access to the database, cannot reverse a hash back into the original email address. But we can use the hash to determine if an email address has already participated.
+
+## Low-trust mode
+
