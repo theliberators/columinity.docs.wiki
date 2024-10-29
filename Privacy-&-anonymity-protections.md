@@ -47,7 +47,9 @@ Finally, Columinity features a 'low-trust mode'. Teams can enable it when they h
 - The list of invitees for a snapshot is completely anonymized.
 - Access to the Team Report for this team requires a pin code (set by the team).
 
-Low-trust mode can only be turned on and off by the teams themselves. Teams that have it enabled are marked with an icon in the overview:
+Once a team has enabled low-trust mode, only they can turn it off (as doing so requires the pin code).
+
+Teams that have it enabled are marked with an icon in the overview:
 ![image](https://github.com/user-attachments/assets/1b974620-d631-42fc-a627-7f90ecdc3d88)
 
 If a team turns on low-trust mode, it indicates that teams have concerns about how their data will be used within the organization. Consequently, some functionality may be limited. As only teams can turn this off, we highly recommend directly engaging with teams and their concerns.
