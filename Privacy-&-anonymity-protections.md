@@ -37,7 +37,17 @@ Columinity works best when at least the majority of a team, along with stakehold
 - **Distribute participation links**: The most anonymous approach is with the "Invite links" we share in the Team Report and the Teams Dashboard (per snapshot). This link contains a unique key that ties the participant's answers to the proper snapshot and team. This approach does not require email addresses at all. If the participants also don't provide their email addresses as part of the survey, they are entirely anonymous - even to us with full access to the database and logs.
 - **Let us send the invites**. The second approach is to let Columinity send personalized invitations. This necessarily requires the email addresses of the people to invite. They receive an email with a unique token that allows Columinity to link their answers to an open invite. For usability, we also report in the Teams Dashboard which invites have been fulfilled. But this is *never* linked to the answers provided for that invite. This approach is entirely anonymous from the perspective of anyone using Columinity. However, with our full access to the database and log files, we can theoretically identify an individual's answers with some effort if we know the full e-mail address used for the invite.
 
-When you choose to let us send invites, it is important to note that we do not store the actual email addresses you provide. Instead, we store a "hash" of the email address (with SHA256). This is a cryptographically irreversible code that is unique for each e-mail address. So, even we, with full access to the database, cannot reverse a hash back into the original email address. But we can use the hash to determine if an email address has already participated.
+When you choose to let us send invites, it is essential to note that we do not store the actual email addresses you provide. Instead, we store a "hash" of the email address (with SHA256). This is a cryptographically irreversible code that is unique for each e-mail address. So, even we, with full access to the database, cannot reverse a hash back into the original email address. However, we can use the hash to determine whether an email address has participated.
 
 ## Low-trust mode
+Finally, Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. It can be turned on by a team in their Team Report ("Settings" > "Team Privacy Settings"). When enabled:
 
+- The Teams Dashboard no longer shows the differences in scores with previous snapshots for this team.
+- In score breakdowns, the team's name is replaced with 'Anonymized'.
+- The list of invitees for a snapshot is completely anonymized.
+- Access to the Team Report for this team requires a pin code (set by the team).
+
+Low-trust mode can only be turned on and off by the teams themselves. Teams that have it enabled are marked with an icon in the overview:
+![image](https://github.com/user-attachments/assets/1b974620-d631-42fc-a627-7f90ecdc3d88)
+
+If a team turns on low-trust mode, it indicates that teams have concerns about how their data will be used within the organization. As only teams can turn this off, we highly recommend to engage with teams and their concerns directly.
