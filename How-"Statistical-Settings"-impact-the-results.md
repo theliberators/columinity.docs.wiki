@@ -2,7 +2,7 @@ Columinity provides many powerful ways to aggregate, analyze, and interpret the 
 
 ![image](https://github.com/user-attachments/assets/56d8702f-05ac-4bdb-b418-bf5c658e47c3)
 
-We want to encourage teams and organizations to "play with the settings" to see what gives them the most valuable insights. The combination of settings most beneficial for noticing patterns will vary by organization, team, and purpose.
+We want to encourage teams and organizations to "play with the settings" to see what gives them the most valuable insights. The combination of settings most beneficial for noticing patterns will vary by organization, team, and purpose. To this end, the settings are set at the user level. This means that each user can use different settings if they wish.
 
 ## 1. Action status filter
 The first dropdown allows you to show or hide how many actions (from "Actions") are associated with each factor in the model. The screenshot below shows action counts per factor (black circle with numbers, top right). Impeded actions (orange circle, top left) are always shown as they indicate requests for help by teams:
@@ -62,7 +62,11 @@ The diagram below shows different snapshots for four teams (A, B, C, D) over a p
 The decision of what sampling window to pick depends on how often teams take scans in Columinity. A shorter window results in fresher data but requires frequent measurements (full or partial) by most teams. Aggregating results into more extensive periods tends to result in more stable scores—as more data is included—but may be less accurate if it includes snapshots from 6 or 12 months back.
 
 ## 5. Factors for overview (Teams Dashboard & Coaching Center only)
+The fifth dropdown allows you to select which factors to show in the Teams Dashboard or Coaching Center dashboard. This setting does not impact the results shown under "Insights":
 
-## 6. Stacking (Team Report only)
+![image](https://github.com/user-attachments/assets/847f6684-793a-408b-afca-f06d210b1cd0)
 
-# Important: don't try to generalize
+## 6. Combine snapshots (Team Report only)
+The Team Report shows the results of a single team. Under "Statistical Settings," you can specify if the results shown in the report should just be from the most recent scan ("No, only show most recent snapshot") or if they should reflect the most recent measure for each factor as measured in the past 12 months ("Yes, and use the most recent measure (max 12 months back"). This is useful when teams often use partial scans of different factors, but still want to see the overall results.
+
+# Important: Don't attempt to standardized settings
