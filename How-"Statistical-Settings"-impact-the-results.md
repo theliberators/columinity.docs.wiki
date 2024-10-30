@@ -5,24 +5,37 @@ Columinity provides many powerful ways to aggregate, analyze, and interpret the 
 We want to encourage teams and organizations to "play with the settings" to see what gives them the most valuable insights. The combination of settings most beneficial for noticing patterns will vary by organization, team, and purpose.
 
 ## 1. Action status filter
-The first dropdown allows you to show or hide how many actions (from "Actions") are associated with each factor in the model. The screenshot below shows action counts per factor:
+The first dropdown allows you to show or hide how many actions (from "Actions") are associated with each factor in the model. The screenshot below shows action counts per factor (black circle with numbers, top right). Impeded actions (orange circle, top left) are always shown as they indicate requests for help by teams:
 
 ![image](https://github.com/user-attachments/assets/1812a03e-09b8-4a52-9569-33f60de34518)
 
-You can choose between four options:
+You can choose between four options in the action status filter:
 
 - **Show both open vs completed actions**: show both the number of uncompleted and completed actions per factor for the selected period.
 - **Show only open actions**: only show the number of uncompleted actions per factor for the selected period.
 - **Show only completed actions**: only show the number of completed actions per factor for the selected period.
 - **Hide actions**: effectively turns off the overlay with action counts.
 
-
-
-
-
-
+These settings allow you to identify patterns to better support teams. For example, improvement actions may center around a part of a part model or specific factors. This may indicate that teams need more support here. It could also indicate that other areas are ignored, perhaps because improvements are more challenging there. If impeded actions cluster in part of the model, teams need the most help there.
 
 ## 2. Comparison type
+The second dropdown instructs Columinity how to compare and color results.
+
+![image](https://github.com/user-attachments/assets/c37fd5b1-2516-48e2-8412-4703e0aa9e94)
+
+The following options are available:
+
+- **Against benchmark**: the results are compared to the selected benchmark (dropdown #3)
+- **Against previous period**: the results are compared with a previous period of your data (dropdown #4)
+- **No comparison**: don't compare the results at all.
+
+When results are compared against the benchmark or a previous period, Columinity colors the bar in each factor according to the result:
+
+- **Green**: the current factor score is higher than the benchmark or the previous period
+- **Orange**: the current factor score is similar to the benchmark or the previous period
+- **Red**: the current factor score is lower than the benchmark or the previous period
+
+These settings allow you to notice patterns in the results. For example, if factors color red in a particular area of the model, this indicates potential issues that teams face. It can also be a cause for celebration when certain regions are improving over time. We encourage users to avoid the "No comparison"-option as much as possible, as this effectively removes this powerful opportunity for pattern identification.
 
 ## 3. Comparison benchmark
 
