@@ -18,7 +18,7 @@ You can choose between four options in the action status filter:
 
 These settings allow you to identify patterns to better support teams. For example, improvement actions may center around a part of a part model or specific factors. This may indicate that teams need more support here. It could also indicate that other areas are ignored, perhaps because improvements are more challenging there. If impeded actions cluster in part of the model, teams need the most help there.
 
-## 2. Comparison type
+## 2. Comparison mode
 The second dropdown instructs Columinity how to compare and color results.
 
 ![image](https://github.com/user-attachments/assets/c37fd5b1-2516-48e2-8412-4703e0aa9e94)
@@ -38,6 +38,13 @@ When results are compared against the benchmark or a previous period, Columinity
 These settings allow you to notice patterns in the results. For example, if factors color red in a particular area of the model, this indicates potential issues that teams face. It can also be a cause for celebration when certain regions are improving over time. We encourage users to avoid the "No comparison"-option as much as possible, as this effectively removes this powerful opportunity for pattern identification.
 
 ## 3. Comparison benchmark
+The third dropdown allows you to select a benchmark for comparison. When you click a factor, the benchmark score is shown in the breakdown. If you picked "Against benchmark" for the comparison mode (dropdown #2), the factors will be colored red, green, or orange according to their difference from the benchmark. 
+
+![image](https://github.com/user-attachments/assets/23bb9d76-597a-4040-a7f1-a437fb55eaf1)
+
+Several benchmarks are available and resampled daily to remain actual. The various "Top 100" benchmarks are drawn from the 1.000 most recent teams for the selected model. Other benchmarks (e.g., by region and industry) are drawn from a sample of the 1.000 most recent teams for the selected model.
+
+These settings allow you to compare the results against something else, which helps highlight differences, challenging areas, and areas of improvement. It can also draw attention to otherwise ignored areas or highlight where things are going well. The most realistic benchmark is always your historical data, so we encourage using "Against previous period" where possible. However, comparison against benchmarks can highlight blind spots.
 
 ## 4. Sampling window
 
