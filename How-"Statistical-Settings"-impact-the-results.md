@@ -68,5 +68,3 @@ The fifth dropdown allows you to select which factors to show in the Teams Dashb
 
 ## 6. Combine snapshots (Team Report only)
 The Team Report shows the results of a single team. Under "Statistical Settings," you can specify if the results shown in the report should just be from the most recent scan ("No, only show most recent snapshot") or if they should reflect the most recent measure for each factor as measured in the past 12 months ("Yes, and use the most recent measure (max 12 months back"). This is useful when teams often use partial scans of different factors, but still want to see the overall results.
-
-# Important: Don't attempt to standardized settings
