@@ -16,10 +16,10 @@ You can choose between four options in the action status filter:
 - **Show only completed actions**: only show the number of completed actions per factor for the selected period.
 - **Hide actions**: effectively turns off the overlay with action counts.
 
-These settings allow you to identify patterns to better support teams. For example, improvement actions may center around a part of a part model or specific factors. This may indicate that teams need more support here. It could also indicate that other areas are ignored, perhaps because improvements are more challenging there. If impeded actions cluster in part of the model, teams need the most help there.
+These settings allow you to identify patterns to support teams better. For example, improvement actions may center around a part of a part model or specific factors. This may indicate that teams need more support here. It could also indicate that other areas are ignored, perhaps because improvements are more challenging there. If impeded actions cluster in part of the model, teams need the most help.
 
 ## 2. Comparison mode
-The second dropdown instructs Columinity how to compare and color results.
+The second dropdown instructs Columinity on how to compare and color results.
 
 ![image](https://github.com/user-attachments/assets/c37fd5b1-2516-48e2-8412-4703e0aa9e94)
 
@@ -38,7 +38,7 @@ When results are compared against the benchmark or a previous period, Columinity
 These settings allow you to notice patterns in the results. For example, if factors color red in a particular area of the model, this indicates potential issues that teams face. It can also be a cause for celebration when certain regions are improving over time. We encourage users to avoid the "No comparison"-option as much as possible, as this effectively removes this powerful opportunity for pattern identification.
 
 ## 3. Comparison benchmark
-The third dropdown allows you to select a benchmark for comparison. When you click a factor, the benchmark score is shown in the breakdown. If you picked "Against benchmark" for the comparison mode (dropdown #2), the factors will be colored red, green, or orange according to their difference from the benchmark. 
+The third dropdown allows you to select a benchmark for comparison. When you click a factor, the breakdown shows the benchmark score. If you picked "Against benchmark" for the comparison mode (dropdown #2), the factors will be colored red, green, or orange according to their difference from the benchmark. 
 
 ![image](https://github.com/user-attachments/assets/23bb9d76-597a-4040-a7f1-a437fb55eaf1)
 
@@ -67,4 +67,4 @@ The fifth dropdown allows you to select which factors to show in the Teams Dashb
 ![image](https://github.com/user-attachments/assets/847f6684-793a-408b-afca-f06d210b1cd0)
 
 ## 6. Combine snapshots (Team Report only)
-The Team Report shows the results of a single team. Under "Statistical Settings," you can specify if the results shown in the report should just be from the most recent scan ("No, only show most recent snapshot") or if they should reflect the most recent measure for each factor as measured in the past 12 months ("Yes, and use the most recent measure (max 12 months back"). This is useful when teams often use partial scans of different factors, but still want to see the overall results.
+The Team Report shows the results of a single team. Under "Statistical Settings," you can specify if the results shown in the report should just be from the most recent scan ("No, only show most recent snapshot") or if they should reflect the most recent measure for each factor as measured in the past 12 months ("Yes, and use the most recent measure (max 12 months back"). This is useful when teams often use partial scans of different factors but still want to see the overall results.
