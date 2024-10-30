@@ -7,7 +7,7 @@ We want to encourage teams and organizations to "play with the settings" to see 
 ## 1. Action status filter
 The first dropdown allows you to show or hide how many actions (from "Actions") are associated with each factor in the model. The screenshot below shows action counts per factor:
 
-![image](https://github.com/user-attachments/assets/8efc5d88-4f49-4071-b7e4-80d120e12028) 
+![image](https://github.com/user-attachments/assets/3db10abd-3893-408f-a9d2-cfc8add1a446)
 
 You can choose between four options:
 
