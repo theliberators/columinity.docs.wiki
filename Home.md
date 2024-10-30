@@ -13,6 +13,7 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
 # How we calculate scores
   - [How we calculate factor scores](wiki/How-we-calculate-factor-scores)
   - [How we aggregate results](wiki/How-we-aggregate-results)
+  - [How "Statistical Settings" impact the results](wiki/How-%22Statistical-Settings%22-impact-the-results)
   - [How the "Impact" scores are calculated](wiki/How-the-%22impact%22-score-is-calculated)
   - [How do the 15‐85 percentiles work for scoring ranges?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges%3F)
 
