@@ -47,6 +47,19 @@ Several benchmarks are available and resampled daily to remain actual. The vario
 These settings allow you to compare the results against something else, which helps highlight differences, challenging areas, and areas of improvement. It can also draw attention to otherwise ignored areas or highlight where things are going well. The most realistic benchmark is always your historical data, so we encourage using "Against previous period" where possible. However, comparison against benchmarks can highlight blind spots.
 
 ## 4. Sampling window
+The fourth dropdown allows you to specify the "sampling window" for the calculation:
+
+![image](https://github.com/user-attachments/assets/f61c8336-adff-4711-a82e-6fcb66c8834b)
+
+The sampling window is used to aggregate the results from teams so that there is a "current period" (of 1, 3, 6, or 12 months) and a "previous period" (also of 1, 3, 6, or 12 months) against which the changes (deltas) can be calculated. If data is available for both periods, the change is shown in each factor with an arrow going up (score improved) or going down (score decreased).
+
+Columinity is built on the principle that teams are in the driver's seat. Some teams may use Columinity to run partial scans every week, while others may opt for a bi-monthly full scan. Because there is no forced rhythm to the scans (which rarely benefits teams), we instead intelligently aggregate all the scans in a particular window to allow you to base analysis and decisions on fresh (not outdated) data.
+
+
+
+![image](https://github.com/user-attachments/assets/2c301963-e743-4daa-8162-aac93b9286bf)
+
+
 
 ## 5. Factors for overview (Teams Dashboard & Coaching Center only)
 
