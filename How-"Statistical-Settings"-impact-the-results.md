@@ -53,13 +53,13 @@ The fourth dropdown allows you to specify the "sampling window" for the calculat
 
 The sampling window is used to aggregate the results from teams so that there is a "current period" (of 1, 3, 6, or 12 months) and a "previous period" (also of 1, 3, 6, or 12 months) against which the changes (deltas) can be calculated. If data is available for both periods, the change is shown in each factor with an arrow going up (score improved) or going down (score decreased).
 
-Columinity is built on the principle that teams are in the driver's seat. Some teams may use Columinity to run partial scans every week, while others may opt for a bi-monthly full scan. Because there is no forced rhythm to the scans (which rarely benefits teams), we instead intelligently aggregate all the scans in a particular window to allow you to base analysis and decisions on fresh (not outdated) data.
+Why are sampling windows important? Columinity is built on the principle that teams are in the driver's seat. Some teams may use Columinity to run partial scans every week, while others may opt for a bi-monthly full scan. Because there is no forced rhythm to the scans (which rarely benefits teams), we instead intelligently aggregate all the scans in a particular window to allow you to base analysis and decisions on fresh (not outdated) data.
 
-
+The diagram below shows different snapshots for four teams (A, B, C, D) over a period. The dotted squares represent the previous and current periods, which can be 1, 3, 6, or 12 months. The most recent snapshots from teams A, C, and D are aggregated in the current period, but those of teams A, B, and D are aggregated in the previous period. The two snapshots for Team D in the current period are intelligently "merged" to retain the most recent measure for each factor.
 
 ![image](https://github.com/user-attachments/assets/2c301963-e743-4daa-8162-aac93b9286bf)
 
-
+The decision of what sampling window to pick depends on how often teams take scans in Columinity. A shorter window results in fresher data but requires frequent measurements (full or partial) by most teams. Aggregating results into more extensive periods tends to result in more stable scores—as more data is included—but may be less accurate if it includes snapshots from 6 or 12 months back.
 
 ## 5. Factors for overview (Teams Dashboard & Coaching Center only)
 
