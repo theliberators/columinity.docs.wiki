@@ -2,7 +2,7 @@ We often include the range of scores in Columinity when we show the results. For
 
 ![image](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/3c82d844-391f-4680-9a7f-5df4abf92c19)
 
-The (median) average score is indicated by the green arrow (75). The green bar reflects the range and extends from 61 to 86. This bar is based on the 15% to 85% percentiles of the distribution of scores in the team for a factor. This includes all answers per participant for each question loading on that factor. This means that in practice, 70% of team members' scores fall within 61-86 (with 75 as the average). By extension, 15% of the team members score below 61, and 15% score above 86.
+The average score is indicated by the green arrow (75). This is a median average for team reports and a (weighted) mean average for reports with multiple teams. The green bar reflects the range and extends from 61 to 86. This bar is based on the 15% to 85% percentiles of the distribution of scores in the team for a factor. This includes all answers per participant for each question loading on that factor. This means that in practice, 70% of team members' scores fall within 61-86 (with 75 as the average). By extension, 15% of the team members score below 61, and 15% score above 86.
 
 ## Example
 If you take the range 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, the 15% percentile is 1.65 and the 85% percentile is 9.35.
