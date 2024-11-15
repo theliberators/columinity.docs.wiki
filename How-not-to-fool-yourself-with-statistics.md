@@ -26,10 +26,10 @@ We have to write this
 We have to write this
 
 ## 6: Survivorship bias
-During World War 2, much effort was spent on improving the armor of fighter planes. Initially, engineers tried to find ways to improve the armor in places frequently hit on returning fighter planes. However, statistician Abraham Wald pointed out that enhancing armor in areas that weren't hit was a better idea. After all, those areas that were hit the most still allowed fighters to return home safely. However, if a plane got damaged in other parts, it caused them not to return at all.
+During World War 2, much effort was spent on improving the armor of fighter planes. Initially, engineers tried to find ways to improve the armor in places frequently hit on returning fighter planes. However, statistician Abraham Wald pointed out that enhancing armor in areas that weren't hit was a better idea. After all, those areas that were hit the most still allowed fighters to return home safely. However, if a plane got damaged in other parts, it caused them not to return at all. This is a prime example of survivorship bias or outcome bias. It happens when we draw conclusions only from a sample of "survivors" but ignore those who dropped out or weren't selected upfront.
 
-This is a prime example of survivorship bias or outcome bias. It is a bias where we only look at those that have successfully passed a process but ignore those that didn't get through at all.
+Survivorship bias can manifest in several ways:
 
-
-
-
+- Over time, teams who don't do well in Columinity may drop out, leaving only high-performing teams. It is important to remember this when conclusions are drawn about teams in general. For example, there may be no apparent effect of autonomy on teams in the remaining sample because all teams already have high autonomy. However, the effect may be much stronger when low-performing teams would have been included.
+- Case studies and success stories are often susceptible to survivorship bias. By not examining teams that don't perform well, we fail to identify significant contributors to team effectiveness.
+- The success of reorganizations and other large-scale interventions are often evaluated based on the teams and employees that have survived them. But perhaps many good teams and employees left.
