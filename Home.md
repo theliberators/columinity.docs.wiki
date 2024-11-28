@@ -16,6 +16,8 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
   - [How "Statistical Settings" impact the results](wiki/How-%22Statistical-Settings%22-impact-the-results)
   - [How the "Impact" scores are calculated](wiki/How-the-%22impact%22-score-is-calculated)
   - [How do the 15‐85 percentiles work for scoring ranges?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges%3F)
+# Advanced topics
+  - [How not to fool yourself with statistics](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-not-to-fool-yourself-with-statistics)
 
 # Security & Privacy
 
