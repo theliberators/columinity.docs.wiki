@@ -35,10 +35,23 @@ Selection biases are difficult to avoid. Usually, it is more important to be awa
 4. Learn why teams don't want to participate or why they drop out. Use this information to improve your campaign and communications around the use of Columinity.
 
 ## 4: Look for alternative explanations
+An essential part of the scientific mindset is to always look for other explanations for what you see in addition to the explanation you suspect. For example, you may observe low management support and low shared learning, making you conclude that managers need to step up to encourage more shared learning. However, it is always good to ask yourself, "What else could be causing this effect?":
 
+- A selection bias may cause more dissatisfied teams to participate, which explains both low effects.
+- The effect may be reversed; the lack of shared learning reduces opportunities for management to see where they can support teams in the first place.
+- If the organization is undergoing substantial changes at the moment and this is causing stress for teams, both may be low.
 
-## 5: A positive or negative effect is not necessarily significant and meaningful
-We have to write this
+By considering and ruling out alternative explanations, we can make our conclusions more robust and nuanced. 
+
+## 5: A positive or negative effect is not necessarily significant
+When teams participate frequently, Columinity shows how results change over time. Because we measure everything on a 1-100 scale, these effects can range theoretically from 1 to 100. However, the effects we typically observe in Columinity are much smaller. This reflects the reality that change is often slow and incremental. Because Columinity measures behaviors and sentiments, there is always a natural fluctuation in the scores. This fluctuation is caused by factors that our models don't measure and can't control for, which is inevitable considering that there are thousands, if not millions, of factors that influence the results in larger and smaller ways.
+
+This statistical "noise" causes slight changes in the results, even though there is no actual effect. Scientists often test effects for "statistical significance" to ensure that the effect does not result from noise and is actually present in the data. Although the models in Columinity have been tested for statistical significance, we do not offer statistical tests for individual effects for your teams. Statistical testing is complicated and fraught with potential issues that require more statistical knowledge than we can assume.
+
+Instead, we offer these recommendations:
+
+1. Treat minor effects in the models more cautiously than larger ones. There is no clear rule of thumb, but an effect below 5 is probably too small, while an effect above 15-20 is very large.
+2. A statistical reality is that statistical noise reduces as a sample gets larger. If you measure your team's effectiveness and only two members participate, there will be much more noise than when all ten members participate. Similarly, if only two teams in your organization participate, you will get more noise in the results than when 100 participate.
 
 ## 6: Survivorship bias
 During World War 2, much effort was spent on improving the armor of fighter planes. Initially, engineers tried to find ways to improve the armor in places frequently hit on returning fighter planes. However, statistician Abraham Wald pointed out that enhancing armor in areas that weren't hit was a better idea. After all, those areas that were hit the most still allowed fighters to return home safely. However, if a plane got damaged in other parts, it caused them not to return at all. This is a prime example of survivorship bias or outcome bias. It happens when we draw conclusions only from a sample of "survivors" but ignore those who dropped out or weren't selected upfront.
