@@ -50,7 +50,7 @@ This statistical "noise" causes slight changes in the results, even though there
 
 Instead, we offer these recommendations:
 
-1. Treat minor effects in the models more cautiously than larger ones. There is no clear rule of thumb, but an effect below 5 is probably too small, while an effect above 15-20 is very large.
+1. Treat minor effects in the models more cautiously than larger ones. There is no clear rule of thumb, but an effect below 5 is probably too small to spend much time on, while an effect above 15-20 is very large.
 2. A statistical reality is that statistical noise reduces as a sample gets larger. If you measure your team's effectiveness and only two members participate, there will be much more noise than when all ten members participate. Similarly, if only two teams in your organization participate, you will get more noise in the results than when 100 participate.
 
 ## 6: Survivorship bias
