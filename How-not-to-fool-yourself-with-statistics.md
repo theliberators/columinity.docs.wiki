@@ -14,7 +14,7 @@ If a team scores much higher than typical on a snapshot, they will likely score 
 
 This statistical phenomenon is called 'regression to the mean'. It happens because extreme outcomes are often partly due to luck or random factors, which aren't likely to occur again. It's not that the team has suddenly become much worse or much better; it's just that their results are naturally returning to their average level.
 
-'Regression to the mean' cautions us to make too much out of substantial increases or decreases in results, especially when they are incidental. This is why it is important to follow trends. If a team does better across consecutive snapshots, it rules out regression to the mean and shows that it is indeed doing better.
+'Regression to the mean' cautions us not to make too much out of substantial increases or decreases in results, especially when they are incidental. This is why it is important to follow trends. If a team does better across consecutive snapshots, it rules out regression to the mean and shows that it is indeed doing better.
 
 ## 3: Avoid selection bias
 Inviting *everyone* to participate in a survey (or other types of measurement) is rarely possible. So, we usually have to make do with a subset and hope that the patterns we find there generalize to *everyone* (the population). This subset is called "a sample". If we want to generalize findings from the sample to the population, the sample must represent the total population on critical characteristics. 
