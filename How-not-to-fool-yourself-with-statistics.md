@@ -51,7 +51,8 @@ This statistical "noise" causes slight changes in the results, even though there
 Instead, we offer these recommendations:
 
 1. Treat minor effects in the models more cautiously than larger ones. There is no clear rule of thumb, but an effect below 5 is probably too small to spend much time on, while an effect above 15-20 is very large.
-2. A statistical reality is that statistical noise reduces as a sample gets larger. If you measure your team's effectiveness and only two members participate, there will be much more noise than when all ten members participate. Similarly, if only two teams in your organization participate, you will get more noise in the results than when 100 participate.
+2. If an effect is small, it may be caused by chance. However, if the small effect recurs across different measurements, it is more likely to indicate real change.
+3. A statistical reality is that statistical noise reduces as a sample gets larger. If you measure your team's effectiveness and only two members participate, there will be much more noise than when all ten members participate. Similarly, if only two teams in your organization participate, you will get more noise in the results than when 100 participate.
 
 ## 6: Survivorship bias
 During World War 2, much effort was spent on improving the armor of fighter planes. Initially, engineers tried to find ways to improve the armor in places frequently hit on returning fighter planes. However, statistician Abraham Wald pointed out that enhancing armor in areas that weren't hit was a better idea. After all, those areas that were hit the most still allowed fighters to return home safely. However, if a plane got damaged in other parts, it caused them not to return at all. This is a prime example of survivorship bias or outcome bias. It happens when we draw conclusions only from a sample of "survivors" but ignore those who dropped out or weren't selected upfront.
