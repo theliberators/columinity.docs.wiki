@@ -4,8 +4,14 @@ The data that we collect with Columinity originates from surveys. People will no
 
 So we've put many mechanisms in place to ensure the anonymity of participants, at least from the perspective of teams (and their parent organizations) and, in many cases, even from ours. This is explained on this page.
 
-## Fully anonymous survey participation
+## Our surveys are focused on teams, not individuals
+Columinity is there to help teams improve, not to evaluate individuals. In practice, this means:
 
+1. Our surveys consist entirely of Likert-based or category-based questions. We do not ask open questions.
+2. Our surveys ask participants to evaluate how work is done in and by a team. We ask questions about goal setting, value focus, collaboration, learning environment, autonomy, etc. We do not ask sensitive personal questions about personal or mental health, personality traits, conflicts, personal preferences, beliefs, or orientations. The few personal questions we ask are about team morale ("I find the work that I do for this team full of meaning and purpose." and "I am enthusiastic about the work that I do for this team.") and a few questions about psychological safety (i.e., "Different personalities in this team often clash or disagree with each other."). 
+3. All questions are optional and can be skipped.
+
+## Fully anonymous survey participation
 Columinity allows all participants to take a survey fully anonymously. We do not ask for your name, and we don't store IP addresses. We may ask for some descriptives, such as "age cohort" or "role," but this is limited to broad categories and is used only for scientific research. The "Email address"-field in the questionnaire is entirely optional. We use it only for the following functional features:
 
 - Sending a personalized team report after they complete the survey (it also opens directly in the browser)
@@ -26,9 +32,9 @@ There are three notes about this:
 
 ## Rule of 3 (with opt-out)
 
-We adhere to a "Rule of 3" in Columinity. We only show scores when at least 3 people have provided data. This applies to the team report (at least 3 respondents needed) and to the scores for segments (team members, stakeholders, or supporters). This provides anonymity by making it difficult to reverse-engineer the scores of the other participants if you are one of them. 
+We adhere to a "Rule of 3" in Columinity. We only show scores when at least 3 people have provided data. This applies to the team report (at least 3 respondents needed) and to the scores for segments (team members, stakeholders, or supporters). This provides anonymity by making it very difficult to reverse-engineer the scores of the other participants if you are one of them. Reverse engineering is complicated further by the non-linear algorithm we use to aggregate results (i.e., the score for a team is not simply the average of individual scores).
 
-Participants can opt out of this protection at the end of each survey they fill in. This is useful when a team has only two participants or you can only invite two stakeholders or supporters and still want to inspect the results. However, this is only possible when the other participants (if fewer than 3) also opt out of this protection. The choice always lies with the participants; there is no technical or functional way to override this.
+Participants can opt out of this protection at the end of each survey they fill in. This is useful when a team has only two participants, or you can only invite two stakeholders or supporters and still want to inspect the results. However, this is only possible when the other participants (if fewer than 3) also opt out of this protection. The choice always lies with the participants; there is no technical or functional way to override this.
 
 We recommend that participants not opt out of the "Rule of 3" protection unless safety in and around the team is very high and people trust each other.
 
