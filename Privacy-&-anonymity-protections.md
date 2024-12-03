@@ -32,7 +32,7 @@ There are three notes about this:
 
 ## Rule of 3 (with opt-out)
 
-We adhere to a "Rule of 3" in Columinity. We only show scores when at least 3 people have provided data. This applies to the team report (at least 3 respondents needed) and to the scores for segments (team members, stakeholders, or supporters). This provides anonymity by making it very difficult to reverse-engineer the scores of the other participants if you are one of them. Reverse engineering is complicated further by the non-linear algorithm we use to aggregate results (i.e., the score for a team is not simply the average of individual scores).
+We adhere to a "Rule of 3" in Columinity. We only show scores when at least 3 people have provided data. This applies to the team report (at least 3 respondents needed) and to the scores for segments (team members, stakeholders, or supporters). This provides anonymity by making it very difficult to reverse-engineer the scores of the other participants if you are one of them. Reverse engineering is complicated further by the non-linear algorithm we use to aggregate results (i.e., the score for a team is not simply the average of individual scores), and would only reveal the rough direction of scores (i.e. higher or lower than the other two).
 
 Participants can opt out of this protection at the end of each survey they fill in. This is useful when a team has only two participants, or you can only invite two stakeholders or supporters and still want to inspect the results. However, this is only possible when the other participants (if fewer than 3) also opt out of this protection. The choice always lies with the participants; there is no technical or functional way to override this.
 
