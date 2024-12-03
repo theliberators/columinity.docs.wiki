@@ -1,4 +1,6 @@
-A lot of the data that we collect with Columinity originates from surveys. People won't be honest on such surveys when they feel their answers will be used against them in any way. They will tell you what you want to hear ("It's going great (except it isn't)"), they won't participate, or they provide fake answers.
+Columinity allows teams to self-diagnose their work process and receive our evidence-based feedback to improve continuously. The data we collect originates from scientifically validated surveys based on [peer-reviewed teamwork models](https://columinity.com/research). Typically, all team members fill in a survey about their team, and teams can optionally invite stakeholders and supporters (i.e. coaches and managers) to provide their perspectives.  The results of the surveys are aggregated at the team level and shared with the teams directly and immediately. Teams can decide to share it further or keep the results to themselves. In Columinity, teams are in control.
+
+The data that we collect with Columinity originates from surveys. People will not be honest when they feel their answers will be used against them in any way. They will tell you what you want to hear ("It's going great (except it isn't)"), they will not participate, or they will provide fake answers.
 
 So we've put many mechanisms in place to ensure the anonymity of participants, at least from the perspective of teams (and their parent organizations) and, in many cases, even from ours. This is explained on this page.
 
