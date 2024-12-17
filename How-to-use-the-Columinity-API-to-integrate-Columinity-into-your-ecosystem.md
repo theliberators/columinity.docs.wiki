@@ -111,7 +111,7 @@ To load teams from a Teams Dashboard, perform a GET-request with the Organizatio
 
 ```
 GET /v1/teams/[organizationKey] HTTP/1.1
-Host: localhost:8093
+Host: https://externalapi.columinity.com
 Content-Type: application/json
 Accept: application/json
 Authorization: Bearer [access_token]
@@ -159,7 +159,7 @@ To create a new team, perform a POST with the OrganizationKey of the Teams Dashb
 ```
 POST /v1/teams/[organizationKey] 
 HTTP/1.1
-Host: localhost:8093
+Host: https://externalapi.columinity.com
 Content-Type: application/json
 Accept: application/json
 Authorization: Bearer [access_token]
@@ -180,12 +180,33 @@ Authorization: Bearer [access_token]
 
 If the operation succeeds, a 200/OK is returned with the new team's key. If an error occurs, a 400/BadRequest is returned with a description.
 
-All write, update, and delete operations to the Columinity API are performed asynchronously. The 200/OK response you receive on success only means that the operation was validated and issued to the backend. The operation typically takes a few seconds to complete. Since there is currently no way to receive an announcement of completion, we recommend you pause for a few seconds after such operations before reading data.
+All write, update, and delete operations to the Columinity API are performed asynchronously. The 200/OK response you receive on success only means that the operation was validated and issued to the backend. The operation typically takes several seconds to complete ("eventual consistency"). Since there is currently no way to receive an announcement of completion, we recommend you pause for a few seconds after such operations before reading data. If an operation does not take effect, please get in touch with support.
 
 ## Updating a Team
 To update an existing team, perform a PUT operation with the key of the Teams Dashboard / Organization the team belongs to and the key of the team you wish to update:
 
 
+```
+PUT /v1/teams/[organizationKey]/[teamKey]
+HTTP/1.1
+Host: https://externalapi.columinity.com
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+
+{
+  "Name": "My Team",
+  "NotificationEmail": "team@team.com",
+  "Tags": [ "Tag 1", "Tag 2" ],
+  "TeamType": "Agile",
+  "MetaData": [
+    {
+      "Key": "internal_id",
+      "Value": "our internal id for this team"
+    }
+  ]
+}
+```
 
 
 ## Deleting a Team
