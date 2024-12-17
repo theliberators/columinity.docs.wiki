@@ -6,7 +6,7 @@ _The Columinity API (Beta) is only available for select customers on our "Enterp
 - This API is in beta. If you experience bugs or other issues, please let us know.
 - Use of the API is monitored. Abuse will result in a ban.
 
-# 1. Authenticating with the Columinity API
+# Authenticating with the Columinity API
 The Columinity API uses OAuth for authentication. The high-level flow is as follows:
 
 1. Retrieve your personal ConsumerKey / ConsumerSecret pair for your account in Columinity from your profile ("My Account").
