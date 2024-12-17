@@ -40,7 +40,17 @@ This returns a JSON web token with your access token:
 
 Retain the value stored in access_token and pass it along in an "Authorization"-header for subsequent requests to the other endpoints of the Columinity API. The access_token will be valid until the date specified in "expires_in", when a new token must be requested.
 
+## A note on our hierarchy
+Columinity is built around teams. We often want to group teams and analyze their aggregated results for various reasons. This is reflected in the hierarchy of Columinity:
+
+- A team has its own **Team Report**. It helps them diagnose their process and repeat measurements.
+- One or more teams are grouped into a **Teams Dashboard**. These typically reflect (sub)organizations, like a business unit, a department, or a client you work with. The Teams Dashboard allows analysis of the results of all or a subset of teams. Teams Dashboards have their own user accounts (**Organization Users**) that have access only to that Teams Dashboard.
+- One or more Teams Dashboards are grouped into a **Coaching Center**. The Coaching Center allows analysis of all or a subset of (sub)organizations in a high-level overview. Coaching Centers have their own user accounts (Coaches), and they typically have access to all or a selection of Teams Dashboards from (sub)organizations).
+
+One or more teams are grouped into a Teams Dashboard, which allows analyses of the results of all or a subset of teams in that Teams Dashboard. A Teams Dashboard typically reflects a (sub)organization, such as a business unit or a client you work with. 
+
 ## Retrieving Coaching Centers
+
 
 ## Retrieving Organizations
 
