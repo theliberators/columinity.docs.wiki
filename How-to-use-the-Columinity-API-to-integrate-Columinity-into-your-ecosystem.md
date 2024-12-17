@@ -237,20 +237,19 @@ Authorization: Bearer [access_token]
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
 ## Other operations
-The Columinity API follows the same approach for most other entities. In general:
+The Columinity API follows the same approach for most other entities. Consult our full [Endpoint documentation](https://externalapi.columinity.com/docs/) for details. In general:
 
-- To read information, use GET.
+- To read an entity or data, use GET.
 - To add a new entity, use POST.
 - To update an existing entity, use PUT.
 - To delete an existing entity, use DELETE.
 - Lists of entities are always paged in the same manner.
-- On success, a 200/OK is returned. A 400/BadRequest is returned on errors or validation issues. A 404/NotFound is returned when an entity does not exist. A 500/InternalServerError is issued for unhandled errors.
-
-# General points
-
-- async
-- general response codes
-- too many requests
+- A 200/OK is returned when a create, update, or delete operation is successful. 
+- A 400/BadRequest is returned on errors or validation issues. 
+- A 404/NotFound is returned when an entity does not exist. 
+- A 500/InternalServerError is issued for unhandled errors.
+- A 429/TooManyRequests is returned. Pause your operations for a minute to continue.
+- Create, update, and delete operations execute asynchronously. The 200/OK only means the request was validated and issued to our backend.
 
 # Security Recommendations
 
