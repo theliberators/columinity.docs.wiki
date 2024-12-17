@@ -241,7 +241,7 @@ The Columinity API follows the same approach for most other entities. Consult ou
 - A 400/BadRequest is returned on errors or validation issues. 
 - A 404/NotFound is returned when an entity does not exist. 
 - A 500/InternalServerError is issued for unhandled errors.
-- A 429/TooManyRequests is returned. Pause your operations for a minute to continue.
+- A 429/TooManyRequests is returned if you issued too many requests in a period. Pause your operations for a minute to continue.
 - Create, update, and delete operations execute asynchronously. The 200/OK only means the request was validated and issued to our backend.
 
 # Limitations 
@@ -253,11 +253,3 @@ The Columinity API follows the same approach for most other entities. Consult ou
 # Security Recommendations
 
 - Never share the ConsumerKey / ConsumerSecret pair publicly. Instead, store it in a secure Password Vault. If the pair or part of it was accidentally shared, request a new pair from your profile ("My Account").
-
-
-
-
-
-
-
-
