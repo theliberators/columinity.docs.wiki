@@ -111,11 +111,10 @@ This returns a list of one or more Teams Dashboards:
 }
 ```
 
-## Retrieving Models
-Some operations require a ModelKey. This is the key of the scientific model to apply to the results. To load the available models, perform a GET operation:
-
+## Get Teams for Teams Dashboard / Organization
+To retrieve a list of teams for a Teams Dashboard, perform a 
 ```
-GET /v1/models
+GET /v1/teams/[organizationKey]
 HTTP/1.1
 Host: https://externalapi.columinity.com
 Content-Type: application/json
@@ -123,19 +122,33 @@ Accept: application/json
 Authorization: Bearer [access_token]
 ```
 
-This returns a paged list of available models:
+This returns a paged list of teams:
 
 ```
 {
     "items": [
         {
-            "publicKey": "agilescrumteameffectiveness",
-            "name": "Agile/Scrum Team Effectiveness"
+            "publicKey": "[ unique key for team 1 ]",
+            "name": "Team 1",
+            "emailObfuscated": "c****y@t****s.com",
+            "tags": [
+                "Agile"
+            ],
+            "metaData": [],
+            "teamType": "Agile",
+            "archived": false
         },
         {
-            "publicKey": "teamworkquality",
-            "name": "Teamwork Quality"
-        }
+            "publicKey": "[ unique key for team 2 ]",
+            "name": "Team 2",
+            "emailObfuscated": "c****y@t****s.com",
+            "tags": [
+                "Scrum team"
+            ],
+            "metaData": [],
+            "teamType": "ScrumSoftware",
+            "archived": false
+        },
     ],
     "pageSize": 2,
     "page": 0,
