@@ -178,7 +178,23 @@ Authorization: Bearer [access_token]
 }
 ```
 
-If the operation succeeds, a 200/OK is returned with the key of the new team. A 400/BadRequest is returned with a description if an error occurs.
+If the operation succeeds, a 200/OK is returned with the new team's key. If an error occurs, a 400/BadRequest is returned with a description.
+
+All write, update, and delete operations to the Columinity API are performed asynchronously. The 200/OK response you receive on success only means that the operation was validated and issued to the backend. The operation typically takes a few seconds to complete. Since there is currently no way to receive an announcement of completion, we recommend you pause for a few seconds after such operations before reading data.
+
+## Updating a Team
+To update an existing team, perform a PUT operation with the key of the Teams Dashboard / Organization the team belongs to and the key of the team you wish to update:
+
+
+
+
+## Deleting a Team
+
+# General points
+
+- async
+- general response codes
+- too many requests
 
 # Security Recommendations
 
