@@ -38,7 +38,12 @@ This returns a JSON web token with your access token:
 }
 ```
 
-Retain the value stored in access_token and pass it along in an "Authorization"-header for subsequent requests to the other endpoints of the Columinity API.
+Retain the value stored in access_token and pass it along in an "Authorization"-header for subsequent requests to the other endpoints of the Columinity API. The access_token will be valid until the date specified in "expires_in", when a new token must be requested.
+
+## Retrieving Coaching Centers
+
+## Retrieving Organizations
+
 
 # Security Recommendations
 
