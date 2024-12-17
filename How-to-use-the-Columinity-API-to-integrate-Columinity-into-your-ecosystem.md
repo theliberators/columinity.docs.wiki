@@ -2,11 +2,19 @@ _The Columinity API (Beta) is only available for select customers on our "Enterp
 
 The page provides a 'Getting Started' guide for how to connect to the Columinity API. Please consult our complete [Endpoint documentation](https://externalapi.columinity.com/docs/) to learn about all the endpoints, their parameters, and return values.
 
+# Features
+
+- Add, update, delete and archive teams
+- Add, update, and delete coaches to/from Coaching Centers
+- Add, updat,e and delete users to/from Teams Dashboards
+- Export (.csv) reports also available in the app
+
 # Limitations 
 
 - Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
 - This API is in beta. If you experience bugs or other issues, please let us know.
 - Use of the API is monitored. Abuse will result in a ban.
+
 
 # Authenticating with the Columinity API
 The Columinity API uses OAuth for authentication. The high-level flow is as follows:
@@ -226,7 +234,9 @@ Authorization: Bearer [access_token]
 
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
-## 
+## Other operations
+The Columinity API allows mana
+
 
 # General points
 
@@ -237,7 +247,9 @@ If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadReq
 # Security Recommendations
 
 - Never share the ConsumerKey / ConsumerSecret pair publicly. Instead, store it in a secure Password Vault. If the pair or part of it was accidentally shared, request a new pair from your profile ("My Account").
-- 
+
+
+
 
 
 
