@@ -1,5 +1,7 @@
 _The Columinity API (Beta) is only available for select customers on our "Enterprise"-tier. If you are on this tier and wish to use our API, please contact us for more information_
 
+The page provides a 'Getting Started' guide for how to connect to the Columinity API. Please consult our complete [Endpoint documentation](https://externalapi.columinity.com/docs/) to learn about all the endpoints, their parameters, and return values.
+
 # Limitations 
 
 - Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
