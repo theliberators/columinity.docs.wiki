@@ -112,7 +112,7 @@ This returns a list of one or more Teams Dashboards:
 ```
 
 ## Get Teams for Teams Dashboard / Organization
-To retrieve a list of teams for a Teams Dashboard, perform a 
+To retrieve a list of teams for a Teams Dashboard, perform a GET operation with the OrganizationKey to load teams for:
 ```
 GET /v1/teams/[organizationKey]
 HTTP/1.1
