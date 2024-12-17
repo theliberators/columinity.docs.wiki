@@ -111,46 +111,61 @@ This returns a list of one or more Teams Dashboards:
 }
 ```
 
-## Retrieving Teams from a Teams Dashboard
-To load teams from a Teams Dashboard, perform a GET-request with the OrganizationKey (see "Retrieving Teams Dashboards / Organizations"). 
+## Retrieving Teams Dashboards / Organizations
+Some endpoints on the Columinity API require the unique key of the Teams Dashboard / Organization. To retrieve the available Teams Dashboards, use the following GET-method to https://externalapi.columinity.com/v1/organizations
 
 ```
-GET /v1/teams/[organizationKey] HTTP/1.1
+GET /v1/organizations
+HTTP/1.1
+Host: https://externalapi.columinity.com
+Authorization: Bearer [access_token]
+Content-Type: application/json
+Accept: application/json
+```
+
+This returns a list of one or more Teams Dashboards:
+
+```
+{
+    "items": [
+        {
+            "publicKey": "[unique key for Teams Dashboard]",
+            "name": "Columinity Teams Dashboard"
+        }
+    ],
+    "pageSize": 0,
+    "page": 0,
+    "totalItems": 1
+}
+```
+
+## Retrieving Models
+Some operations require a ModelKey. This is the key of the scientific model to apply to the results. To load the available models, perform a GET operation:
+
+```
+GET /v1/models
+HTTP/1.1
 Host: https://externalapi.columinity.com
 Content-Type: application/json
 Accept: application/json
 Authorization: Bearer [access_token]
 ```
 
-This returns a paged list of teams.
+This returns a paged list of available models:
 
 ```
 {
     "items": [
         {
-            "publicKey": "[ unique key of team ]",
-            "name": "Columinity Team 1",
-            "emailObfuscated": "c****y@t****s.com",
-            "tags": [
-                "Scrum team"
-            ],
-            "metaData": [],
-            "teamType": 0,
-            "archived": false
+            "publicKey": "agilescrumteameffectiveness",
+            "name": "Agile/Scrum Team Effectiveness"
         },
         {
-            "publicKey": "0757ce15-68e5-4d18-b0d2-4c4d1ea1b66b",
-            "name": "[ unique key of team ]",
-            "emailObfuscated": "c****y@t****s.com",
-            "tags": [
-                "Scrum team"
-            ],
-            "metaData": [],
-            "teamType": 0,
-            "archived": false
+            "publicKey": "teamworkquality",
+            "name": "Teamwork Quality"
         }
     ],
-    "pageSize": 10,
+    "pageSize": 2,
     "page": 0,
     "totalItems": 2
 }
