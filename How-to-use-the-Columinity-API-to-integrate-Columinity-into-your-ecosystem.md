@@ -76,8 +76,34 @@ This returns a list of one or more Coaching Centers:
 }
 ```
 
+## Retrieving Teams Dashboards / Organizations
+Some endpoints on the Columinity API require the unique key of the Teams Dashboard / Organization. To retrieve the available Teams Dashboards, use the following GET-method to https://externalapi.columinity.com/v1/organizations
 
-## Retrieving Organizations
+```
+GET /v1/organizations
+HTTP/1.1
+Host: https://externalapi.columinity.com
+Authorization: Bearer [access_token]
+Content-Type: application/json
+Accept: application/json
+```
+
+This returns a list of one or more Teams Dashboards:
+
+```
+{
+    "items": [
+        {
+            "publicKey": "[unique key for Teams Dashboard]",
+            "name": "Columinity Teams Dashboard"
+        }
+    ],
+    "pageSize": 0,
+    "page": 0,
+    "totalItems": 1
+}
+```
+
 
 
 # Security Recommendations
