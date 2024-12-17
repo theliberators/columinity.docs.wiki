@@ -40,16 +40,41 @@ This returns a JSON web token with your access token:
 
 Retain the value stored in access_token and pass it along in an "Authorization"-header for subsequent requests to the other endpoints of the Columinity API. The access_token will be valid until the date specified in "expires_in", when a new token must be requested.
 
-## A note on our hierarchy
+## A note on our hierarchy and users
 Columinity is built around teams. We often want to group teams and analyze their aggregated results for various reasons. This is reflected in the hierarchy of Columinity:
 
 - A team has its own **Team Report**. It helps them diagnose their process and repeat measurements.
 - One or more teams are grouped into a **Teams Dashboard**. These typically reflect (sub)organizations, like a business unit, a department, or a client you work with. The Teams Dashboard allows analysis of the results of all or a subset of teams. Teams Dashboards have their own user accounts (**Organization Users**) that have access only to that Teams Dashboard.
 - One or more Teams Dashboards are grouped into a **Coaching Center**. The Coaching Center allows analysis of all or a subset of (sub)organizations in a high-level overview. Coaching Centers have their own user accounts (Coaches), and they typically have access to all or a selection of Teams Dashboards from (sub)organizations).
 
-One or more teams are grouped into a Teams Dashboard, which allows analyses of the results of all or a subset of teams in that Teams Dashboard. A Teams Dashboard typically reflects a (sub)organization, such as a business unit or a client you work with. 
+When you create user accounts, we recommend creating Organization Users over Coaches where possible. Because Coaches have access to the Coaching Center and one or more Teams Dashboards, their functional experience is more complex than Organization Users, who can only access one Teams Dashboard. Moreover, Organization Users can also be restricted to specific teams if desired in addition to being restricted to one Teams Dashboard, which allows more fine-grained control and further reduces complexity. Coach accounts are helpful for people who need a high-level overview and/or coach many different teams across organizations.
 
 ## Retrieving Coaching Centers
+Some endpoints on the Columinity API require the unique key of the Coaching Center. To retrieve the available Coaching Centers, use the following GET-method to https://externalapi.columinity.com/v1/coachingcenters
+
+```
+GET /v1/coachingcenters HTTP/1.1
+Host: https://externalapi.columinity.com
+Authorization: Bearer [access_token]
+Content-Type: application/json
+Accept: application/json
+```
+
+This returns a list of one or more Coaching Centers:
+
+```
+{
+    "items": [
+        {
+            "publicKey": "[unique key for Coaching Center]",
+            "name": "Columinity"
+        }
+    ],
+    "pageSize": 0,
+    "page": 0,
+    "totalItems": 1
+}
+```
 
 
 ## Retrieving Organizations
