@@ -3,18 +3,20 @@ _The Columinity API (Beta) is only available for select customers on our "Enterp
 The page provides a 'Getting Started' guide for how to connect to the Columinity API. Please consult our complete [Endpoint documentation](https://externalapi.columinity.com/docs/) to learn about all the endpoints, their parameters, and return values.
 
 # Features
+The Columinity API offers [endpoints](https://externalapi.columinity.com/docs/) to manage some of the entities on Columinity:
 
 - Add, update, delete and archive teams
 - Add, update, and delete coaches to/from Coaching Centers
-- Add, updat,e and delete users to/from Teams Dashboards
+- Add, update, and delete users to/from Teams Dashboards
 - Export (.csv) reports also available in the app
+
+We may extend the API with additional endpoints in the future if there is a business case for it. 
 
 # Limitations 
 
 - Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
 - This API is in beta. If you experience bugs or other issues, please let us know.
 - Use of the API is monitored. Abuse will result in a ban.
-
 
 # Authenticating with the Columinity API
 The Columinity API uses OAuth for authentication. The high-level flow is as follows:
@@ -235,8 +237,14 @@ Authorization: Bearer [access_token]
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
 ## Other operations
-The Columinity API allows mana
+The Columinity API follows the same approach for most other entities. In general:
 
+- To read information, use GET.
+- To add a new entity, use POST.
+- To update an existing entity, use PUT.
+- To delete an existing entity, use DELETE.
+- Lists of entities are always paged in the same manner.
+- On success, a 200/OK is returned. A 400/BadRequest is returned on errors or validation issues. A 404/NotFound is returned when an entity does not exist. A 500/InternalServerError is issued for unhandled errors.
 
 # General points
 
