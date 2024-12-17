@@ -238,11 +238,13 @@ This returns a 200/OK with the CSV as string content, for example:
 ```
 Period,Factor,Team / Organization,Tags,Normalized Average Score (Weighted),Lower Quartile,Upper Quartile,Qualification,Benchmark,Benchmark Lower Quartile,Benchmark Upper Quartile
 Sep 2024-Dec 2024,Responsiveness,All teams in period,,51,33,64,Neutral,59,46,73
-Sep 2024-Dec 2024,Responsiveness,Anonymized,,46
-Sep 2024-Dec 2024,Responsiveness,Columinity Fifth Team,,50
-Sep 2024-Dec 2024,Responsiveness,Columinity Fourth Team,,58
 Sep 2024-Dec 2024,Responsiveness,Columinity Second Team,,49
 Sep 2024-Dec 2024,Responsiveness,Demo Team for Columinity,,50
+Sep 2024-Dec 2024,Continuous Improvement,All teams in period,,51,40,67,Neutral,62,49,75
+Sep 2024-Dec 2024,Continuous Improvement,Columinity Second Team,,46
+Sep 2024-Dec 2024,Stakeholder Concern,All teams in period,,52,28,71,Neutral,59,44,75
+Sep 2024-Dec 2024,Stakeholder Concern,Columinity Second Team,,47
+Sep 2024-Dec 2024,Stakeholder Concern,Demo Team for Columinity,,45
 ```
 
 
