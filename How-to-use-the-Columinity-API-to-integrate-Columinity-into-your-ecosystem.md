@@ -185,7 +185,6 @@ All write, update, and delete operations to the Columinity API are performed asy
 ## Updating a Team
 To update an existing team, perform a PUT operation with the key of the Teams Dashboard / Organization the team belongs to and the key of the team you wish to update:
 
-
 ```
 PUT /v1/teams/[organizationKey]/[teamKey]
 HTTP/1.1
@@ -208,8 +207,24 @@ Authorization: Bearer [access_token]
 }
 ```
 
+If the operation succeeds, a 200/OK is returned with an empty body. If an error occurs, a 400/BadRequest is returned with a description. This operation is performed asynchronously, as described under 'Creating a team'.
+
 
 ## Deleting a Team
+To delete an existing team, perform a DELETE operation with the key of the Teams Dashboard / Organization the team belongs to and the key of the team you wish to delete:
+
+```
+DELETE /v1/teams/[organizationKey]/[teamKey]
+HTTP/1.1
+Host: https://externalapi.columinity.com
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+```
+
+If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
+
+## 
 
 # General points
 
