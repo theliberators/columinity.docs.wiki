@@ -45,3 +45,24 @@ This export contains the information we show under "Teams" in the Teams Dashboar
 
 Notes on this export:
 - The metadata properties can be set manually when changing or adding a team or through the API. Columinity does not use these metadata properties, except that it returns them in exports and through the API. They help store some team-related properties useful for your integration (e.g., an internal team ID).
+
+## Teams Dashboard & Coaching Center: Factor Scores
+This export returns the factor scores for the selected set of teams grouped into the selection sampling periods (e.g. per month, per quarter) and includes a selected benchmark, effectively providing a .csv version of what you see under "Insights" in either the Teams Dashboard or Coaching center. This export is most useful for your analyses in tools like PowerBI.
+
+| Column Name | Column Index | Description |
+|-------------|--------------|-------------|
+| Period | 1 | Time period for the data (e.g., Sep 2024-Dec 2024) |
+| Factor | 2 | The specific factor being measured (e.g., Responsiveness, Continuous Improvement) |
+| Team / Organization | 3 | Name of the team or organization being evaluated |
+| Tags | 4 | Any tags associated with the team or organization |
+| Normalized Average Score (Weighted) | 5 | The weighted average score for the factor, normalized to a scale |
+| Lower Quartile | 6 | The lower quartile value for the factor's score |
+| Upper Quartile | 7 | The upper quartile value for the factor's score |
+| Qualification | 8 | Qualitative assessment of the score (e.g., Neutral) |
+| Benchmark | 9 | The benchmark score for comparison |
+| Benchmark Lower Quartile | 10 | The lower quartile of the benchmark score |
+| Benchmark Upper Quartile | 11 | The upper quartile of the benchmark score |
+
+Notes on this export:
+- In the Teams Dashboard, each factor score has a breakdown of scores into teams. 
+- In the Coaching Center, each factor score has a breakdown of scores into organizations / teams dashboards. 
