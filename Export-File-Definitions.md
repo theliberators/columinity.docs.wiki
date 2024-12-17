@@ -82,3 +82,6 @@ This export contains all the actions in a provided daterange. Retrieve it under 
 | Type | 8 | Type of action (e.g., Workshop, RunExperiment, Conversation) |
 | Url | 9 | Associated URL or link (if applicable) |
 | Expected Impact On | 10 | The area or factor expected to be impacted by the action |
+
+Notes on this export:
+- For performance reasons, the export can contain up to 200 actions. Use the date filter if you have more actions.
