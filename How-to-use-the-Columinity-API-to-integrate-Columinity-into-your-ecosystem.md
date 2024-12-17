@@ -12,12 +12,6 @@ The Columinity API offers [endpoints](https://externalapi.columinity.com/docs/) 
 
 We may extend the API with additional endpoints in the future if there is a business case for it. 
 
-# Limitations 
-
-- Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
-- This API is in beta. If you experience bugs or other issues, please let us know.
-- Use of the API is monitored. Abuse will result in a ban.
-
 # Authenticating with the Columinity API
 The Columinity API uses OAuth for authentication. The high-level flow is as follows:
 
@@ -29,7 +23,6 @@ The Columinity API uses OAuth for authentication. The high-level flow is as foll
 
 An API session is inherently tied to a user account in Columinity. This means any actions performed under it have the same permissions as the account. Additionally, actions performed through the API are logged to the account.
 
-## Retrieving access token
 To authenticate with the Columinity API, POST your ConsumerKey and ConsumerSecret to our https://externalapi.columinity.com/token as shown below:
 
 ```
@@ -250,6 +243,12 @@ The Columinity API follows the same approach for most other entities. Consult ou
 - A 500/InternalServerError is issued for unhandled errors.
 - A 429/TooManyRequests is returned. Pause your operations for a minute to continue.
 - Create, update, and delete operations execute asynchronously. The 200/OK only means the request was validated and issued to our backend.
+
+# Limitations 
+
+- Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
+- This API is in beta. If you experience bugs or other issues, please let us know.
+- Use of the API is monitored. Abuse will result in a ban.
 
 # Security Recommendations
 
