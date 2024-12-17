@@ -18,9 +18,7 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
   - [How do the 15‐85 percentiles work for scoring ranges?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges%3F)
 # Advanced topics
   - [How not to fool yourself with statistics](wiki/How-not-to-fool-yourself-with-statistics)
-
 # Security & Privacy
-
 - [Privacy & anonymity protections](wiki/Privacy-&-anonymity-protections)
 
 # How to 
