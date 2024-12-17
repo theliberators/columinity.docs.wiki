@@ -38,6 +38,8 @@ This returns a JSON web token with your access token:
 }
 ```
 
+Retain the value stored in access_token and pass it along in an "Authorization"-header for subsequent requests to the other endpoints of the Columinity API.
+
 # Security Recommendations
 
 - Never share the ConsumerKey / ConsumerSecret pair publicly. Instead, store it in a secure Password Vault. If the pair or part of it was accidentally shared, request a new pair from your profile ("My Account").
