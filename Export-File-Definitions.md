@@ -2,7 +2,7 @@ Columinity allows a variety of exports (.CSV). This page contains a description 
 
 _The export formats may change over time to accomodate new features, requirements and other improvement. We do our best to keep this page up-to-date. Should you find a discrepancy, please let us know at info@columinity.com_
 
-## Teams Dashboard: Participation Rates
+# Teams Dashboard: Participation Rates
 This export contains the participation rate for snapshots in the date range. The export is accessible on the overview of teams ("Teams"), under "Tools".
 
 | Column Name | Column Index | Description |
@@ -15,7 +15,7 @@ This export contains the participation rate for snapshots in the date range. The
 | Stakeholder (completed) | 6 | Number of stakeholders who completed the snapshot |
 | Supporter (completed) | 7 | Number of supporters who completed the snapshot |
 
-## Teams Dashboard: Team Summaries
+# Teams Dashboard: Team Summaries
 This export contains the information we show under "Teams" in the Teams Dashboard. The export is accessible on the overview of teams ("Teams"), under "Tools".
 
 | Column Name | Column Index | Description |
@@ -66,3 +66,19 @@ This export returns the factor scores for the selected set of teams grouped into
 Notes on this export:
 - In the Teams Dashboard, each factor score has a breakdown of scores into teams. 
 - In the Coaching Center, each factor score has a breakdown of scores into organizations / teams dashboards. 
+
+# Teams Dashboard: Actions
+This export contains all the actions in a provided daterange. Retrieve it under "Actions", then "Export".
+
+| Column Name | Column Index | Description |
+|-------------|--------------|-------------|
+| Team | 1 | Name of the team |
+| Description | 2 | Detailed description of the action or task |
+| Created | 3 | Date and time when the action was created |
+| Due | 4 | Due date for the action (if applicable) |
+| State | 5 | Current status of the action (e.g., Open, Completed, Impeded) |
+| State Changed | 6 | Date and time when the state was last changed |
+| Owner | 7 | Person or group responsible for the action |
+| Type | 8 | Type of action (e.g., Workshop, RunExperiment, Conversation) |
+| Url | 9 | Associated URL or link (if applicable) |
+| Expected Impact On | 10 | The area or factor expected to be impacted by the action |
