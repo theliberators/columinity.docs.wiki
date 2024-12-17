@@ -111,34 +111,6 @@ This returns a list of one or more Teams Dashboards:
 }
 ```
 
-## Retrieving Teams Dashboards / Organizations
-Some endpoints on the Columinity API require the unique key of the Teams Dashboard / Organization. To retrieve the available Teams Dashboards, use the following GET-method to https://externalapi.columinity.com/v1/organizations
-
-```
-GET /v1/organizations
-HTTP/1.1
-Host: https://externalapi.columinity.com
-Authorization: Bearer [access_token]
-Content-Type: application/json
-Accept: application/json
-```
-
-This returns a list of one or more Teams Dashboards:
-
-```
-{
-    "items": [
-        {
-            "publicKey": "[unique key for Teams Dashboard]",
-            "name": "Columinity Teams Dashboard"
-        }
-    ],
-    "pageSize": 0,
-    "page": 0,
-    "totalItems": 1
-}
-```
-
 ## Retrieving Models
 Some operations require a ModelKey. This is the key of the scientific model to apply to the results. To load the available models, perform a GET operation:
 
@@ -256,8 +228,9 @@ The Columinity API follows the same approach for most other entities. Consult ou
 - A 400/BadRequest is returned on errors or validation issues. 
 - A 404/NotFound is returned when an entity does not exist. 
 - A 500/InternalServerError is issued for unhandled errors.
-- A 429/TooManyRequests is returned if you issued too many requests in a period. Pause your operations for a few minutes to continue.
+- A 429/TooManyRequests is returned if you issued too many requests in a period. Please make sure to pause your operations for a few minutes to continue.
 - Create, update, and delete operations execute asynchronously. The 200/OK only means the request was validated and issued to our backend.
+- Endpoints are versioned. Provide the applicable version (default is 1).
 
 # Limitations 
 
