@@ -17,6 +17,8 @@ The Columinity API uses OAuth for authentication. The high-level flow is as foll
 
 An API session is inherently tied to a user account in Columinity. This means any actions performed under it have the same permissions as the account. Additionally, actions performed through the API are logged to the account.
 
+## Retrieving access token
+
 Posting the ConsumerKey / ConsumerSecret pair to the /token endpoint to receive an access token.
 ```
 POST /token HTTP/1.1
@@ -27,6 +29,14 @@ Accept: application/json
 { "ConsumerKey": "[ConsumerKey]", "ConsumerSecret": "[ConsumerSecret]" }
 ```
 
+This returns a JSON web token with your access token:
+
+```
+{
+    "access_token": "[accesstoken]",
+    "expires_in": "2024-12-18T11:43:56Z"
+}
+```
 
 # Security Recommendations
 
