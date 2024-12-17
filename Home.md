@@ -17,7 +17,8 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
   - [How the "Impact" scores are calculated](wiki/How-the-%22impact%22-score-is-calculated)
   - [How do the 15‐85 percentiles work for scoring ranges?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges%3F)
   - [How not to fool yourself with statistics](wiki/How-not-to-fool-yourself-with-statistics)
-# Security & Privacy
+# Technical
+- [Definitions for exports (.csv)](wiki/Export-File-Definitions)
 - [Privacy & anonymity protections](wiki/Privacy-&-anonymity-protections)
 
 # How to 
@@ -41,8 +42,6 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
 # Columinity API
 - [Getting Started](wiki/How-to-use-the-Columinity-API-to-integrate-Columinity-into-your-ecosystem)
 - [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
-
-
 
 # Support 
 
