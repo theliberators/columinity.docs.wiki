@@ -106,8 +106,6 @@ This returns a list of one or more Teams Dashboards:
 }
 ```
 
-
-
 ## Retrieving Teams from a Teams Dashboard
 To load teams from a Teams Dashboard, perform a GET-request with the OrganizationKey (see "Retrieving Teams Dashboards / Organizations"). 
 
@@ -155,6 +153,32 @@ This returns a paged list of teams.
 
 If multiple pages exist, the list can be paged by adding a page parameter to the query; `/v1/teams/[organizationKey]?page=1`. The page size can also be set to something else by adding page size as a query parameter: `/v1/teams/[organizationKey]?page=1&pageSize=20`. It is also possible to filter the list by adding a keyword or by filtering by status (archived or active). Please have a look at our [endpoint documentation](https://externalapi.columinity.com/docs/) for details.
 
+## Creating a Team for a Teams Dashboard
+To create a new team, perform a POST with the OrganizationKey of the Teams Dashboard you wish to add a team to:
+
+```
+POST /v1/teams/[organizationKey] 
+HTTP/1.1
+Host: localhost:8093
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+
+{
+  "Name": "My Team",
+  "NotificationEmail": "team@team.com",
+  "Tags": [ "Tag 1", "Tag 2" ],
+  "TeamType": "Agile",
+  "MetaData": [
+    {
+      "Key": "internal_id",
+      "Value": "our internal id for this team"
+    }
+  ]
+}
+```
+
+If the operation succeeds, a 200/OK is returned with the key of the new team. A 400/BadRequest is returned with a description if an error occurs.
 
 # Security Recommendations
 
