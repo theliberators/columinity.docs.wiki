@@ -104,6 +104,8 @@ This returns a list of one or more Teams Dashboards:
 }
 ```
 
+
+
 ## Retrieving Teams from a Teams Dashboard
 To load teams from a Teams Dashboard, perform a GET-request with the OrganizationKey (see "Retrieving Teams Dashboards / Organizations"). 
 
@@ -149,6 +151,7 @@ This returns a paged list of teams.
 }
 ```
 
+If multiple pages exist, the list can be paged by adding a page parameter to the query; `/v1/teams/[organizationKey]?page=1`. The page size can also be set to something else by adding page size as a query parameter: `/v1/teams/[organizationKey]?page=1&pageSize=20`. It is also possible to filter the list by adding a keyword or by filtering by status (archived or active). Please have a look at our [endpoint documentation](https://externalapi.columinity.com/docs/) for details.
 
 
 # Security Recommendations
