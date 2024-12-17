@@ -104,6 +104,51 @@ This returns a list of one or more Teams Dashboards:
 }
 ```
 
+## Retrieving Teams from a Teams Dashboard
+To load teams from a Teams Dashboard, perform a GET-request with the OrganizationKey (see "Retrieving Teams Dashboards / Organizations"). 
+
+```
+GET /v1/teams/[organizationKey] HTTP/1.1
+Host: localhost:8093
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+```
+
+This returns a paged list of teams.
+
+```
+{
+    "items": [
+        {
+            "publicKey": "[ unique key of team ]",
+            "name": "Columinity Team 1",
+            "emailObfuscated": "c****y@t****s.com",
+            "tags": [
+                "Scrum team"
+            ],
+            "metaData": [],
+            "teamType": 0,
+            "archived": false
+        },
+        {
+            "publicKey": "0757ce15-68e5-4d18-b0d2-4c4d1ea1b66b",
+            "name": "[ unique key of team ]",
+            "emailObfuscated": "c****y@t****s.com",
+            "tags": [
+                "Scrum team"
+            ],
+            "metaData": [],
+            "teamType": 0,
+            "archived": false
+        }
+    ],
+    "pageSize": 10,
+    "page": 0,
+    "totalItems": 2
+}
+```
+
 
 
 # Security Recommendations
