@@ -247,6 +247,7 @@ Sep 2024-Dec 2024,Stakeholder Concern,Columinity Second Team,,47
 Sep 2024-Dec 2024,Stakeholder Concern,Demo Team for Columinity,,45
 ```
 
+Please consult our [endpoint documentation](https://externalapi.columinity.com/docs/index.html) to learn the available exports and filters.
 
 ## Other operations
 The Columinity API follows the same approach for most other entities. Consult our [endpoint documentation](https://externalapi.columinity.com/docs/) for details. In general:
