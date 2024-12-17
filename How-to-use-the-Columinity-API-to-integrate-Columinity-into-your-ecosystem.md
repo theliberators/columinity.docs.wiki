@@ -201,7 +201,6 @@ Authorization: Bearer [access_token]
 
 If the operation succeeds, a 200/OK is returned with an empty body. If an error occurs, a 400/BadRequest is returned with a description. This operation is performed asynchronously, as described under 'Creating a team'.
 
-
 ## Deleting a Team
 To delete an existing team, perform a DELETE operation with the key of the Teams Dashboard / Organization the team belongs to and the key of the team you wish to delete:
 
@@ -215,6 +214,37 @@ Authorization: Bearer [access_token]
 ```
 
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
+
+## Exporting factor scores for a Teams Dashboard
+The API makes it possible to [programmatically export](https://externalapi.columinity.com/docs/index.html#tag/Export) the various .CSV exports available in the Teams Dashboard or Coaching Center. For example, to export the factor scores for a Teams Dashboard, perform a POST operation with the key of the Organization / Teams Dashboard and the key of the Model (see "Get Models"):
+
+```
+POST /v1/export/[organizationkey]/csv/factorscores/organization 
+HTTP/1.1
+Host: localhost:8093
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+
+{ 
+   "ModelKey":"agilescrumteameffectiveness",
+   "Benchmark": "TeamsFromSameClient",
+   "PeriodGrouping": "PreviousQuarter"
+}
+```
+
+This returns a 200/OK with the CSV as string content, for example:
+
+```
+Period,Factor,Team / Organization,Tags,Normalized Average Score (Weighted),Lower Quartile,Upper Quartile,Qualification,Benchmark,Benchmark Lower Quartile,Benchmark Upper Quartile
+Sep 2024-Dec 2024,Responsiveness,All teams in period,,51,33,64,Neutral,59,46,73
+Sep 2024-Dec 2024,Responsiveness,Anonymized,,46
+Sep 2024-Dec 2024,Responsiveness,Columinity Fifth Team,,50
+Sep 2024-Dec 2024,Responsiveness,Columinity Fourth Team,,58
+Sep 2024-Dec 2024,Responsiveness,Columinity Second Team,,49
+Sep 2024-Dec 2024,Responsiveness,Demo Team for Columinity,,50
+```
+
 
 ## Other operations
 The Columinity API follows the same approach for most other entities. Consult our [endpoint documentation](https://externalapi.columinity.com/docs/) for details. In general:
