@@ -51,11 +51,11 @@ This export returns the factor scores for the selected set of teams grouped into
 
 | Column Name | Column Index | Description |
 |-------------|--------------|-------------|
-| Period | 1 | Time period for the data (e.g., Sep 2024-Dec 2024) |
+| Period | 1 | Sampling period for the data (e.g., Sep 2024-Dec 2024) |
 | Factor | 2 | The specific factor being measured (e.g., Responsiveness, Continuous Improvement) |
-| Team / Organization | 3 | Name of the team or organization being evaluated |
+| Team / Organization | 3 | Name of the team or organization |
 | Tags | 4 | Any tags associated with the team or organization |
-| Normalized Average Score (Weighted) | 5 | The weighted average score for the factor, normalized to a scale |
+| Normalized Average Score (Weighted) | 5 | The weighted average score for the factor, normalized to a scale of 1-100 |
 | Lower Quartile | 6 | The lower quartile value for the factor's score |
 | Upper Quartile | 7 | The upper quartile value for the factor's score |
 | Qualification | 8 | Qualitative assessment of the score (e.g., Neutral) |
