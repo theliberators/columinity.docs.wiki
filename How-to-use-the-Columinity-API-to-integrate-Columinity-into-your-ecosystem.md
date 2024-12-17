@@ -237,7 +237,7 @@ Authorization: Bearer [access_token]
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
 ## Other operations
-The Columinity API follows the same approach for most other entities. Consult our full [Endpoint documentation](https://externalapi.columinity.com/docs/) for details. In general:
+The Columinity API follows the same approach for most other entities. Consult our [endpoint documentation](https://externalapi.columinity.com/docs/) for details. In general:
 
 - To read an entity or data, use GET.
 - To add a new entity, use POST.
@@ -254,6 +254,7 @@ The Columinity API follows the same approach for most other entities. Consult ou
 # Security Recommendations
 
 - Never share the ConsumerKey / ConsumerSecret pair publicly. Instead, store it in a secure Password Vault. If the pair or part of it was accidentally shared, request a new pair from your profile ("My Account").
+
 
 
 
