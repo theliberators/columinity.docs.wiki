@@ -2,9 +2,19 @@ _The Columinity API (Beta) is only available for select customers on our "Enterp
 
 # Limitations 
 
-- Rate limits apply (typically 30 calls per minute). Ensure your client can handle a 'TooManyRequests'-response and pause operations for a minute.
+- Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
 - This API is in beta. If you experience bugs or other issues, please let us know.
 - Use of the API is monitored. Abuse will result in a ban.
+
+# 1. Authenticating with the Columinity API
+The Columinity API uses OAuth for authentication. The high-level flow is as follows:
+
+1. Retrieve the personal ConsumerKey / ConsumerSecret pair for your account in Columinity from your profile ("My Account").
+2. POST ConsumerKey / ConsumerSecret pair to /token endpoint
+3. On success, receive an access token (JWT) that is valid for 12 hours
+4. On failure, receive a BadRequest
+5. Use the access access token on subsequent calls until it expires
+
 
 
 
