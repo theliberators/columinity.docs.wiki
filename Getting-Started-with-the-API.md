@@ -283,6 +283,7 @@ The Columinity API follows the same approach for most other entities. Consult ou
 - Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
 - This API is in beta. If you experience bugs or other issues, please let us know.
 - Use of the API is monitored. Abuse will result in a ban.
+- We don't return email addresses from the API to protect and prevent privacy and anonimity, also in case of breaches.
 
 # Security Recommendations
 
