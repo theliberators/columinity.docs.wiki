@@ -40,7 +40,7 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
   - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant%3F)
 
 # Columinity API
-- [Getting Started](wiki/How-to-use-the-Columinity-API-to-integrate-Columinity-into-your-ecosystem)
+- [Getting Started](wiki/Getting-Started-with-the-API)
 - [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
 
 # Support 
