@@ -15,7 +15,7 @@ We may extend the API with additional endpoints in the future if there is a busi
 # Authenticating with the Columinity API
 The Columinity API uses OAuth for authentication. The high-level flow is as follows:
 
-1. Retrieve your personal ConsumerKey / ConsumerSecret pair for your account in Columinity from your profile. Click "My Account", the go to the "API Access"-section and click the button to receive your tokens by email
+1. Retrieve your personal ConsumerKey / ConsumerSecret pair for your account in Columinity from your profile. Click "My Account", then go to the "API Access"-section, and click the button to receive your tokens by email. This button is only available for Administrators in the Coaching Center (on an "Enterprise"-plan).
 2. POST ConsumerKey / ConsumerSecret pair to /token endpoint
 3. On success, receive an access token (JWT) that is valid for 12 hours
 4. On failure, receive a BadRequest
