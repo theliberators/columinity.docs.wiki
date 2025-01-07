@@ -1,7 +1,7 @@
 
 ![Columinity-Name](https://github.com/user-attachments/assets/94a59c6e-4d54-4a88-acb6-6dfacfdfb7fb)
 
-Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pioneering tool to help teams improve continuously based on scientific insights and data-informed decisions.
+Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pioneering tool to help teams improve continuously based on scientific insights and data-informed decisions. You can use Columinity freely with individual teams or purchase a [paid plan](https://subscriptions.columinity.com) to work collaboratively with many teams in the same or multiple organizations.
 
 # Step-by-step guides
 
