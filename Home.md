@@ -12,7 +12,6 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
 - [Setting up a new survey for a new team](wiki/Step%E2%80%90by%E2%80%90step:-setting-up-a-survey-for-a-new-team)
 - [Invite participants for snapshots](wiki/Import-participants-for-snapshots)
 
-
 # About our models
   - [How to understand our model](wiki/How-to-understand-our-model)
   - [How questions link to factors](wiki/How-the-questionnaire-links-to-factors)
@@ -26,8 +25,6 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
 # Technical
 - [Definitions for exports (.csv)](wiki/Export-File-Definitions)
 - [Privacy & anonymity protections](wiki/Privacy-&-anonymity-protections)
-
-# How to 
 
 # Frequently Asked Questions
 
