@@ -1,4 +1,9 @@
-This step-by-step guide explains how to set up a survey for a new team in Columinity. We made a wizard to make this process easy while creating a strong foundation for your team to continuously improve.
+This step-by-step guide explains how to set up a survey for a new team in Columinity. We created a wizard to simplify this process while building a strong foundation for your team's continuous improvement.
+
+## Who is this guide for?
+
+- New teams
+- Teams on our "Free"-plan. On our paid plans, teams are typically created directly from the Teams Dashboard.
 
 ## 1. Start the wizard
 
