@@ -40,11 +40,6 @@
 - About security & privacy
   - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant)
 
-# Columinity API
-
-- [Getting Started](wiki/Getting-Started-with-the-API)
-- [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
-
 # Support 
 
 - [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
