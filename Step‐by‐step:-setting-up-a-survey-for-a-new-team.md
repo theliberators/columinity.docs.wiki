@@ -1,7 +1,6 @@
-This step-by-step guide explains how to set up a survey for a new team in Columinity.
+This step-by-step guide explains how to set up a survey for a new team in Columinity. We made a wizard to make this process easy while creating a strong foundation for your team to continuously improve.
 
 ## 1. Start the wizard
-We made the process of creating a new team easy and straightforward with a wizard.
 
 ℹ️ **Recommendation**: _we highly recommend letting your team know you are doing this before you begin. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
