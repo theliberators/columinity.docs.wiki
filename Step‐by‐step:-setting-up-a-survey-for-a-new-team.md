@@ -7,7 +7,7 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 
 ## 1. Start the wizard
 
-ℹ️ **Recommendation**: _we highly recommend letting your team know you are doing this before you begin. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
+ℹ️ **Tip**: _we highly recommend letting your team know you are doing this before you begin. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
 1. Go to https://questionnaire.columinity.com. It is also possible to create a new team directly from the Teams Dashboard if your company is on a paid plan, but we'll assume the wizard in this go. 
 2. Click "Start" to begin.
@@ -28,6 +28,8 @@ Next, tell us about your team.
 ## 3. Choose improvement goals
 Now, it's time to consider what you want to achieve with Columinity and your team. We can recommend relevant topics or scientific models if we know your goals. More importantly, Columinity exists to help your team improve continuously, which benefits from a clear goal.
 
+ℹ️ **Tip**: _Improvement goals change over time. You can always change your team's improvement goal from your Team Report._
+
 1. Choose up to three relevant goals for your team. The fewer, the better. If you don't have clear goals, choose "We don't know yet".
 2. Write down your improvement goal in the text field. We display this in the Team Report, which is visible to your team members. It is a great way to help your team keep focus on what they are improving toward.
 3. Click "Next" when you're ready. You can always go back.
@@ -46,7 +48,7 @@ Next, we will choose the scientific model to apply to your team. Learn
 ## 5. Select topics
 With the model selected, you can now fine-tune the topic included in the survey. 
 
-ℹ️ **Recommendation**: _We recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
+ℹ️ **Tip**: _We recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
 
 1. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first survey, we recommend "Full diagnostic" or "Baseline" to set a good baseline measure to compare against.
 2. Click "Advanced view" to customize the selected topics further. Some topics are only asked of team members, stakeholders, or supporters.
