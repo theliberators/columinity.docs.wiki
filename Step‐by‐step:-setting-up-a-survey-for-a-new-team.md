@@ -3,7 +3,7 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 ## 1. Start the wizard
 You can use the wizard to create a new team and survey.
 
-**Recommendation:** _Before you begin, we highly recommend letting your team know you are doing this. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
+ℹ️ Recommendation ℹ️ ** _we highly recommend letting your team know you are doing this before you begin. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
 1. Go to https://questionnaire.columinity.com. It is also possible to create a new team directly from the Teams Dashboard if your company is on a paid plan, but we'll assume the wizard in this go. 
 2. Click "Start" to begin.
