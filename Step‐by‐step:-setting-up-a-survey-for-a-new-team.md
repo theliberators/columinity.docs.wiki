@@ -78,7 +78,7 @@ Columinity is designed to help you measure and improve your team continuously. A
 ![image](https://github.com/user-attachments/assets/2f050af8-eb4b-43bf-9d6d-768a03a8792f)
 
 ## 9. Review and finalize
-Finally, review the settings under "Summary", make any changes you want, and click "Confirm" to create your team. Once confirmed, any email invites will be sent out automatically. You will be redirected to a confirmation page:
+Finally, review the settings under "Summary" make any changes you want, and click "Confirm" to create your team. Once confirmed, any email invites will be sent out automatically. You will be redirected to a confirmation page. Your survey is now ready for your new team. Now its time to wait for people to fill in the survey.
 
 ![image](https://github.com/user-attachments/assets/c1acefe3-9fb1-4df3-8298-623caa2b9a86)
 
