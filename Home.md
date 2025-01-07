@@ -9,3 +9,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 
 - [Setting up a new survey for a new team](wiki/Setting-up-a-survey-for-a-new-team)
 - [Invite participants for snapshots](wiki/Import-participants-for-snapshots)
+
+# Quick Help
+
+- [Getting seemingly odd results? Check our FAQ](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions)
