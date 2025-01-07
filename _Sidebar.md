@@ -20,7 +20,7 @@
 - [How we aggregate results](wiki/How-we-aggregate-results)
 - [How "Statistical Settings" impact the results](wiki/How-Statistical-Settings-impact-the-results)
 - [How the "Impact" scores are calculated](wiki/How-the-impact-score-is-calculated)
-- [How do the 15‐85 percentiles work for scoring ranges?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges)
+- [How do the 15‐85 percentiles work?](wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges)
 - [How not to fool yourself with statistics](wiki/How-not-to-fool-yourself-with-statistics)
 
 # API
