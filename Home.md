@@ -27,7 +27,6 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 # Technical
 
 - [Definitions for exports (.csv)](wiki/Export-File-Definitions)
-- [Privacy & anonymity protections](wiki/Privacy-&-anonymity-protections)
 
 # Frequently Asked Questions
 
@@ -41,8 +40,6 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
   - [Why can a personal score for a factor fall outside the range of scores for that team?](wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team)
   - [Why is the score for a core factor not the mean of its lower‐order factors?](wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors)
   - [Why is the average score not always in the middle of the range?](wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range)
-- About security & privacy
-  - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant)
 
 # Support 
 
