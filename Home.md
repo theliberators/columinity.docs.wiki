@@ -1,4 +1,5 @@
-![Columinity-(Transparent)](https://github.com/user-attachments/assets/a56f0261-d6c4-47e0-b051-da11dd6c04f1)
+
+![Columinity-Name](https://github.com/user-attachments/assets/94a59c6e-4d54-4a88-acb6-6dfacfdfb7fb)
 
 # Release log
 
