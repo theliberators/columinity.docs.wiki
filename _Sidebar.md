@@ -12,7 +12,7 @@
 - [Privacy & anonymity protections](wiki/Privacy-&-anonymity-protections)
 - [SOC2 or ISO27001 compliancy](wiki/Are-you-SOC2-or-ISO27001-compliant)
 
-# Columinity API
+# API
 
 - [Getting Started](wiki/Getting-Started-with-the-API)
 - [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
