@@ -38,7 +38,7 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
   - [Why is the score for a core factor not the mean of its lower‐order factors?](wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors%3F)
   - [Why is the average score not always in the middle of the range?](wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range%3F)
 - About security & privacy
-  - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant%3F)
+  - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant)
 
 # Columinity API
 - [Getting Started](wiki/Getting-Started-with-the-API)
