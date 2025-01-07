@@ -68,6 +68,8 @@ There are two ways to invite team members, stakeholders, and supporters to fill 
 - The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. 
 - Alternatively, you can use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. The advantage of these links is that you don't need to provide the email addresses of members, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
 
+If you want to invite by email, follow the steps below. Otherwise, you can estimate how many people will you would like to participate with the invite links, and move to the next page.
+
 1. Provide email addresses of team members.
 2. Provide email addresses of stakeholders. These are the people who benefit directly from your work as a team. For product teams, these are typically users, customers, or internal stakeholders. For non-product teams, it may be harder to determine. Ask yourself: "Who outside this team sleeps well when our team does well? And who sleeps badly when our team isn't doing well?"
 3. Provide email address of supporters. These are the people who are supporting the team to be effective. Typically, these are people in a management position, team coaches, and so on.
