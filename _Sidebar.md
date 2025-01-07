@@ -16,6 +16,8 @@
 
 # Statistical questions
 
+- [How to understand our model](wiki/How-to-understand-our-model)
+- [How questions link to factors](wiki/How-the-questionnaire-links-to-factors)
 - [How we calculate factor scores](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores)
 - [How we aggregate results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
 - [How "Statistical Settings" impact the results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)
