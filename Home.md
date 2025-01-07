@@ -8,7 +8,7 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
 
 # Step-by-step guides
 
-- [Setting up a new survey for a new team](wiki/Step%E2%80%90by%E2%80%90step:-setting-up-a-survey-for-a-new-team)
+- [Setting up a new survey for a new team](wiki/Setting-up-a-survey-for-a-new-team)
 - [Invite participants for snapshots](wiki/Import-participants-for-snapshots)
 
 # About our models
