@@ -22,10 +22,10 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 # Frequently Asked Questions
 
 - About the model
-  - [Why are there no arrows from various management factors to Management Support?](wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support)
+  - [Why are there no arrows from various management factors to Management Support?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support)
 - About calculations
-  - [Why are higher‐order factors all trending up or down while team effectiveness goes in the other direction?](wiki/Why-are-higher‐order-factors-all-trending-up-or-down-while-team-effectiveness-goes-in-the-other-direction)
-  - [Why are lower‐order factors all trending up or down while the higher‐order factor is trending in the other direction?](wiki/Why-are-lower‐order-factors-all-trending-up-or-down-while-the-higher‐order-factor-is-trending-in-the-other-direction)
-  - [Why can a personal score for a factor fall outside the range of scores for that team?](wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team)
-  - [Why is the score for a core factor not the mean of its lower‐order factors?](wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors)
-  - [Why is the average score not always in the middle of the range?](wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range)
+  - [Why are higher‐order factors all trending up or down while team effectiveness goes in the other direction?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Why-are-higher‐order-factors-all-trending-up-or-down-while-team-effectiveness-goes-in-the-other-direction)
+  - [Why are lower‐order factors all trending up or down while the higher‐order factor is trending in the other direction?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Why-are-lower‐order-factors-all-trending-up-or-down-while-the-higher‐order-factor-is-trending-in-the-other-direction)
+  - [Why can a personal score for a factor fall outside the range of scores for that team?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team)
+  - [Why is the score for a core factor not the mean of its lower‐order factors?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors)
+  - [Why is the average score not always in the middle of the range?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range)
