@@ -1,11 +1,6 @@
 
 ![Columinity-Name](https://github.com/user-attachments/assets/94a59c6e-4d54-4a88-acb6-6dfacfdfb7fb)
 
-# Release log
-
-Updates to Columinity are published to our release log:
-https://github.com/theliberators/scrumteamsurvey.docs/releases
-
 # Step-by-step guides
 
 - [Setting up a new survey for a new team](wiki/Setting-up-a-survey-for-a-new-team)
@@ -46,6 +41,7 @@ https://github.com/theliberators/scrumteamsurvey.docs/releases
   - [Are you SOC2 or ISO27001 compliant?](wiki/Are-you-SOC2-or-ISO27001-compliant)
 
 # Columinity API
+
 - [Getting Started](wiki/Getting-Started-with-the-API)
 - [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
 
