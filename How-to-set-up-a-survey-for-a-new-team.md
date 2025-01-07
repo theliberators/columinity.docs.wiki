@@ -21,7 +21,7 @@ Next, tell us about your team.
 
 ![image](https://github.com/user-attachments/assets/d1f1316e-88e9-479d-a122-3fe68ae459af)
 
-## Choose improvement goals
+## 3. Choose improvement goals
 Now, it's time to consider what you want to achieve with Columinity and your team. We can recommend relevant topics or scientific models if we know your goals. More importantly, Columinity exists to help your team improve continuously, which benefits from a clear goal.
 
 1. Choose up to three relevant goals for your team. The fewer, the better. If you don't have clear goals, choose "We don't know yet".
@@ -30,39 +30,56 @@ Now, it's time to consider what you want to achieve with Columinity and your tea
 
 ![image](https://github.com/user-attachments/assets/4ecccd2e-d86c-48ba-9155-a1e0bbf5ddf5)
 
-## Select scientific model
+## 4. Select scientific model
 Next, we will choose the scientific model to apply to your team. Learn
 
 1. Select the relevant model for your team. Click "More information" to learn about each model.
 2. If you don't know which model to choose, use the one we recommend. The "Teamwork Quality"-model is relevant to any team, whereas the "Agile/Scrum Team Effectiveness"-model is primarily relevant to teams that use Agile methodologies to some extent.
+3. Click "Next" when you're ready. You can always go back.
 
 ![image](https://github.com/user-attachments/assets/429e0bff-7864-4209-8b18-594c4687ee5b)
 
-## Select topics
+## 5. Select topics
 With the model selected, you can now fine-tune the topic included in the survey. 
 
 **Recommendation:** _We recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
 
 1. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first scan, we recommend "Full diagnostic" or "Baseline".
 2. Click "Advanced view" to customize the selected topics further. Some topics are only asked of team members, stakeholders, or supporters.
-3. Based on your selection, Columinity estimates the time it will take team members, stakeholders, and supporters to complete their version of the survey. The accuracy is also estimated based on the number of questions 
+3. Based on your selection, Columinity estimates the time it will take team members, stakeholders, and supporters to complete their version of the survey. The accuracy is also calculated and depends on the number of questions (fewer is less accurate).
+3. Click "Next" when you're ready. You can always go back.
 
 ![image](https://github.com/user-attachments/assets/3bdb63dd-6d19-41b6-bc1b-9adf12f330ae)
 
-## Personalize
+## 6. Personalize the survey
+You can now personalize the invitation for the survey. The invitation is shown in the email invites and at the start of the study, but only for team members. For stakeholders and supporters, we use a generic invitation. 
 
+1. Enter a personalized invitation (or leave it empty to use default).
+3. Click "Next" when you're ready. You can always go back.
 
-## Invite team members, stakeholders and supporters
+![image](https://github.com/user-attachments/assets/a9f4fe5e-50ee-4b94-a71d-788c9adef3f0)
 
+## 7. Invite team members, stakeholders, and supporters
+There are two ways to invite team members, stakeholders, and supporters to fill in surveys for your team. The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. Alternatively, you can use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. The advantage of these links is that you don't need to provide the email addresses of members, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
 
-## Choose improvement goals
+1. Provide email addresses of team members.
+2. Provide email addresses of stakeholders. These are the people who benefit directly from your work as a team. For product teams, these are typically users, customers, or internal stakeholders. For non-product teams, it may be harder to determine. Ask yourself: "Who outside this team sleeps well when our team does well? And who sleeps badly when our team isn't doing well?"
+3. Provide email address of supporters. These are the people who are supporting the team to be effective. Typically, these are people in a management position, team coaches, and so on.
+4. Finally, estimate the total number of people that will participate. This allows Columinity to calculate a "participation rate" for your team. The goal is not a hard limit so that more people can participate but also fewer.
 
+![image](https://github.com/user-attachments/assets/8b8f69aa-cb77-47ff-a7dd-e14f4c0265d2)
 
-## Create Your Team (free v
+## 8. Set a repeat frequency
+Columinity is designed to help you measure and improve your team continuously. After all, continuous improvement is something you do all the time, and not once or annually. We recommend using Columinity periodically, typically once per month, to get a sense of trends. Mix and match models and topics to keep the surveys fresh. Columinity intelligently combines the results from different surveys into one ongoing picture of your team.
 
+1. Choose a frequency for Columinity to remind you. This email is sent to the "notification email" under "Your team".
+3. Click "Next" when you're ready. You can always go back.
 
-## Invite team members, stakeholders and supporters
+![image](https://github.com/user-attachments/assets/2f050af8-eb4b-43bf-9d6d-768a03a8792f)
 
-- Privacy protections
+## 9. Review and finalize
+Finally, review the settings under "Summary", make any changes you want, and click "Confirm" to create your team. Once confirmed, any email invites will be sent out automatically. You will be redirected to a confirmation page:
 
-3. Wait for enough data to come in
+![image](https://github.com/user-attachments/assets/c1acefe3-9fb1-4df3-8298-623caa2b9a86)
+
+## Next steps
