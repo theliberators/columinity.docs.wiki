@@ -20,7 +20,7 @@
 - [How we aggregate results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
 - [How "Statistical Settings" impact the results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)
 - [How the "Impact" scores are calculated](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated)
-- [How do the 15‐85 percentiles work?](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges)
+- [How the 15‐85 percentiles work](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges)
 - [How not to fool yourself with statistics](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-not-to-fool-yourself-with-statistics)
 
 # API
