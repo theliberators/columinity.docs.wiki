@@ -24,7 +24,7 @@
 - [How the "Impact" scores are calculated](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated)
 - [How the 15‐85 percentiles work](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-do-the-15%E2%80%9085-percentiles-work-for-scoring-ranges)
 - [How not to fool yourself with statistics](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-not-to-fool-yourself-with-statistics)
-- [Odd results](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions)
+- [Frequenty asked questions & oddities](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions)
 
 # API
 
