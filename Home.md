@@ -30,8 +30,6 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 
 # Frequently Asked Questions
 
-- About features
-  - [How can I demo Columinity?](wiki/How-can-I-demo-Columinity)
 - About the model
   - [Why are there no arrows from various management factors to Management Support?](wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support)
 - About calculations
@@ -40,7 +38,3 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
   - [Why can a personal score for a factor fall outside the range of scores for that team?](wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team)
   - [Why is the score for a core factor not the mean of its lower‐order factors?](wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors)
   - [Why is the average score not always in the middle of the range?](wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range)
-
-# Support 
-
-- [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
