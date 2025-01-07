@@ -10,4 +10,5 @@
 # Columinity API
 
 - [Getting Started](wiki/Getting-Started-with-the-API)
-- [API Endpoint Documentation](https://externalapi.columinity.com/docs/)\
+- [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
+<br>
