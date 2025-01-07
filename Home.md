@@ -1,7 +1,5 @@
 ![Columinity-(Transparent)](https://github.com/user-attachments/assets/a56f0261-d6c4-47e0-b051-da11dd6c04f1)
 
-Welcome to our Wiki! We use this wiki for more in-depth discussions of the functioning and application of our tool.
-
 # Release 
 
 Updates to Columinity are published to our release log:
