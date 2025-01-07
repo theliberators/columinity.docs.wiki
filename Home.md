@@ -1,6 +1,8 @@
 
 ![Columinity-Name](https://github.com/user-attachments/assets/94a59c6e-4d54-4a88-acb6-6dfacfdfb7fb)
 
+Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pioneering tool to help teams improve continuously based on scientific insights and data-informed decisions.
+
 # Step-by-step guides
 
 - [Setting up a new survey for a new team](wiki/Setting-up-a-survey-for-a-new-team)
