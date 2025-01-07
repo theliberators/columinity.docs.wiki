@@ -13,3 +13,4 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 # Quick Help
 
 - [Getting seemingly odd results? Check our FAQ](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions)
+- Or mail to [support@columinity.com](mailto:support@columinity.com)
