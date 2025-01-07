@@ -2,6 +2,7 @@
 
 - [How to demo Columinity](wiki/How-can-I-demo-Columinity)
 - [Release log](https://github.com/theliberators/scrumteamsurvey.docs/releases)
+- [Report a bug](https://github.com/theliberators/scrumteamsurvey.docs/issues)
 
 # Step-by-step guides
 
