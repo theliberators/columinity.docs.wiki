@@ -16,7 +16,7 @@ Next, tell us about your team.
 
 1. Choose a descriptive name for your team. We use this in the team report.
 2. Choose the most relevant type of team. Later in the wizard, we will use "Team type" to recommend relevant scientific models and topics. If you don't know, choose "Other".
-3. Provide an email address to notify you when functional events occur, such as when someone completes the survey for your team or when you set a reminder to rescan your team. If you don't provide an email address, you must track this yourself. You can optionally sign up for our newsletter.
+3. Provide an email address to notify you when functional events occur, such as when someone completes the survey for your team or when you set a reminder to re-survey your team. If you don't provide an email address, you must track this yourself. You can optionally sign up for our newsletter.
 4. Click "Next" when you're ready. You can always go back to change settings later.
 
 ![image](https://github.com/user-attachments/assets/d1f1316e-88e9-479d-a122-3fe68ae459af)
@@ -44,7 +44,7 @@ With the model selected, you can now fine-tune the topic included in the survey.
 
 **Recommendation:** _We recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
 
-1. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first scan, we recommend "Full diagnostic" or "Baseline".
+1. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first survey, we recommend "Full diagnostic" or "Baseline" to set a good baseline measure to compare against.
 2. Click "Advanced view" to customize the selected topics further. Some topics are only asked of team members, stakeholders, or supporters.
 3. Based on your selection, Columinity estimates the time it will take team members, stakeholders, and supporters to complete their version of the survey. The accuracy is also calculated and depends on the number of questions (fewer is less accurate).
 3. Click "Next" when you're ready. You can always go back.
@@ -83,3 +83,7 @@ Finally, review the settings under "Summary", make any changes you want, and cli
 ![image](https://github.com/user-attachments/assets/c1acefe3-9fb1-4df3-8298-623caa2b9a86)
 
 ## Next steps
+
+- Understanding the Team Report. Follow our step-by-step guide (to be written)
+- Analyze the results with your team. Follow our step-by-step guide (to be written)
+- Starting a new survey for an existing team (to be written)
