@@ -2,8 +2,8 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 
 ## Who is this guide for?
 
-- New teams
-- Teams on our "Free"-plan. On our paid plans, teams are typically created directly from the Teams Dashboard.
+- New teams who have not run surveys before with Columinity
+- Teams on our "Free"-plan. Teams are typically created directly from the Teams Dashboard on our paid plans.
 
 ## 1. Start the wizard
 
@@ -64,7 +64,9 @@ You can now personalize the invitation for the survey. The invitation is shown i
 ![image](https://github.com/user-attachments/assets/a9f4fe5e-50ee-4b94-a71d-788c9adef3f0)
 
 ## 7. Invite team members, stakeholders, and supporters
-There are two ways to invite team members, stakeholders, and supporters to fill in surveys for your team. The most straightforward approach is to let **Columinity send invites by email** to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. **Alternatively, you can use the "sharing links"** we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. The advantage of these links is that you don't need to provide the email addresses of members, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
+There are two ways to invite team members, stakeholders, and supporters to fill in surveys for your team. 
+- The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. 
+- Alternatively, you can use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. The advantage of these links is that you don't need to provide the email addresses of members, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
 
 1. Provide email addresses of team members.
 2. Provide email addresses of stakeholders. These are the people who benefit directly from your work as a team. For product teams, these are typically users, customers, or internal stakeholders. For non-product teams, it may be harder to determine. Ask yourself: "Who outside this team sleeps well when our team does well? And who sleeps badly when our team isn't doing well?"
