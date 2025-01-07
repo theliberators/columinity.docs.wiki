@@ -3,7 +3,7 @@
 
 Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pioneering tool to help teams improve continuously based on scientific insights and data-informed decisions. You can use Columinity freely with individual teams or purchase a [paid plan](https://subscriptions.columinity.com) to work collaboratively with many teams in the same or multiple organizations.
 
-[Christiaan Verwijs](https://www.linkedin.com/in/christiaanverwijs/) and [Barry Overeem](https://www.linkedin.com/in/barryovereem/) create Columinity. Our science team comprises [Christiaan Verwijs](https://www.linkedin.com/in/christiaanverwijs/), [Karen Eilers Ph.D](https://www.linkedin.com/in/dr-karen-eilers-35017969/) and [Prof. Daniel Russo](https://www.linkedin.com/in/prof-daniel-russo/). [Christiaan Verwijs](https://www.linkedin.com/in/christiaanverwijs/) is our engineer, with design support from [Wim Wouters (StrangeLove)](https://www.linkedin.com/in/wim-wouters-13535b37/).
+[Christiaan Verwijs](https://www.linkedin.com/in/christiaanverwijs/) and [Barry Overeem](https://www.linkedin.com/in/barryovereem/) create Columinity. Our science team comprises [Christiaan Verwijs](https://www.linkedin.com/in/christiaanverwijs/), [Karen Eilers Ph.D](https://www.linkedin.com/in/dr-karen-eilers-35017969/) and [Prof. Daniel Russo](https://www.linkedin.com/in/prof-daniel-russo/). [Christiaan Verwijs](https://www.linkedin.com/in/christiaanverwijs/) is our software engineer, with design support from [Wim Wouters (StrangeLove)](https://www.linkedin.com/in/wim-wouters-13535b37/).
 
 # Step-by-step guides
 
