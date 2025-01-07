@@ -10,11 +10,6 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 - [Setting up a new survey for a new team](wiki/Setting-up-a-survey-for-a-new-team)
 - [Invite participants for snapshots](wiki/Import-participants-for-snapshots)
 
-# About our models
-
-- [How to understand our model](wiki/How-to-understand-our-model)
-- [How questions link to factors](wiki/How-the-questionnaire-links-to-factors)
-
 # Technical
 
 - [Definitions for exports (.csv)](wiki/Export-File-Definitions)
