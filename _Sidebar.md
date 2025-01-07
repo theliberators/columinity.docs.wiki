@@ -1,5 +1,6 @@
-# Release log 
+# Getting Started
 
+- [How to demo Columinity](wiki/How-can-I-demo-Columinity)
 - [Release log](https://github.com/theliberators/scrumteamsurvey.docs/releases)
 
 # Step-by-step guides
