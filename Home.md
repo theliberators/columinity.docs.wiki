@@ -1,6 +1,6 @@
 ![Columinity-(Transparent)](https://github.com/user-attachments/assets/a56f0261-d6c4-47e0-b051-da11dd6c04f1)
 
-# Release 
+# Release log
 
 Updates to Columinity are published to our release log:
 https://github.com/theliberators/scrumteamsurvey.docs/releases
