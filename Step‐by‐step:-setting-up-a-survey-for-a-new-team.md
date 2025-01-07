@@ -42,7 +42,7 @@ Next, we will choose the scientific model to apply to your team. Learn
 ## 5. Select topics
 With the model selected, you can now fine-tune the topic included in the survey. 
 
-**Recommendation:** _We recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
+ℹ️ **Recommendation**: _We recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
 
 1. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first survey, we recommend "Full diagnostic" or "Baseline" to set a good baseline measure to compare against.
 2. Click "Advanced view" to customize the selected topics further. Some topics are only asked of team members, stakeholders, or supporters.
