@@ -11,8 +11,7 @@ Columinity is designed for teams, and the Team Report data is theirs. If teams s
 1. Before starting with Columinity, create buy-in with teams and schedule a team workshop to analyze the results. A facilitation guide can be downloaded in the Team Report (in the box "Interpret the results together") and other places.
 2. Create work agreements about who - beyond the team - can access the Team Report. This can be enforced by setting a "Team Pincode" in the Team Report under "Settings" > "Team settings/privacy".
 3. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this.
-
-
+4. Create a plan/structure for what happens after you've done the first survey. Will more surveys be run? Will other teams be involved? How will new teams be introduced?
 
 ## 1. Go to your Team Report
 Open the **Team Report** for the team. The report is available in several ways:
