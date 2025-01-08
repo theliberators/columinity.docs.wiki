@@ -52,7 +52,7 @@ With Columinity, we want to help your team become **more effective**. Teams are 
 You can use this score to see if your interventions are helping your team improve.
 
 ## 4. Review core factors that contribute to Team Effectiveness
-Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each core factor typically having several **sub-factors**.
+Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
 
 With this in mind, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
@@ -72,4 +72,8 @@ Let's use "Responsiveness" as an example.
 - The pink bar ![image](https://github.com/user-attachments/assets/8868e21b-fc44-45e0-bdae-9d56141a03b5) represents the selected benchmarks (15-85% percentiles). To change it, click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). The benchmark gives you a sense of how your team scores compared to other teams. Because every team is different, we always recommend interpreting this with caution.
 - The arrow next to each factor (
 ![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). A small change such as this reflects natural variation and is no need for concern. Larger changes, such as for "Refinement" (-18), are more meaningful. Each large improvement is cause for celebration with your team, particularly if it concerns core factors.
+- Each factor has a yellow, red, or green icon that indicates how it compares (
+![image](https://github.com/user-attachments/assets/ea9e50ae-08fc-4004-b75e-ee10b554ddee)
+)
 
+When we look at the [Demo Team Report](https://teamreport.columinity.com/snapshot/b0983c9c-39f3-47df-9fd9-b807146e1256/report), these would be our findings:
