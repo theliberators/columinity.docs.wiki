@@ -61,4 +61,9 @@ You can now personalize the invitation for the survey. The invitation is shown i
 
 ## 7. Invite team members, stakeholders, and supporters
 
-You can now choose to let us invite participants for you, or do so yourself later. Consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) to refresh how this works.
+You can now choose to let us invite participants for you or do so yourself later. Consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) to refresh how this works.
+
+ℹ️ **Tip**: _Columinity does not remember the e-mail addresses of prior participants to protect their privacy and anonymity. While inconvenient, it ensures that we store as little information about your team as possible. Our paid plan allows you to upload a CSV with invitees, which can be kept up-to-date and reused to simplify invitations._
+
+![image](https://github.com/user-attachments/assets/358fce7a-844a-477e-9532-0c1ba779aabf)
+
