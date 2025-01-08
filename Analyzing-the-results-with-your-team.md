@@ -131,8 +131,19 @@ The first step in continuous improvement is to know what needs improvement. The 
 
 1. Click "Tips".
 2. Review the tips suggested by Columinity. The tips are grouped by factor and sorted by their expected impact (on a scale from 0 - 100). The impact scores take the model-based effect into account, as well as trends in the results. A detailed explanation is [provided here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated).
-3. Each tip includes insights from research (expand with "+") and concrete improvement actions (expand with "+"). We always include three broad strategies for improving, followed by a handful of quick tips that are easy to start with. Most tips also include a selection of facilitation guides for self-run team workshops to focus on improving on this factor.
+3. Each tip includes insights from research (expand with "+") and concrete improvement actions (expand with "+"). We always include three broad strategies for improving, followed by a handful of quick tips that are easy to start with. Most tips also include a selection of facilitation guides for self-run team workshops to focus on improving this factor.
+4. We always recommend that teams do what makes sense to them. You know your team much better than Columinity ever can, so use tips that seem useful and relevant to you and discard others.
 
 ![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
 
-ℹ️ _Tip: The free version of Columinity is limited to three tips, hides facilitation guides, and limits to one quick tip per factor). If your organization acquires a paid plan, your team can unleash full feedback._
+ℹ️ _Tip: The free version of Columinity is limited to three tips, hides facilitation guides, and limits to one quick tip per factor). Your team can unleash full feedback if your organization acquires a paid plan._
+
+## 8. Create improvement actions
+In this final step, we create and track improvement actions. These actions typically result from the analysis you conduct with your team. If a new scan is performed a month or two later, we can assess the effectiveness of these actions and adjust accordingly.
+
+1. Click "Actions".
+2. Create, edit, or delete actions accordingly. Tie each action to one or more factors that you expect will improve because of it. This allows for much better testing of your actions' effectiveness at achieving that. 
+3. You can mark an action as impeded (![image](https://github.com/user-attachments/assets/56eed29c-fea5-463a-bec6-53f8a9271f71)) to indicate that your team needs help from others (like management) to resolve this correctly. 
+
+![image](https://github.com/user-attachments/assets/3678470e-4010-4b0f-a96c-3add0ea5b04a)
+
