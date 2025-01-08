@@ -50,3 +50,15 @@ With the model selected, you can now fine-tune the topic included in the survey.
 
 ![image](https://github.com/user-attachments/assets/c64c7f06-3834-4df9-92ea-858532817df7)
 
+## 6. Personalize the survey
+
+You can now personalize the invitation for the survey. The invitation is shown in the email invites and at the start of the study, but only for team members. For stakeholders and supporters, we use a generic invitation.
+
+- Enter a personalized invitation (or leave it empty to use default).
+- Click "Next" when you're ready. You can always go back.
+
+![image](https://github.com/user-attachments/assets/ac3e3065-166d-4c2f-8a55-6a2146ad7933)
+
+## 7. Invite team members, stakeholders, and supporters
+
+You can now choose to let us invite participants for you, or do so yourself later. Consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) to refresh how this works.
