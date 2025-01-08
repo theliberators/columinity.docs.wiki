@@ -94,7 +94,7 @@ Below is a screenshot of what you see. This example is based on the Agile/Scrum 
 
 ![image](https://github.com/user-attachments/assets/24b88b7c-ea0c-4188-b10e-ecee7a94b2af)
 
-There's a lot of information in this picture, so let us break it down with you:
+There's a lot of information in this picture, so let us break it down:
 
 - Team Effectiveness is shown on the right, in the blue circle. Any analysis should start here and work back through the core factors (circles) and their sub-factors (squares).
 - If you click on a factor, a dialog with the definition, a breakdown by segment, and quick actions will appear.
