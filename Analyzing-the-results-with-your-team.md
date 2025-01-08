@@ -77,9 +77,10 @@ Let's use "Responsiveness" as an example.
 ) to either the benchmark or the previous survey for this team, depending on what is set under "What should we compare with" in the settings ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). 
 - The link "How to improve" leads you to actionable tips and improvements to improve this factor with your team.
 
-We would recommend that you look over these results with your team. A facilitation guide is available in the Team Report that shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
+We recommend that you look over these results with your team. A facilitation guide is available in the Team Report that shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
 
 1. Team effectiveness has remained constant (delta is 0). The team has not become more or less effective, so any improvement actions we took between surveys have not yet improved our effectiveness.
 2. However, we see improvements in some core factors. Management support has significantly increased (+14), followed by Team Autonomy (+5). Stakeholder Concern has gone up by 3, which is probably not significant. 
 3. While Responsiveness is stable, Continuous Improvement has decreased significantly (-7). This is reflected in most of the subfactors, and the scores for many are also below the benchmark.
-4. To improve overall team effectiveness, our best bet is to invest in Continuous Improvement, particularly in how effectively we learn as a team.
+4. Our best bet for improving overall team effectiveness is to invest in Continuous Improvement, particularly in how effectively we learn as a team.
+
