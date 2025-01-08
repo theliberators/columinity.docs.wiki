@@ -26,17 +26,10 @@ A Teams Dashboard is a collection of teams in the same (sub)organization. The Te
 ### Teams Dashboard per organization
 One organization typically has one Teams Dashboard. However, creating multiple Teams Dashboards is more valuable and performant for huge organizations with hundreds of teams. Our "Enterprise" plan makes this possible.
 
-### Teams, snapshots and scientific models
-Teams typically and ideally run multiple surveys over time to keep track of their improvements. We call each survey a **snapshot**. Each snapshot is tied to a particular scientific model.
-
-Columinity is designed to help your teams become more effective. We offer several scientific models, each focusing on a few core factors and sub-factors. Teams often benefit from multiple models, each offering its perspective. Each team can have its own set of snapshots (surveys) for each model. You can toggle between models with this selector in the header. It filters the snapshots
-
-## 3. Switching between scientific models
-
-
+### Teams, snapshots, and scientific models
+Teams typically and ideally run multiple surveys over time to track their improvements. Each survey is a _snapshot_, tied to a particular scientific model. We offer several scientific models to help teams become more effective, each focusing on a few core factors and sub-factors. Teams often benefit from multiple models, each offering its perspective on the same team. You can toggle between models with this selector in the header, which effectively filters the entire Teams Dashboard to just the snapshots and results for that model:
 
 ![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
-
 
 ## 4. Filtering teams
 
