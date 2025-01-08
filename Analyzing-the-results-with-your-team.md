@@ -4,6 +4,15 @@ This step-by-step guide explains how to analyze the results with your team once 
 
 - Teams who have (recently) run a survey and are ready to analyze the results together
 
+## ⚠️ Teams should take the lead in analyzing results ⚠️ 
+
+Columinity is designed for teams. The data in the Team Report is _their_ data.
+
+1. Before starting with Columinity, create buy-in with teams and schedule a team workshop to analyze the results.
+2. Create work agreements about who - beyond the team - can access the Team Report. This can be enforced by setting a "Team Pincode" in the Team Report under "Settings" > "Team settings/privacy".
+3. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this.
+
+
 ## 1. Go to your Team Report
 Open the **Team Report** for the team. The report is available in several ways:
 
@@ -12,10 +21,6 @@ Open the **Team Report** for the team. The report is available in several ways:
 - If you are on a paid plan, you can always find your Team Reports in the Teams Dashboard.
 
 ![image](https://github.com/user-attachments/assets/7b6b4f23-8191-4893-96b2-a5e4a0bf36d6)
-
-## 2. Analyze the results as a team
-
-Columinity is designed for teams. We can't emphasize enough how important it is to let the teams analyze the results and not do it for them. The following recommendations will ensure this is done properly:
 
 1. 
 
