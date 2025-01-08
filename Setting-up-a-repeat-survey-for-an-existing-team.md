@@ -61,9 +61,27 @@ You can now personalize the invitation for the survey. The invitation is shown i
 
 ## 7. Invite team members, stakeholders, and supporters
 
-You can now choose to let us invite participants for you or do so yourself later. Consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) to refresh how this works.
+You can now let us invite participants for you or do so yourself later. To refresh your understanding of how this works, consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters).
 
-ℹ️ **Tip**: _Columinity does not remember the e-mail addresses of prior participants to protect their privacy and anonymity. While inconvenient, it ensures that we store as little information about your team as possible. Our paid plan allows you to upload a CSV with invitees, which can be kept up-to-date and reused to simplify invitations._
+ℹ️ **Tip**: _Columinity does not remember the e-mail addresses of prior participants to protect their privacy and anonymity. While inconvenient, it ensures that we store as little information about your team as possible. Our paid plan allows you to use the Teams Dashboard to upload a CSV with invitees, which can be kept up-to-date and reused to simplify invitations._
 
 ![image](https://github.com/user-attachments/assets/358fce7a-844a-477e-9532-0c1ba779aabf)
+
+## 8. Review frequency
+
+Columinity is designed to help you measure and improve your team continuously. After all, continuous improvement is something you do all the time, and not once or annually. We recommend using Columinity periodically, typically once per month, to get a sense of trends. Mix and match models and topics to keep the surveys fresh. Columinity intelligently combines the results from different surveys into one ongoing picture of your team.
+
+- Choose a frequency for Columinity to remind you. This email is sent to the "notification email" under "Your team".
+- Click "Next" when you're ready. You can always go back.
+
+![image](https://github.com/user-attachments/assets/72c24f52-272b-4d37-8f2b-38e29f6c466c)
+
+## 9. Review and finalize
+Finally, review the settings under "Summary" make any changes you want, and click "Confirm" to create your team. Once confirmed, any email invites will be sent out automatically. You will be redirected to a confirmation page. Your survey is now ready for your new team. Now it's time to wait for people to fill out the survey.
+
+![image](https://github.com/user-attachments/assets/c1acefe3-9fb1-4df3-8298-623caa2b9a86)
+
+## Next steps
+
+- [Analyze the results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
 
