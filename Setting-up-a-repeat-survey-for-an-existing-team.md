@@ -3,6 +3,7 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
 ## Who is this guide for?
 
 - Existing teams that have already run one or more surveys.
+- We assume a team member is setting up the new survey directly.
 
 ## 1. Start the wizard
 
