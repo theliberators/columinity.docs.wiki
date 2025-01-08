@@ -22,9 +22,24 @@ Open the **Team Report** for the team. The report is available in several ways:
 
 ![image](https://github.com/user-attachments/assets/7b6b4f23-8191-4893-96b2-a5e4a0bf36d6)
 
-1. 
+## 2. Review participation
+First, it is helpful to understand how many people participated in the survey. The Team Report hides results by default unless at least three people participated. Beyond that, the more people participate, the more reliable the results will typically be.
 
-## 3. Review high-level results
+In addition to team members, Columinity also encourages teams to include perspectives from people outside the team:
+
+- **Stakeholders**: Stakeholders fill in a survey to evaluate their satisfaction with the outcomes of this team. Stakeholders have a stake in your team's work; if you do well, they are satisfied, but they worry if your team is struggling, too. For product teams, these are typically customers, end-users, key users, product managers, and other stakeholders. External stakeholders will be the most honest and unbiased.
+- **Supporters**: Supporters fill in a survey to evaluate the support for your team. They are the people outside who support teams to be effective, like line managers, team managers or team coaches.
+
+1. Click "Report".
+2. Locate the box that says "[XX] Participants" (where XX is a number).
+3. Ideally, all team members participated. 
+3. You can always invite additional participants with the invitation links. The Team Report will update automatically.
+
+ℹ️ **Tip**: _y. 
+
+![image](https://github.com/user-attachments/assets/d62954cb-097a-4f37-8893-42ddb8c4596c)
+
+
 
 ℹ️ **Tip**: _._
 
