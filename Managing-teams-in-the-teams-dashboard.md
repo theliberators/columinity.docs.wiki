@@ -33,9 +33,9 @@ Teams typically and ideally run multiple surveys over time to track their improv
 
 ![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
 
-## 3. Filtering teams by tags
+## 3. Filtering teams and results by tags
 
-Teams are often grouped into clusters, value streams, business units, or organizational departments. When you analyze the results for teams, it often makes sense to focus on particular groupings. The "Team filter" in the header allows you to filter everything you see in the Teams Dashboard to only those teams that contain a tag (or a combination of tags).
+Teams are often grouped into clusters, value streams, business units, or organizational departments. When you analyze the results for teams, it often makes sense to focus on particular groupings. The "Team filter" in the header allows you to filter everything you see in the Teams Dashboard to only those teams that contain a tag (or a combination of tags). This includes any results shown under "Insights".
 
 ![image](https://github.com/user-attachments/assets/899ccb68-af18-4ed0-b54b-c2d4d17a6e5f)
 
