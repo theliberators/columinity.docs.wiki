@@ -55,6 +55,8 @@ Let's use "Responsiveness" as an example.
   - ![image](https://github.com/user-attachments/assets/990fd395-6b30-4434-8580-6199ebd9cb32) Yellow indicates **stakeholders**. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial score spread, meaning stakeholders have different perspectives. A high spread suggests disagreement or at least different perspectives, so you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
   - ![image](https://github.com/user-attachments/assets/d99e7176-6966-46f9-9637-d16bfe8646aa) Red indicates **supporters**. This example does not show scores by supporters.
 - The pink bar ![image](https://github.com/user-attachments/assets/8868e21b-fc44-45e0-bdae-9d56141a03b5) represents the selected benchmarks (15-85% percentiles). To change it, click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). The benchmark gives you a sense of how your team scores compared to other teams. Because every team is different, we always recommend to interpret this with caution.
+- The delta next to each factor (
+![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). 
 
 
 
