@@ -14,6 +14,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 - Analyzing results across many teams with the Teams Dashboard (TBD)
 - Keeping track of teams across organizations with the Coaching Center (TBD)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
+- [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
 
 # Quick Help
 
