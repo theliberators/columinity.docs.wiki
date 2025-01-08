@@ -27,7 +27,7 @@ First, it is helpful to understand how many people participated in the survey. T
 
 1. Click "Report".
 2. Locate the box that says "[XX] Participants" (where XX is a number).
-3. Ideally, all team members participated. We would also recommend that you invite stakeholders and supporters to get a more complete view.
+3. Ideally, all team members participated. We also recommend inviting stakeholders and supporters to get a more complete view.
 3. You can always invite additional participants with the invitation links. The Team Report will update automatically.
 
 ![image](https://github.com/user-attachments/assets/d62954cb-097a-4f37-8893-42ddb8c4596c)
@@ -37,5 +37,20 @@ In addition to team members, Columinity encourages teams to include perspectives
 - **Stakeholders**: Stakeholders fill in a survey to evaluate their satisfaction with the outcomes of this team. Stakeholders have a stake in your team's work; if you do well, they are satisfied but worry if your team is struggling, too. For product teams, these are typically customers, end-users, key users, product managers, and other stakeholders. External stakeholders will be the most honest and unbiased.
 - **Supporters**: Supporters fill in a survey to evaluate the support for your team. They are the people outside who support teams to be effective, like line managers, team managers, or team coaches.
 
-## 1. Start the wizard
+## 3. Review high-level results
+Now, let's review the high-level results. 
+
+1. Click "Report".
+2. Locate the box "Team Effectiveness Score" and review the overall result for your team.
+2. Enable "Show range of scores in my team" (only available on our paid plans).
+3. Below, the "Core Factors" of the scientific model you picked will be visible. You can expand each core factor ("+") to review the sub-factors.
+
+This screenshot uses the "Agile/Scrum Team Effectiveness"-model, so you may see different factors if you picked another model:
+
+![image](https://github.com/user-attachments/assets/95640671-db62-4665-a65f-24f9cc54be4e)
+
+
+
+
+
 
