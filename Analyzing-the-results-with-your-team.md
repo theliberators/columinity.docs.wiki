@@ -1,4 +1,4 @@
-This step-by-step guide explains how to analyze the results with your team once sufficient team members, stakeholders, and supporters have participated in the survey. It focuses on the **Team Report**, the web-based report your team receives after people participate.
+This step-by-step guide explains how to analyze the results with your team once sufficient team members, stakeholders, and supporters have participated in the survey. It focuses on the **Team Report**, the web-based report your team receives after people participate. The Demo Report is [available here](https://teamreport.columinity.com/snapshot/b0983c9c-39f3-47df-9fd9-b807146e1256/report).
 
 ## Who is this guide for?
 
@@ -19,6 +19,8 @@ Open the **Team Report** for the team. The report is available in several ways:
 - The person who started the survey receives the report by email if they provide a notification email.
 - Any participating team member received a personalized Team Report upon completing the survey. When they provided an email address, it is also sent there. The Team Report without personal scores can be found by clicking "Invite" in the sidebar and then under "Share team report." 
 - If you are on a paid plan, you can always find your Team Reports in the Teams Dashboard.
+
+The Demo Team Report we use in this guide is [available here](https://teamreport.columinity.com/snapshot/b0983c9c-39f3-47df-9fd9-b807146e1256/report). It shows:
 
 ![image](https://github.com/user-attachments/assets/7b6b4f23-8191-4893-96b2-a5e4a0bf36d6)
 
@@ -56,7 +58,8 @@ Let's use "Responsiveness" as an example.
   - ![image](https://github.com/user-attachments/assets/d99e7176-6966-46f9-9637-d16bfe8646aa) Red indicates **supporters**. This example does not show scores by supporters.
 - The pink bar ![image](https://github.com/user-attachments/assets/8868e21b-fc44-45e0-bdae-9d56141a03b5) represents the selected benchmarks (15-85% percentiles). To change it, click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). The benchmark gives you a sense of how your team scores compared to other teams. Because every team is different, we always recommend interpreting this with caution.
 - The arrow next to each factor (
-![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). A small change such as this reflects natural variation and is no need for concern. Larger changes, such as for "Refinement" (-18) are more meaningful.
+![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). A small change such as this reflects natural variation and is no need for concern. Larger changes, such as for "Refinement" (-18), are more meaningful. Each large improvement is cause for celebration with your team, particularly if it concerns core factors.
+
 
 
 
