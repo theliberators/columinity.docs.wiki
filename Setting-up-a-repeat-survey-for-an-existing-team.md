@@ -18,7 +18,8 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
 
 ## 2. Review information about your team
 
-Next, review the information about your team and update if something has changed. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team) to learn what the fields are for.
+1. Review the information about your team and update if something has changed. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team) to learn what the fields are for.
+2. Click "Next" if you are ready.
 
 ![image](https://github.com/user-attachments/assets/2a359399-4b05-403b-ab64-3557c1213a62)
 
@@ -26,5 +27,26 @@ Next, review the information about your team and update if something has changed
 
 Now it's time to reconsider what you want to achieve with Columinity and your team. We can recommend relevant topics or scientific models if we know your goals. More importantly, Columinity exists to help your team improve continuously, which benefits from a clear goal. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#3-choose-improvement-goals) to refresh what improvement goals are for.
 
+1. Review the improvement goals and make any changes you want.
+2. Click "Next" if you are ready.
+
 ![image](https://github.com/user-attachments/assets/64a36f69-59a3-46e6-948c-879c0e5afa13)
+
+## 4. Select scientific model
+
+Next, choose the scientific model to apply to your team. Columinity offers multiple science-based models that measure factors relevant to team effectiveness. Not all models apply to all kinds of teams and improvement goals. You may also prefer one model over others.
+
+1. Select the relevant model for your team. Click "More information" to learn about each model.
+2. If you don't know which model to choose, use the one we recommend. The "Teamwork Quality"-model is relevant to any team, whereas the "Agile/Scrum Team Effectiveness"-model is primarily relevant to teams that use Agile methodologies to some extent.
+3. Click "Next" when you're ready. You can always go back.
+
+ℹ️ **Tip**: _You can use different models for the same team by starting. Although each survey can only measure factors from one model at a time, you can run multiple surveys over time to collect a more comprehensive view of your team._
+
+![image](https://github.com/user-attachments/assets/d1e7cf5e-9a34-4732-a3a3-5edef4c66d85)
+
+## 5. Select topics
+
+With the model selected, you can now fine-tune the topic included in the survey. Consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#5-select-topics) to refresh how topic selection works.
+
+![image](https://github.com/user-attachments/assets/c64c7f06-3834-4df9-92ea-858532817df7)
 
