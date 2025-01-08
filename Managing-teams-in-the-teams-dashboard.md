@@ -68,3 +68,4 @@ Teams often try Columinity on our "Free"-plan before a subscription is acquired.
 1. Upon subscription, you receive an **activation code** to add existing teams. If you don't have this e-mail, you can find it in the Teams Dashboard when you click "New team". The code is shown in the box on the right side of the screen titled "How to add existing teams." 
 2. Go to the Team Report of the existing team. Click "Settings", then "Add team to existing subscription". Enter the **activation code** there and hit submit. If the code is valid, the team will be added to the Teams Dashboard and gain access to all the paid features.
 
+ℹ️ **Tip**: _You can safely delete teams from a Teams Dashboard (click "Remove" for a team). This does not throw away any of their data but only unlinks them from your Teams Dashboard. Paid features will also be disabled. This way, teams can be reverted to the "Free" plan_.
