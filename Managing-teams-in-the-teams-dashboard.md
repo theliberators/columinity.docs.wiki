@@ -71,6 +71,7 @@ Teams often try Columinity on our "Free"-plan before a subscription is acquired.
 ℹ️ **Tip**: _You can safely delete teams from a Teams Dashboard (click "Remove" for a team). This does not throw away any of their data but only unlinks them from your Teams Dashboard. Paid features will also be disabled. This way, teams can be reverted to the "Free" plan_.
 
 ## 6. Starting a snapshot for a team
+[ WRITE ]
 
 ### Encouraging teams to self-manage new snapshots
 
@@ -78,4 +79,12 @@ Columinity is designed to let teams self-manage their snapshots. They can do so 
 
 ![image](https://github.com/user-attachments/assets/e1632e63-d60e-474f-8282-3a9313f79d34)
 
-## 7. 
+## 7. Managing users
+[ WRITE ]
+
+## 8. Exporting data
+[ WRITE ]
+
+## Next steps
+
+- Analyzing results in the Teams Dashboard
