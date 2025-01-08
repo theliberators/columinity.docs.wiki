@@ -18,8 +18,13 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
 
 ## 2. Review information about your team
 
-Next, review the information about your team and update if something has changed. To learn more about what the fields mean, consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team)
-
+Next, review the information about your team and update if something has changed. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team) to learn what the fields are for.
 
 ![image](https://github.com/user-attachments/assets/2a359399-4b05-403b-ab64-3557c1213a62)
+
+## 3. Review improvement goals
+
+Now it's time to reconsider what you want to achieve with Columinity and your team. We can recommend relevant topics or scientific models if we know your goals. More importantly, Columinity exists to help your team improve continuously, which benefits from a clear goal. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#3-choose-improvement-goals) to refresh what improvement goals are for.
+
+![image](https://github.com/user-attachments/assets/64a36f69-59a3-46e6-948c-879c0e5afa13)
 
