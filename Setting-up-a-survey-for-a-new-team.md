@@ -94,4 +94,4 @@ Finally, review the settings under "Summary" make any changes you want, and clic
 
 ## Next steps
 
-- [Step-by-step guide: Analyze the results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
+- [Analyze the results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
