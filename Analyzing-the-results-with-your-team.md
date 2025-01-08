@@ -73,7 +73,7 @@ Let's use "Responsiveness" as an example.
 - The arrow next to each factor (
 ![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). A small change such as this reflects natural variation and is no need for concern. Larger changes, such as for "Refinement" (-18), are more meaningful. Each large improvement is cause for celebration with your team, particularly if it concerns core factors.
 - Each factor has a yellow, red, or green icon that indicates how it compares (
-![image](https://github.com/user-attachments/assets/ea9e50ae-08fc-4004-b75e-ee10b554ddee)
-)
+![image](https://github.com/user-attachments/assets/ea9e50ae-08fc-4004-b75e-ee10b554ddee) 
+) to either the benchmark or the previous survey for this team, depending on what is set under "What should we compare with" in the settings ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). 
 
 When we look at the [Demo Team Report](https://teamreport.columinity.com/snapshot/b0983c9c-39f3-47df-9fd9-b807146e1256/report), these would be our findings:
