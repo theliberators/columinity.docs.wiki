@@ -51,7 +51,7 @@ Let's use "Responsiveness" as an example.
 
 - Click the factor to see its definition. In this case, "Responsiveness" indicates the ability of teams to respond quickly to stakeholders' emerging needs.
 - The arrows indicate the scores by the various segments (team members, stakeholders, and supporters):
-  - ![image](https://github.com/user-attachments/assets/3bb82842-8343-4a37-8ae8-66e9e94998f9) Green indicates team members. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members, from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
+  - ![image](https://github.com/user-attachments/assets/7dd9522f-a851-488b-a06c-0f8bff80ba44) Green indicates team members. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members, from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
   - 🟨 Yellow indicates stakeholders. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial score spread, meaning stakeholders have different perspectives. A high spread suggests disagreement or at least different perspectives, so you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
   - 🟪 Pink indicates supporters. This example does not show scores by supporters.
 
