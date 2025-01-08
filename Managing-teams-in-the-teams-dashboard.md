@@ -69,3 +69,13 @@ Teams often try Columinity on our "Free"-plan before a subscription is acquired.
 2. Go to the Team Report of the existing team. Click "Settings", then "Add team to existing subscription". Enter the **activation code** there and hit submit. If the code is valid, the team will be added to the Teams Dashboard and gain access to all the paid features.
 
 ℹ️ **Tip**: _You can safely delete teams from a Teams Dashboard (click "Remove" for a team). This does not throw away any of their data but only unlinks them from your Teams Dashboard. Paid features will also be disabled. This way, teams can be reverted to the "Free" plan_.
+
+## 6. Starting a snapshot for a team
+
+### Encouraging teams to self-manage new snapshots
+
+Columinity is designed to let teams self-manage their snapshots. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants and set a reminder for the snapshot after that:
+
+![image](https://github.com/user-attachments/assets/e1632e63-d60e-474f-8282-3a9313f79d34)
+
+## 7. 
