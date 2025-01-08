@@ -147,3 +147,4 @@ In this final step, we create and track improvement actions. These actions typic
 
 ![image](https://github.com/user-attachments/assets/3678470e-4010-4b0f-a96c-3add0ea5b04a)
 
+ℹ️ Tip: _Many teams use other tools, like JIRA, to manage improvement tickets. With the paid plan, it is possible to export actions (CSV), which could then be imported into JIRA. However, we recommend that teams keep things simple and track model-based improvement actions in Columinity. With the paid plan, actions from all teams are also available in the Teams Dashboard._
