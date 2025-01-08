@@ -8,7 +8,7 @@
 
 - [Setting up a survey for a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team)
 - [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
-- Setting up a survey for an existing team (repeat scan) (TBD)
+- Setting up a repeat survey for a team (TBD)
 - Adding more teams with the Teams Dashboard (TBD)
 - Analyzing results across many teams with the Teams Dashboard (TBD)
 - Keeping track of teams across organizations with the Coaching Center (TBD)
