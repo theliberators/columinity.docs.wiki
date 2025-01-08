@@ -143,7 +143,7 @@ In this final step, we create and track improvement actions. These actions typic
 
 1. Click "Actions".
 2. Create, edit, or delete actions accordingly. Tie each action to one or more factors that you expect will improve because of it. This allows for much better testing of your actions' effectiveness at achieving that. 
-3. You can mark an action as impeded (![image](https://github.com/user-attachments/assets/56eed29c-fea5-463a-bec6-53f8a9271f71)) to indicate that your team needs help from others (like management) to resolve this correctly. 
+3. Clicking the flame icon marks an action as impeded (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)). This indicates that your team needs help from others, such as management or a coach, to resolve the issue. If your team is on a paid plan, impeded actions will appear in the **Teams Dashboard** so that team coaches and management can act proactively.
 
 ![image](https://github.com/user-attachments/assets/3678470e-4010-4b0f-a96c-3add0ea5b04a)
 
