@@ -78,6 +78,12 @@ Let's use the factor "Responsiveness" as an example.
 ) to either the benchmark or the previous survey for this team, depending on what is set under "What should we compare with" in the settings ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). 
 - The link "How to improve" leads you to actionable tips and improvements to improve this factor with your team.
 
+ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
+
+ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)._
+
+
+
 ### A possible interpretation
 We recommend that you look over these results with your team. A facilitation guide is available in the Team Report that shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
 
@@ -86,7 +92,6 @@ We recommend that you look over these results with your team. A facilitation gui
 3. While Responsiveness is stable, Continuous Improvement has decreased significantly (-7). This is reflected in most of the subfactors, and the scores for many are also below the benchmark.
 4. Our best bet for improving overall team effectiveness is to invest in Continuous Improvement, particularly in how effectively we learn as a team.
 
-ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
 
 ## 5. Review "Insights" to understand how factors interact
 We offer several views in Columinity to analyze your team. In the previous step, we used a tabular overview. Let's consult a visual representation of the same results in this step. This is useful for understanding how factors fit together (based on scientific research) and guiding improvement actions.
