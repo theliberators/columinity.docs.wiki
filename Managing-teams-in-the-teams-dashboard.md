@@ -56,6 +56,15 @@ To set tags for a team:
 5. Provide an email address to which functional notifications (e.g., reminders or new participants for snapshots) can be sent.
 6. Select the most applicable team type. If you don't know, choose "Other." We use the team type to customize model suggestions and some survey language.
 7. Set applicable tags for this (if any) to allow easier filtering (see above).
-8. Under "Advanced options", you can set a baseline benchmark that will be used for this team. Teams can always choose another, but this is the default. You can also merge the results from other teams into the team reports for this team. we won't cover these features in this guide. 
+8. Under "Advanced options", you can set a baseline benchmark that will be used for this team. Teams can always choose another, but this is the default. You can also merge the results from other teams into the team reports for this team. We won't cover these features in this guide. 
+9. When you're done, click "Save". You can now create a snapshot for this team to start a survey.
 
 ![image](https://github.com/user-attachments/assets/8f6196ee-3e17-4c19-9840-ea42e520b684)
+
+## 5. Adding existing teams
+
+Teams often try Columinity on our "Free"-plan before a subscription is acquired. Such teams can be linked to your Teams Dashboard. If a team is already linked to another Teams Dashboard, it must be removed from that Dashboard first. To link a new team, follow these steps:
+
+1. Upon subscription, you receive an **activation code** to add existing teams. If you don't have this e-mail, you can find it in the Teams Dashboard when you click "New team". The code is shown in the box on the right side of the screen titled "How to add existing teams." 
+2. Go to the Team Report of the existing team. Click "Settings", then "Add team to existing subscription". Enter the **activation code** there and hit submit. If the code is valid, the team will be added to the Teams Dashboard and gain access to all the paid features.
+
