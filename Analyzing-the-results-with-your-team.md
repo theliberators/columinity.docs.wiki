@@ -135,3 +135,4 @@ The first step in continuous improvement is to know what needs improvement. The 
 
 ![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
 
+ℹ️ _Tip: The free version of Columinity is limited to three tips, hides facilitation guides, and limits to one quick tip per factor). If your organization acquires a paid plan, your team can unleash full feedback._
