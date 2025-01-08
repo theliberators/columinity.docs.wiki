@@ -8,9 +8,10 @@ This step-by-step guide explains how to analyze the results with your team once 
 Open the **Team Report** for the team. The report is available in several ways:
 
 - The person who started the survey receives the report by email if they provide a notification email.
-- Any team member who participates receives a personalized report by email if they provide an email address. This personalized report also shows the personal scores (unavailable to anyone else). To access the team report without personal scores, click "Invite" in the sidebar and get the link under "Share team report"
+- Any participating team member received a personalized team report upon completion of the survey. When they provided an email address, it is also sent there. The Team Report without personal scores can be found by clicking "Invite" in the sidebar and then under "Share team report." 
 - If you are on a paid plan, you can always find your Team Reports in the Teams Dashboard.
 
+![image](https://github.com/user-attachments/assets/7b6b4f23-8191-4893-96b2-a5e4a0bf36d6)
 
 
 
