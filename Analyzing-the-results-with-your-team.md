@@ -125,3 +125,13 @@ Columinity awards badges to your team for specific accomplishments. Click "Repor
 ![image](https://github.com/user-attachments/assets/7c3f1e8d-2518-46bc-837f-b9873ed662be)
 
 ℹ️ **Tip**: _Make a habit of celebrating new and relevant badges with your team. Teams often focus so much on what isn't going well that they forget to celebrate what is going well._
+
+## 7. Review tips for improvement actions
+The first step in continuous improvement is to know what needs improvement. The second step is discovering how to improve, which is often more challenging. Columinity helps you in both areas. The previous steps helped you identify where issues exist. In this step, we review how Columinity helps you by suggesting actionable improvements:
+
+1. Click "Tips".
+2. Review the tips suggested by Columinity. The tips are grouped by factor and sorted by their expected impact (on a scale from 0 - 100). The impact scores take the model-based effect into account, as well as trends in the results. A detailed explanation is [provided here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated).
+3. Each tip includes insights from research (expand with "+") and concrete improvement actions (expand with "+"). We always include three broad strategies for improving, followed by a handful of quick tips that are easy to start with. Most tips also include a selection of facilitation guides for self-run team workshops to focus on improving on this factor.
+
+![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
+
