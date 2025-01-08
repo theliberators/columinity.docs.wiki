@@ -23,6 +23,14 @@ A Teams Dashboard is a collection of teams in the same (sub)organization. The Te
 - Manage users with access to the Teams Dashboard
 - Export data for further analyses in your tooling (i.e., PowerBI, SPSS, or Excel)
 
+One organization typically has one Teams Dashboard. However, creating multiple Teams Dashboards is more valuable and performant for huge organizations with hundreds of teams. Our "Enterprise" plan makes this possible.
+
+## 3. Switching between scientific models
+
+Columinity is designed to help your teams become more effective. We offer several scientific models, each focusing on a few core factors and sub-factors. Teams often benefit from multiple models, each offering its perspective. Each team can have its own set of snapshots (surveys) for each model. You can toggle the view between different model with this selector in the header:
+
+![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
 
 
-Each Teams Dashboard represents teams in one (sub)organization.
+## 4. Filtering teams
+
