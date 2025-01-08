@@ -11,6 +11,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 - [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
 - Setting up a survey for an existing team (repeat scan) (TBD)
 - Adding more teams with the Teams Dashboard (TBD)
+- Managing teams and snapshots with the Teams Dashboard (TBD)
 - Analyzing results across many teams with the Teams Dashboard (TBD)
 - Keeping track of teams across organizations with the Coaching Center (TBD)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
