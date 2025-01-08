@@ -37,7 +37,7 @@ Now, it's time to consider what you want to achieve with Columinity and your tea
 ![image](https://github.com/user-attachments/assets/4ecccd2e-d86c-48ba-9155-a1e0bbf5ddf5)
 
 ## 4. Select scientific model
-Next, we will choose the scientific model to apply to your team. Learn
+Next, we will choose the scientific model to apply to your team. 
 
 1. Select the relevant model for your team. Click "More information" to learn about each model.
 2. If you don't know which model to choose, use the one we recommend. The "Teamwork Quality"-model is relevant to any team, whereas the "Agile/Scrum Team Effectiveness"-model is primarily relevant to teams that use Agile methodologies to some extent.
