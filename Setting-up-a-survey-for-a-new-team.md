@@ -37,13 +37,18 @@ Now, it's time to consider what you want to achieve with Columinity and your tea
 ![image](https://github.com/user-attachments/assets/4ecccd2e-d86c-48ba-9155-a1e0bbf5ddf5)
 
 ## 4. Select scientific model
-Next, we will choose the scientific model to apply to your team. 
+
+Next, we will choose the scientific model to apply to your team. Columinity offers multiple science-based models that measure factors relevant to team effectiveness. Not all models apply to all kinds of teams and improvement goals. You may also prefer one model over others.
 
 1. Select the relevant model for your team. Click "More information" to learn about each model.
 2. If you don't know which model to choose, use the one we recommend. The "Teamwork Quality"-model is relevant to any team, whereas the "Agile/Scrum Team Effectiveness"-model is primarily relevant to teams that use Agile methodologies to some extent.
 3. Click "Next" when you're ready. You can always go back.
 
+ℹ️ **Tip**: _You can use different models for the same team by starting. Although each survey can only measure factors from one model at a time, you can run multiple surveys over time to collect a more comprehensive view of your team._
+
 ![image](https://github.com/user-attachments/assets/429e0bff-7864-4209-8b18-594c4687ee5b)
+
+
 
 ## 5. Select topics
 With the model selected, you can now fine-tune the topic included in the survey. 
