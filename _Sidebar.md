@@ -7,11 +7,11 @@
 # Step-by-step guides
 
 - [Setting up a survey for a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team)
-- [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
-- Setting up a repeat survey for a team (TBD)
-- Adding teams to the Teams Dashboard (TBD)
-- Analyzing results in the Teams Dashboard (TBD)
-- Managing organizations in the Coaching Center (TBD)
+- [Analyzing results in the Team Report](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
+- Setting up a repeat survey for a team
+- Adding teams to the Teams Dashboard
+- Analyzing results in the Teams Dashboard
+- Managing organizations in the Coaching Center
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
 
