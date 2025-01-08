@@ -47,3 +47,15 @@ To set tags for a team:
 
 ![image](https://github.com/user-attachments/assets/8f471707-d5d3-4bc3-9584-61b64a1cb57e)
 
+## 4. Adding new teams
+
+1. Click "Teams" in the sidebar on the left.
+2. Click "New team" on the right. If you do not see this option, you may not have administrative permissions, or your license does not allow more teams. You can increase the number of teams on your license or request administrative permissions if you need them from an existing administrator.
+3. Provide a descriptive team name under "Team name".
+4. Choose a color for this team. This is used in the Teams Dashboard for easier visual recognition.
+5. Provide an email address to which functional notifications (e.g., reminders or new participants for snapshots) can be sent.
+6. Select the most applicable team type. If you don't know, choose "Other." We use the team type to customize model suggestions and some survey language.
+7. Set applicable tags for this (if any) to allow easier filtering (see above).
+8. Under "Advanced options", you can set a baseline benchmark that will be used for this team. Teams can always choose another, but this is the default. You can also merge the results from other teams into the team reports for this team. we won't cover these features in this guide. 
+
+![image](https://github.com/user-attachments/assets/808dcf00-83e2-4db8-88ee-8ca8b48c7945)
