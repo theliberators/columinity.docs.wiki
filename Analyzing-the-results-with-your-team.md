@@ -62,9 +62,10 @@ With this in mind, let's review the high-level results. The examples will use th
 
 ![image](https://github.com/user-attachments/assets/95640671-db62-4665-a65f-24f9cc54be4e)
 
-Let's use "Responsiveness" as an example.
+### What it means
+Let's use the factor "Responsiveness" as an example.
 
-- Click the factor to see its definition. In this case, "Responsiveness" indicates the ability of teams to respond quickly to stakeholders' emerging needs.
+- Click the factor to see its definition.
 - The arrows indicate the scores by the various segments (team members, stakeholders, and supporters):
   - ![image](https://github.com/user-attachments/assets/7dd9522f-a851-488b-a06c-0f8bff80ba44) Green indicates **team members**. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members (15-85% percentile), from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
   - ![image](https://github.com/user-attachments/assets/990fd395-6b30-4434-8580-6199ebd9cb32) Yellow indicates **stakeholders**. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial score spread, meaning stakeholders have different perspectives. A high spread suggests disagreement or at least different perspectives, so you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
@@ -77,6 +78,7 @@ Let's use "Responsiveness" as an example.
 ) to either the benchmark or the previous survey for this team, depending on what is set under "What should we compare with" in the settings ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). 
 - The link "How to improve" leads you to actionable tips and improvements to improve this factor with your team.
 
+### A possible interpretation
 We recommend that you look over these results with your team. A facilitation guide is available in the Team Report that shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
 
 1. Team effectiveness has remained constant (delta is 0). The team has not become more or less effective, so any improvement actions we took between surveys have not yet improved our effectiveness.
@@ -96,7 +98,7 @@ Below is a screenshot of what you see. This example is based on the Agile/Scrum 
 
 ![image](https://github.com/user-attachments/assets/24b88b7c-ea0c-4188-b10e-ecee7a94b2af)
 
-There's a lot of information in this picture, so let us break it down:
+### What it means
 
 - Team Effectiveness is shown on the right, in the blue circle. Any analysis should start here and work back through the core factors (circles) and their sub-factors (squares).
 - If you click on a factor, a dialog with the definition, a breakdown by segment, and quick actions will appear.
