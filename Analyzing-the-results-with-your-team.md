@@ -41,8 +41,8 @@ In addition to team members, Columinity encourages teams to include perspectives
 Now, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 1. Click "Report".
-2. Locate the box "Team Effectiveness Score" and review the overall result for your team.
-2. Enable "Show range of scores in my team" (only available on our paid plans).
+2. Locate the box "Team Effectiveness Score" and review the overall result for your team. This is the overall effectiveness on a scale from 1 to 100 and compared to the selected benchmark.
+2. Enable "Show range of scores in my team" (this feature is only available on our paid plans).
 3. Below, the "Core Factors" of the scientific model you picked will be visible. You can expand each core factor ("+") to review the sub-factors.
 
 ![image](https://github.com/user-attachments/assets/95640671-db62-4665-a65f-24f9cc54be4e)
@@ -50,10 +50,10 @@ Now, let's review the high-level results. The examples will use the "Agile/Scrum
 Let's use "Responsiveness" as an example.
 
 - Click the factor to see its definition. In this case, "Responsiveness" indicates the ability of teams to respond quickly to stakeholders' emerging needs.
-- The green arrow indicates the average score by team members. In this case, three team members gave this a score of 65 (on a scale from 1 to 100).
-- The green bar we enabled when we clicked "Show range of scores" shows the range of scores among team members, from 58 to 68. This is a modest spread, which indicates that team members mostly agree. A high spread suggests disagreement or at least different perspectives, meaning you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
-- The yellow arrow indicates the average score by stakeholders. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial spread of scores, which means stakeholders have different perspectives on this. 
-- This is not visible in the example, but the pink arrow indicates the average score of supporters.
+- The arrows indicate the scores by the various segments (team members, stakeholders and supporters):
+  - Green indicates team members. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members, from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
+  - Yellow indicates stakeholders. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial score spread, which means stakeholders have different perspectives on this. A high spread suggests disagreement or at least different perspectives, so you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
+  - Pink indicates supporters. This example does not show scores by supporters.
 
 
 
