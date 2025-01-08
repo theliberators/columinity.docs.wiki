@@ -24,12 +24,26 @@ A Teams Dashboard is a collection of teams in the same (sub)organization. The Te
 - Export data for further analyses in your tooling (i.e., PowerBI, SPSS, or Excel)
 
 ### Teams Dashboard per organization
+
 One organization typically has one Teams Dashboard. However, creating multiple Teams Dashboards is more valuable and performant for huge organizations with hundreds of teams. Our "Enterprise" plan makes this possible.
 
 ### Teams, snapshots, and scientific models
+
 Teams typically and ideally run multiple surveys over time to track their improvements. Each survey is a _snapshot_, tied to a particular scientific model. We offer several scientific models to help teams become more effective, each focusing on a few core factors and sub-factors. Teams often benefit from multiple models, each offering its perspective on the same team. You can toggle between models with this selector in the header, which effectively filters the entire Teams Dashboard to just the snapshots and results for that model:
 
 ![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
 
-## 4. Filtering teams
+## 4. Filtering teams by tags
+
+Teams are often grouped into clusters, value streams, business units, or organizational departments. When you analyze the results for teams, it often makes sense to focus on particular groupings. The "Team filter" in the header allows you to filter everything you see in the Teams Dashboard to only those teams that contain a tag (or a combination of tags).
+
+![image](https://github.com/user-attachments/assets/899ccb68-af18-4ed0-b54b-c2d4d17a6e5f)
+
+To set tags for a team:
+
+1. Locate the team under "Teams".
+2. Click the bullets on the top right of the team box and click "Edit".
+3. Add or remove the tags for this team with the field in the form.
+
+![image](https://github.com/user-attachments/assets/8f471707-d5d3-4bc3-9584-61b64a1cb57e)
 
