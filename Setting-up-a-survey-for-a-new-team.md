@@ -94,6 +94,4 @@ Finally, review the settings under "Summary" make any changes you want, and clic
 
 ## Next steps
 
-- Understanding the Team Report. Follow our step-by-step guide (to be written)
-- Analyze the results with your team. Follow our step-by-step guide (to be written)
-- Starting a new survey for an existing team (to be written)
+- [Step-by-step guide: Analyze the results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
