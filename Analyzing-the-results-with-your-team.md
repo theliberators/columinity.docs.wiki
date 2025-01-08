@@ -158,3 +158,8 @@ Now that you have completed the scan, analyzed the results, and identified impro
 ![image](https://github.com/user-attachments/assets/99776bf9-56ca-4748-a38f-30f244380e30)
 
 ℹ️ Tip: _If you repeat the scan later and measure the same topics, Columinity will show the changes for each factor. If you measure only a subset of factors again, Columinity will only show the changes for the re-scanned factors. You can also merge snapshots from the past 12 months and use the most recent data for each factor under "Settings" ("Combine snapshots")._
+
+## 10. Next steps
+
+- Setting up a new survey for the same team (repeat scan) (not yet written)
+- Add more teams with the Teams Dashboard (not yet written)
