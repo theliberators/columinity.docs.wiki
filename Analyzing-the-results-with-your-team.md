@@ -123,3 +123,5 @@ The arrows between the core factors reflect the effects we've found across them 
 Columinity awards badges to your team for specific accomplishments. Click "Report" to view the badges in the right sidebar. Click on a badge to see why you earned it or how you can earn it. Badges can be gained and lost over time:
 
 ![image](https://github.com/user-attachments/assets/7c3f1e8d-2518-46bc-837f-b9873ed662be)
+
+ℹ️ **Tip**: _Make a habit of celebrating new and relevant badges with your team. Teams often focus so much on what isn't going well that they forget to celebrate what is going well._
