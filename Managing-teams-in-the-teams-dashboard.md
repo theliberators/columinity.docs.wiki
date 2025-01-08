@@ -58,4 +58,4 @@ To set tags for a team:
 7. Set applicable tags for this (if any) to allow easier filtering (see above).
 8. Under "Advanced options", you can set a baseline benchmark that will be used for this team. Teams can always choose another, but this is the default. You can also merge the results from other teams into the team reports for this team. we won't cover these features in this guide. 
 
-![image](https://github.com/user-attachments/assets/808dcf00-83e2-4db8-88ee-8ca8b48c7945)
+![image](https://github.com/user-attachments/assets/8f6196ee-3e17-4c19-9840-ea42e520b684)
