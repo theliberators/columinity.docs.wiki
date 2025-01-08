@@ -84,3 +84,14 @@ We recommend that you look over these results with your team. A facilitation gui
 3. While Responsiveness is stable, Continuous Improvement has decreased significantly (-7). This is reflected in most of the subfactors, and the scores for many are also below the benchmark.
 4. Our best bet for improving overall team effectiveness is to invest in Continuous Improvement, particularly in how effectively we learn as a team.
 
+## 5. Review "Insights" to understand how factors interact
+We offer several views in Columinity to analyze your team. In the previous step, we used a tabular overview. In this step, we consult a more visual representation of the results. This is useful for understanding how factors are connected (based on scientific research) and can guide improvement actions.
+
+1. Click "Insights".
+2. The visualization shows all core factors and subfactors in one overview. If you only see core factors, your browser window is too small. Either enlarge the window or view on a bigger screen to view the whole model.
+
+Below is a screenshot of what you see. This example is based on the "Agile/Scrum Team Effectiveness" model. The factors will be different if you choose another model, but the principles will be the same.
+
+![image](https://github.com/user-attachments/assets/24b88b7c-ea0c-4188-b10e-ecee7a94b2af)
+
+
