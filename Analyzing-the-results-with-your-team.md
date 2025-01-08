@@ -43,11 +43,11 @@ In addition to team members, Columinity encourages teams to include perspectives
 With Columinity, we want your team to become more effective. So, "Team Effectiveness" is the starting point for any analysis. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
 1. Click "Report".
-2. Locate the box "Team Effectiveness Score" and review the overall result for your team. This is the overall effectiveness on a scale from 1 to 100 and compared to the selected benchmark.
+2. Locate the box labeled "Team Effectiveness Score" and review your team's overall score (75). The score is plotted on a scale from 1 to 100.
+3. The benchmark is currently set to "Most teams in our database". Click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043) to change it. Teams on our paid plans can choose more benchmarks, such as "Most effective teams" or teams from certain sectors, regions, or organization sizes.
+4. The color of the bar for "Your team" indicates if is similar to (yellow/orange), lower (red) or higher (green) than the benchmark.
 
 ![image](https://github.com/user-attachments/assets/e7e045fb-0095-4be9-ae07-0bb30e8ad9fe)
-
-This team scores 75 on a scale from 1 to 100. Most other teams in our benchmark score 68, so this team does a little better - congratulations! However, the difference is not very large, as indicated by the bar's color. Yellow/orange indicates that the score is similar to the benchmark, red indicates that the score is quite a bit lower and green indicates that its quite a bit higher.
 
 ## 3. Review high-level results
 Now, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
