@@ -40,7 +40,7 @@ In addition to team members, Columinity encourages teams to include perspectives
 - **Supporters**: Supporters fill in a survey to evaluate the support for your team. They are the people outside who support teams to be effective, like line managers, team managers, or team coaches.
 
 ## 3. Review Team Effectiveness
-With Columinity, we want your team to become more effective. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. So, "Team Effectiveness" is the starting point for any analysis. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
+With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
 1. Click "Report".
 2. Locate the "Team Effectiveness Score" box and review your team's overall score (75). The score is plotted on a scale from 1 to 100.
@@ -51,11 +51,10 @@ With Columinity, we want your team to become more effective. Teams are effective
 
 You can use this score to see if your interventions are helping your team improve.
 
-## 4. Review core factors that contribute to team effectiveness
-Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. 
+## 4. Review core factors that contribute to Team Effectiveness
+Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each core factor typically having several **sub-factors**.
 
-
-Now, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
+With this in mind, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 1. Click "Report".
 2. Enable "Show range of scores in my team" (this feature is only available on our paid plans).
