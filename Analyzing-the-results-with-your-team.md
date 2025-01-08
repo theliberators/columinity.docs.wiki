@@ -6,7 +6,7 @@ This step-by-step guide explains how to analyze the results with your team once 
 
 ## ⚠️ Teams should take the lead in analyzing results ⚠️ 
 
-Columinity is designed for teams, and the Team Report data is theirs. If teams sense that people outside the team are misusing the data, they will start answering the questions in a way that those people want to hear, and Columinity will lose its usefulness. It is also essential to recognize that using Columinity is a change initiative. As with any change initiative, it is necessary to clarify the intent, how it helps people, and who will benefit from it. We recommend you do at least the following:
+Columinity is designed for teams, and the Team Report data is theirs. If teams sense that people outside the team are misusing the data, they will start answering the questions in a way that those people want to hear, and Columinity will lose its usefulness. Using Columinity _is_ a change initiative. As with any change initiative, it is necessary to clarify the intent, how it helps people, and who will benefit from it. We recommend you do at least the following:
 
 1. Before starting with Columinity, create buy-in with teams and schedule a team workshop to analyze the results. A facilitation guide can be downloaded in the Team Report (in the box "Interpret the results together") and other places.
 2. Create work agreements about who - beyond the team - can access the Team Report. This can be enforced by setting a "Team Pincode" in the Team Report under "Settings" > "Team settings/privacy".
