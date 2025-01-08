@@ -39,11 +39,20 @@ In addition to team members, Columinity encourages teams to include perspectives
 - **Stakeholders**: Stakeholders fill in a survey to evaluate their satisfaction with the outcomes of this team. Stakeholders have a stake in your team's work; if you do well, they are satisfied but worry if your team is struggling, too. For product teams, these are typically customers, end-users, key users, product managers, and other stakeholders. External stakeholders will be the most honest and unbiased.
 - **Supporters**: Supporters fill in a survey to evaluate the support for your team. They are the people outside who support teams to be effective, like line managers, team managers, or team coaches.
 
+## 3. Review Team Effectiveness
+With Columinity, we want your team to become more effective. So, "Team Effectiveness" is the starting point for any analysis. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
+
+1. Click "Report".
+2. Locate the box "Team Effectiveness Score" and review the overall result for your team. This is the overall effectiveness on a scale from 1 to 100 and compared to the selected benchmark.
+
+![image](https://github.com/user-attachments/assets/e7e045fb-0095-4be9-ae07-0bb30e8ad9fe)
+
+This team scores 75 on a scale from 1 to 100. Most other teams in our benchmark score 68, so this team does a little better - congratulations! However, the difference is not very large, as indicated by the bar's color. Yellow/orange indicates that the score is similar to the benchmark, red indicates that the score is quite a bit lower and green indicates that its quite a bit higher.
+
 ## 3. Review high-level results
 Now, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 1. Click "Report".
-2. Locate the box "Team Effectiveness Score" and review the overall result for your team. This is the overall effectiveness on a scale from 1 to 100 and compared to the selected benchmark.
 2. Enable "Show range of scores in my team" (this feature is only available on our paid plans).
 3. Below, the "Core Factors" of the scientific model you picked will be visible. You can expand each core factor ("+") to review the sub-factors.
 
