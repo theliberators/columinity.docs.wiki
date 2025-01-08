@@ -100,3 +100,5 @@ There's a lot of information in this picture, so let us break it down with you:
 - Each factor shows the average score of team members, stakeholders, and supporters (50). Click on the factor to see a breakdown by segment.
 The red bar behind "Continuous Improvement" shows how this score compares to the previous snapshot. The top bar shows a legend for the colors. If you click "Settings," you can compare against a selected benchmark. The colors of the bars and the legend are updated accordingly.
 - The arrow below each shows the difference since the previous snapshot (![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)). If no previous snapshot exists, a question mark is shown instead.
+- The dots below the factor reflect how old the data is in months (
+![image](https://github.com/user-attachments/assets/8d05b419-a4ca-4b64-97fb-07041b29eb23)). Each dot reflects one month. The older the data, the less reliable the data is for making decisions about what to do now.
