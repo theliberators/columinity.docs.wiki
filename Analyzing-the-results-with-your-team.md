@@ -84,6 +84,11 @@ We recommend that you look over these results with your team. A facilitation gui
 3. While Responsiveness is stable, Continuous Improvement has decreased significantly (-7). This is reflected in most of the subfactors, and the scores for many are also below the benchmark.
 4. Our best bet for improving overall team effectiveness is to invest in Continuous Improvement, particularly in how effectively we learn as a team.
 
+https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions
+()
+
+ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
+
 ## 5. Review "Insights" to understand how factors interact
 We offer several views in Columinity to analyze your team. In the previous step, we used a tabular overview. Let's consult a visual representation of the same results in this step. This is useful for understanding how factors fit together (based on scientific research) and guiding improvement actions.
 
