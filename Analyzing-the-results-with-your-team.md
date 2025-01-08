@@ -60,14 +60,3 @@ Let's use "Responsiveness" as an example.
 - The arrow next to each factor (
 ![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). A small change such as this reflects natural variation and is no need for concern. Larger changes, such as for "Refinement" (-18), are more meaningful. Each large improvement is cause for celebration with your team, particularly if it concerns core factors.
 
-
-
-
-
-
-
-
-
-
-
-
