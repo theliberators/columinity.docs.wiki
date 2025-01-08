@@ -50,8 +50,8 @@ Now, let's review the high-level results. The examples will use the "Agile/Scrum
 Let's use "Responsiveness" as an example.
 
 - Click the factor to see its definition. In this case, "Responsiveness" indicates the ability of teams to respond quickly to stakeholders' emerging needs.
-- The arrows indicate the scores by the various segments (team members, stakeholders and supporters):
-  - <span style="color:#00af77;font-weight:900">Green</span> indicates team members. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members, from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
+- The arrows indicate the scores by the various segments (team members, stakeholders, and supporters):
+  - <span style="color:#00af77">Green</span> indicates team members. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members, from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
   - Yellow indicates stakeholders. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial score spread, which means stakeholders have different perspectives on this. A high spread suggests disagreement or at least different perspectives, so you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
   - Pink indicates supporters. This example does not show scores by supporters.
 
