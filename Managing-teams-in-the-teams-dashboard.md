@@ -146,8 +146,17 @@ You can remove or archive teams that are no longer relevant to your Teams Dashbo
 
 ![image](https://github.com/user-attachments/assets/68528e63-948d-4a67-ae79-5ca4f582df13)
 
-## 9. Exporting data
-[ WRITE ]
+## 9. Exporting team data
+
+Columinity offers several exports of team data. Exports are always comma-separated files (CSV).
+
+1. Click "Teams" in the sidebar.
+2. Click "Tools", then "Export"
+3. The dialog shows available exports (CSV) and export definitions. 
+
+ℹ️ **Tip**: _Exports help integrate Columinity into your ecosystem. You can import the files into PowerBI, Excel, SPSS, or other tooling_.
+
+![image](https://github.com/user-attachments/assets/e4971427-a4a6-49b3-bab0-dde5afcf120b)
 
 ## Next steps
 
