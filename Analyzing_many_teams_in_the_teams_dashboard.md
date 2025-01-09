@@ -16,11 +16,22 @@ Columinity provides powerful insights into patterns across many teams in your or
 ## 1. Go to your Teams Dashboard
 
 1. Go to https://teamsdashboard.columininity.com.
-2. If you can access multiple Teams Dashboards, choose the relevant one.
-3. 
+2. Log in with your credentials.
+3. If you can access multiple Teams Dashboards, choose the relevant one.
+
+## 2. Understanding the overview
+Once logged in, you are greeted with the Teams Dashboard overview:
+
+![image](https://github.com/user-attachments/assets/58fd438c-692f-4c7f-aef7-3842f9d75412)
+
+The overview (in blue) at the top shows you essential metrics for the **current period**. The length of the current period defaults to the past 3 months but can be adjusted with "Settings". Remember that a more extended period will naturally include more outdated data. The following metrics are shown:
+
+- **License use**: The number of active teams in your Teams Dashboard compared to your available team volume. If you have not reached the available volume, you can continue adding teams until reached.
+- **Recent snapshots**: The number of snapshots started in the current period.
+-
 
 
-## 2. Review participation
+
 First, it is helpful to understand how many people participated in the survey. The Team Report hides results by default unless at least three people participated. Beyond that, the more people participate, the more reliable the results will typically be.
 
 1. Click "Report".
