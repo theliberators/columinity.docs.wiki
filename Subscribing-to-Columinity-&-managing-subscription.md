@@ -58,9 +58,13 @@ If you chose to pay by credit card or SEPA, you must now provide the payment det
 1. Upon completion of the subscription, you should receive two emails at the administrative email you provided:
    - The first email details your plan and how to get started.
    - The second email contains a link to set up your administrative account.
-2. If you acquired a "Professional"-plan, you will be greeted with an empty Teams Dashboard. Follow our guide to managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard) to add your new or existing teams. To create user accounts, follow our [guide to managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
-3. If you acquired a "Enterprise"-plan, you will be greeted with an empty Coaching Center. To add Teams Dashboards and teams, follow our guide to [managing organizations and their teams in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). To create user accounts, follow our [guide to managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
 
 ## Next steps
 
-- [Manage teams and snapshots in the Teams Dashboard]
+If you acquired a "Professional"-plan, you will be greeted with an empty Teams Dashboard. 
+- [Managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard) - [Manage users users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
+
+If you acquired an "Enterprise"-plan, you will be greeted with an empty Coaching Center. 
+- [managing organizations and their teams in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). 
+- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+
