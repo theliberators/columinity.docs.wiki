@@ -12,13 +12,13 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 - [Setting up a survey for your team (repeat scan)](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
 - [Subscribing to Columinity and managing your subscription](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
 
-## Teams Dashboard ("Professional"-plan)
+For the Teams Dashboard ("Professional"-plan):
 - [Managing teams and snapshots with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
 - Analyzing results across many teams with the Teams Dashboard (TBD)
 - [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
-## Coaching Center ("Enterprise"-plan)
+For the Coaching Center ("Enterprise"-plan):
 - [Keeping track of teams across organizations with the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center) (TBD)
 - Apply your Company Brand to Columinity (TBD)
 - Managing coaches in the Coaching Center (TBD)
