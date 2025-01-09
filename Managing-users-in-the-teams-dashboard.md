@@ -11,15 +11,40 @@ Columinity has two types of accounts:
 - **Dashboard accounts**: These accounts are tied to one Teams Dashboard. They can be administrators with access to all teams in the dashboard or restricted to only selected teams. These accounts are created in the Teams Dashboard.
 - **Coach accounts**: These accounts are tied to a Coaching Center and are only available under the "Enterprise"-plan. Coaches can be administrators and have access to all Teams Dashboards under the Coaching Center or be restricted to only selected Teams Dashboards. These accounts are created in the Coaching Center.
 
-If you are on the "Enterprise" plan, we recommend using dashboard accounts as the default and only creating coach accounts for those users who need access to multiple Teams Dashboards. Such a conservative strategy makes the best use of the limits (below) and avoids that users accidentally gain access to environments that they aren't part of.
+If you are on the "Enterprise" plan, we recommend using dashboard accounts as the default and only creating coach accounts for users who need access to multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of.
 
-The number of accounts you can create is limited by the number of teams on your plan:
+The number of teams on your plan limits the number of accounts you can create:
 
 - 2 dashboard users for each licensed team
 - 1 coach for each team licensed (requires "Enterprise")
 
+For the remainder of this guide, we will consider how to manage dashboard users. Consult our [guide on coaches](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center) to manage such accounts.
+
+## 1. Viewing dashboard users
+
+1. Go to https://teamsdashboard.columinity.com to open the relevant Teams Dashboard.
+2. Click "Users" in the sidebar.
+3. You now see a list of users.
+
+![image](https://github.com/user-attachments/assets/e52ddaf0-8ad7-492a-9e1a-91788820387d)
+
+This page shows the following:
+- Under "Your users", you can see the dashboard users for this Teams Dashboard. 
+- Under "Your coaches", you can see any coach accounts with access to this Teams Dashboard. If no coaches have access, this list isn't visible.
+- For each dashboard account, we show the following:
+  - A user avatar (can be set by each user in their user profile)
+  - The name of the account
+  - A crown icon is shown when the user is an administrator.
+  - A shield icon is shown when the user has Multi-Factor Authentication (MFA) enabled.
+  - On the right of each account, we show the teams the user has access to and management options (the three dots).
+
+
+
+
+
 ## Multi-factor authentication (MFA)
 
+To manage dashb
 
 ## Single sign-on (SSO)
 
@@ -27,6 +52,9 @@ The number of accounts you can create is limited by the number of teams on your 
 ## 1. Go to the Teams Dashboard
 
 1. 
+
+
+
 
 
 ## Next steps
