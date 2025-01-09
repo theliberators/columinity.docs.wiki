@@ -142,7 +142,7 @@ Each row in the table shows a participant:
 You can remove or archive teams that are no longer relevant to your Teams Dashboard. To do so, locate the team, click the three dots, and choose between "Remove" or "Archive":
 
 - **Removal**: This unlinks the team from this Teams Dashboard and reverts it to the free plan. This removes the team from your license and creates space for a new team. No data about this team is lost with this operation, and the team can always be readded to the Teams Dashboard (see "Adding existing teams" earlier in this guide). These teams can continue to use Columinity, but their data is no longer accessible to you, and any paid features will be disabled.
-- **Archive**: Archive a team to retain its data in your Teams Dashboard but remove it from your license. Archival makes the team and its snapshots entirely read-only, meaning no new snapshots can be added, and existing snapshots can't be modified. This process is one-way and cannot be reversed. Archival is useful when the team has disbanded or stopped, and you don't want to lose the data for benchmarking purposes.
+- **Archive**: Archive a team to retain its data in your Teams Dashboard but remove it from your license. Archival makes the team and its snapshots entirely read-only, meaning no new snapshots can be added, and existing snapshots can't be modified. This process is one-way and cannot be reversed. Archival is useful when the team has disbanded or stopped, and you don't want to lose the data for benchmarking purposes. Archived teams are hidden from the default view of teams. Toggle the view mode above the team list to see archived teams.
 
 ![image](https://github.com/user-attachments/assets/68528e63-948d-4a67-ae79-5ca4f582df13)
 
