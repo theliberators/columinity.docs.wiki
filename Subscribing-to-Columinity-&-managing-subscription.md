@@ -45,7 +45,13 @@ In the next step, provide information about the company to which the license wil
 
 ## 3. Provide payment information
 
-If you chose to pay by credit card or SEPA, you are now required to provide the payment details. If you chose to pay by invoice, 
+If you chose to pay by credit card or SEPA, you must now provide the payment details.
+
+1. Enter payment details. We do not store your payment details; Stripe handles all this securely for us. 
+2. Click "Let's go" when you're ready
+3. Your payment method will now be charged. If all goes well, you will be redirected to a confirmation page. Columinity also sends the invoice to the invoice email address provided, and a 'confirmation email' and 'new account email' to the administrative email address provided.
 
 ![image](https://github.com/user-attachments/assets/28e9d1dd-d9ad-42c0-9b03-5d6ec108d356)
+
+## 4. Setting up your environment
 
