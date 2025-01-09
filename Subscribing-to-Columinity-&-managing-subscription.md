@@ -14,19 +14,4 @@ Columinity offers several plans to teams and organizations:
 - The **"Professional"-plan** is helpful for organizations that want to support teams through Columinity. It enables the **Teams Dashboard**, which allows organizations to manage, analyze, and organize their teams from a single dashboard. This is a great way to identify impediments, overcome issues, and track improvements. The **Teams Dashboard** is suitable for up to 50 teams. Beyond that, the "Enterprise"-plan is recommended for managing large volumes of teams.
 - The **"Enterprise"-plan** is helpful for enterprise-level organizations that want to support many teams through Columinity _or_ for consulting agencies that use Columinity with multiple clients. This plan enables the **Coaching Center**, which allows the creation of various Teams Dashboards, each with its own set of teams. Analyses can be performed across organizations to identify impediments and consulting/coaching opportunities. Your company brand (logo, name, two colors, custom domains) can also be applied to the Coaching Center and Teams Dashboards.
 
-| Feature | Free | Professional | Enterprise |
-|:--------|:-----|:-------------|:-----------|
-| Number of teams | 1 | Up to 50 | Up to 250 |
-| Team Reports | ✓ | ✓ | ✓ |
-| Teams Dashboard | ✗ | ✓ | ✓ |
-| Coaching Center | ✗ | ✗ | ✓ |
-| Full Team Report features | ✗ | ✓ | ✓ |
-| Number of tips | 3 | Unlimited | Unlimited |
-| Benchmarks | Limited | Full | Full |
-| Scoring ranges | Limited | Full | Full |
-| Facilitation guides | Limited | Full | Full |
-| Multiple Teams Dashboards | ✗ | ✗ | ✓ |
-| Cross-organization analysis | ✗ | ✗ | ✓ |
-| Custom branding | ✗ | ✗ | ✓ |
-| Custom domains | ✗ | ✗ | ✓ |
-| Suitable for | Individual teams | Organizations | Enterprise-level organizations and consulting agencies |
+To review the available features per plan in more detail, [please consult our subscription portal](https://subscriptions.columinity.com).
