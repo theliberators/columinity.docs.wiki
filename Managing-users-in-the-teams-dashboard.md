@@ -54,22 +54,30 @@ This page shows the following:
 
 Users can be edited or deleted by clicking the three dots to the right of each account. If a user is deleted, their information is purged entirely from Columinity _unless_ a coach account exists for the same email address.
 
-## 4. Enabling multi-factor authentication (MFA)
+## 4. Multi-factor authentication (MFA)
 
 Users on our "Enterprise"-plans can use multi-factor authentication (MFA) to add an extra layer of security to the login flow. At the moment, we support Google Authenticator and similar code apps. If enabled, a user must provide both their login and password _and_ a one-time code from their authenticator app to be able to log in.
 
 ![image](https://github.com/user-attachments/assets/f9512426-c62d-488e-8ea0-6cb3814543a8)
 
+### Enabling MFA
+
+1. Click "Users".
+2. Locate the user for whom you want to enable MFA.
+3. Click the three dots on the right and choose "Edit".
+4. For the "Add additional login factor"-field, choose "Yes".
+
+On the next login, the user must configure Google Authenticator (or similar) to be able to continue.
+
+### Reseting MFA
+You can reset MFA for a dashboard account if a user 
+
+1. Click "Users".
+2. Locate the user for whom you want to enable MFA.
+3. Click the three dots on the right and choose "Reset MFA".
+
+On the next login, the user must reconfigure Google Authenticator (or similar) to be able to continue.
 
 ## Single sign-on (SSO)
 
 
-## 1. Go to the Teams Dashboard
-
-1. 
-
-
-
-
-
-## Next steps
