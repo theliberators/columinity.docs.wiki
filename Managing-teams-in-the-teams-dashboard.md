@@ -47,7 +47,10 @@ To set tags for a team:
 
 ![image](https://github.com/user-attachments/assets/8f471707-d5d3-4bc3-9584-61b64a1cb57e)
 
-## 4. Adding new teams
+## 4. Viewing a team
+[ write ]
+
+## 5. Adding new teams
 
 1. Click "Teams" in the sidebar on the left.
 2. Click "New team" on the right. If you do not see this option, you may not have administrative permissions, or your license does not allow more teams. You can increase the number of teams on your license or request administrative permissions if you need them from an existing administrator.
@@ -61,7 +64,7 @@ To set tags for a team:
 
 ![image](https://github.com/user-attachments/assets/8f6196ee-3e17-4c19-9840-ea42e520b684)
 
-## 5. Adding existing teams
+## 6. Adding existing teams
 
 Teams often try Columinity on our "Free"-plan before a subscription is acquired. Such teams can be linked to your Teams Dashboard. If a team is already linked to another Teams Dashboard, it must be removed from that Dashboard first. To link a new team, follow these steps:
 
@@ -70,20 +73,40 @@ Teams often try Columinity on our "Free"-plan before a subscription is acquired.
 
 ℹ️ **Tip**: _You can safely delete teams from a Teams Dashboard (click "Remove" for a team). This does not throw away any of their data but only unlinks them from your Teams Dashboard. Paid features will also be disabled. This way, teams can be reverted to the "Free" plan_.
 
-## 6. Starting a snapshot for a team
-[ WRITE ]
+## 7. Starting a snapshot for a team
+
+Once you've created the new team, you can start the first survey snapshot to establish a baseline.
+
+ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
+
+1. Click "Teams" in the sidebar to see the teams.
+2. Locate the team for which you want to start a snapshot.
+3. Click "Take new survey".
+4. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first survey, we recommend "Full diagnostic" or "Baseline" to set a good baseline measure against which to compare.
+5. Click "Advanced view" to customize the selected topics further. Some topics are only asked of team members, stakeholders, or supporters.
+6. Based on your selection, Columinity estimates the time it will take team members, stakeholders, and supporters to complete their surveys. The accuracy is also calculated and depends on the number of questions (fewer is less accurate).
+7. Add a personal note that will be shown to all team members before they participate. It is an excellent opportunity to reiterate the purpose of the scan and to clarify questions teams might have (i.e. about anonymity and what happens with the results). The note will not be shown to stakeholders and supporters.
+8. Estimate the number of participants you expect to participate or leave 0 if you don't know. Setting a non-zero value allows Columinity to calculate a participation rate (the number of participants versus the expected number). You can change this later. This is not a limit, so more (or fewer) people can participate without issue.
+8. Click "Create" when you're ready. You can always go back.
+
+ℹ️ **Tip**: _When selecting topics, we recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
+
+![image](https://github.com/user-attachments/assets/9ef7d40c-0e4e-412c-b6ab-2c552604c663)
 
 ### Encouraging teams to self-manage new snapshots
 
-Columinity is designed to let teams self-manage their snapshots. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants and set a reminder for the snapshot after that:
+Columinity is designed to let teams self-manage their snapshots. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants, and set a reminder for the snapshot after that:
 
 ![image](https://github.com/user-attachments/assets/e1632e63-d60e-474f-8282-3a9313f79d34)
 
-## 7. Managing users
+## 8. Deleting and archiving teams
+
+## 9. Managing users
 [ WRITE ]
 
-## 8. Exporting data
+## 10. Exporting data
 [ WRITE ]
+
 
 ## Next steps
 
