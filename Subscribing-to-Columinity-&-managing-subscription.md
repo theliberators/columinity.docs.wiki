@@ -45,24 +45,31 @@ In the next step, provide information about the company to which the license wil
 
 ## 3. Provide payment information
 
-If you chose to pay by credit card or SEPA, you must now provide the payment details.
+If you choose to pay by credit card or SEPA, you must now provide the payment details.
 
 1. Enter payment details. We do not store your payment details; Stripe handles all this securely for us. 
 2. Click "Let's go" when you're ready
 3. Your payment method will now be charged. If all goes well, you will be redirected to a confirmation page. 
+4. Upon completion of the subscription, you should receive two emails at the administrative email you provided:
+   - The first email details your plan and how to get started.
+   - The second email contains a link to set up your administrative account.
 
 ![image](https://github.com/user-attachments/assets/28e9d1dd-d9ad-42c0-9b03-5d6ec108d356)
 
-## 4. Setting up your environment
+## 4. Managing your subscription
 
-1. Upon completion of the subscription, you should receive two emails at the administrative email you provided:
-   - The first email details your plan and how to get started.
-   - The second email contains a link to set up your administrative account.
+You can change your subscription anytime. There are two ways to do this:
+
+1. Log in to either your Teams Dashboard or Coaching Center (whichever is applicable) and click "My Settings". The choose "Manage subscription". You are redirected to the customer portal where you can modify your subscription.
+2. Go to https://subscriptions.columinity.com and click "Manage subscription". You can just enter the email address where you receive the invoices, and we will send a secure login link to that address to access the customer portal.
+
+Cancellations take effect at the end of your current period. So, if you cancel, you can continue using Columinity for the remainder of the period (month or year). We don't refund the remaining time. If you add or remove teams, the changes take effect immediately. If you add teams, you will receive an invoice for the difference in the current period. If you remove teams, any remaining time for those teams will go to your balance and be subtracted from future invoices.
 
 ## Next steps
 
 If you acquired a "Professional"-plan, you will be greeted with an empty Teams Dashboard. 
-- [Managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard). - [Manage users users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard).
+- [Managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard). 
+- [Manage users users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard).
 
 If you acquired an "Enterprise"-plan, you will be greeted with an empty Coaching Center. 
 - [managing organizations and their teams in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). 
