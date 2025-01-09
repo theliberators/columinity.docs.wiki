@@ -161,5 +161,6 @@ Now that you have completed the scan, analyzed the results, and identified impro
 
 ## 10. Next steps
 
-- Setting up a new survey for the same team (repeat scan) (not yet written)
-- Add more teams with the Teams Dashboard (not yet written)
+- [Setting up a repeat survey for an existing team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
+- [Managing teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
