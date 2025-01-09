@@ -10,7 +10,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 - [Setting up a new survey for a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team)
 - [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
 - [Setting up a survey for your team (repeat scan)](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
-- [Subscribing to a paid plan](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-columinity)
+- [Subscribing to Columinity and managing your subscription](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
 
 ## Teams Dashboard ("Professional"-plan)
 - [Managing teams and snapshots with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
