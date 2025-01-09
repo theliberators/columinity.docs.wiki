@@ -55,8 +55,11 @@ To view a team, click "Teams" in the sidebar and locate the team. Each team has 
 The mini dashboard shows actualized information for the team:
 
 - The top bar shows the name of the team and any associated tags. The team type is automatically as a tag.
-- The top bar shows a flame icon (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)) _if the team has impeded actions and is requesting help_. Click on the icon to see the actions. 
-- The top bar allows you to edit, remove, or archive the team by clicking the three dots. We describe the removal and archival of teams in more detail later in this guide.
+- A flame icon (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)) is shown _if the team has impeded actions and is requesting help_. Click on the icon to see which. 
+- Click the three dots at the top right of the box to edit, archive, or remove the team. Later in this guide, we describe the removal and archival of teams in more detail.
+- Below the top bar are the badges this team has gained. Each award reflects an accomplishment and is a cause for celebration.
+- Below the badges is a summary of the improvement goal and any improvement actions this team has identified. This team has 18 actions, 4 of which are open, 10 are completed and 4 are impeded.
+- Below the action summary are the three most recent snapshots. Click the small arrows above the list to go further back. For each snapshot, Columinity shows the start date, the differences in the core factors with the previous snapshot, the total number of participants so far, and management options.
 
 ## 5. Adding new teams
 
