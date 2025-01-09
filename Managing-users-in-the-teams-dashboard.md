@@ -50,13 +50,16 @@ This page shows the following:
 
 ![image](https://github.com/user-attachments/assets/9e96b4c9-ec72-4428-8862-433add7f8f45)
 
+## 3. Editing and deleting users
 
+Users can be edited or deleted by clicking the three dots to the right of each account. If a user is deleted, their information is purged entirely from Columinity _unless_ a coach account exists for the same email address.
 
+## 4. Enabling multi-factor authentication (MFA)
 
+Users on our "Enterprise"-plans can use multi-factor authentication (MFA) to add an extra layer of security to the login flow. At the moment, we support Google Authenticator and similar code apps. If enabled, a user must provide both their login and password _and_ a one-time code from their authenticator app to be able to log in.
 
-## Multi-factor authentication (MFA)
+![image](https://github.com/user-attachments/assets/f9512426-c62d-488e-8ea0-6cb3814543a8)
 
-To manage dashb
 
 ## Single sign-on (SSO)
 
