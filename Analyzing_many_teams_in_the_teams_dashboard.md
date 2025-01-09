@@ -25,13 +25,11 @@ Teams typically and ideally run multiple surveys over time to track their improv
 
 ![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
 
-## 2. Understanding the overview
+## 3. Understanding the overview
 
 Once logged in, you are greeted with the Teams Dashboard overview:
 
 ![image](https://github.com/user-attachments/assets/58fd438c-692f-4c7f-aef7-3842f9d75412)
-
-### Understanding the overview
 
 The overview (in blue) at the top shows you essential metrics for the **current period**. The length of the current period defaults to the past 3 months but can be adjusted with "Settings". Remember that a more extended period will naturally include more outdated data. The following metrics are shown:
 
@@ -44,6 +42,7 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 - The bars for "Responsiveness", "Continuous Improvement" and so on show the average scores, the trend and the 15-85% scoring range on selected factors in the current period. You can change the factors shown here under "Settings". 
 
 ## 3. Review Team Effectiveness
+
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
 1. Click "Report".
