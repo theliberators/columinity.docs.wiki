@@ -93,26 +93,26 @@ Once you've created the new team, you can start the first survey snapshot to est
 
 ![image](https://github.com/user-attachments/assets/9ef7d40c-0e4e-412c-b6ab-2c552604c663)
 
-### Managing the snapshot and inviting participants
-Once the snapshot is created, you are redirected to the snapshot management page. Here, you have several options:
+### Encouraging teams to self-manage additional snapshots
+
+Columinity is designed to let teams self-manage their snapshots. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants, and set a reminder for the snapshot after that:
+
+![image](https://github.com/user-attachments/assets/e1632e63-d60e-474f-8282-3a9313f79d34)
+
+## 8. Managing the snapshot and inviting participants
+Once the snapshot is created, you are redirected to the snapshot management page. You can also reach it by locating the team under "Teams", locate the new snapshot underneath it and clicking "![image](https://github.com/user-attachments/assets/11912aa2-e345-4549-89c5-6bf363a92922)" followed by "Edit". Here, you have several options:
 
 1. There are two complementary ways to invite team members, stakeholders, and supporters to fill in surveys for your team:
    - The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. To do so, enter their email address and role in the header, click "Add, " or use "Import" to upload a CSV with invitees. To learn how importing works, consult [this short guide](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots).
    - You can also use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. These links are advantageous because you don't need to provide members' email addresses, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
 2. You can edit the snapshot properties you entered in the previous steps by clicking "Edit". The questionnaire type and selected topics can only be changed if no people have participated.
 3. You can close the snapshot by clicking "Close". This effectively prevents more participants from joining and is helpful in "freezing" the results.
-4. You can remove the snapshot by clicking "Remove". This removes all data associated with the snapshot.
+4. Click "Remove" to remove the snapshot and all associated data (this can't be reversed).
  
 ![image](https://github.com/user-attachments/assets/15aacea4-dca2-45c6-ab16-d40fa493a008)
 
 
 
-
-### Encouraging teams to self-manage additional snapshots
-
-Columinity is designed to let teams self-manage their snapshots. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants, and set a reminder for the snapshot after that:
-
-![image](https://github.com/user-attachments/assets/e1632e63-d60e-474f-8282-3a9313f79d34)
 
 ## 8. Deleting and archiving teams
 
