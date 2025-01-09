@@ -28,4 +28,24 @@ To review the available features per plan in more detail, [please consult our su
 
 ![image](https://github.com/user-attachments/assets/faad96b4-9c51-44b9-8b38-ec3da664fc14)
 
+## 2. Provide licensee information
+In the next step, provide information about the company to which the license will be issued.
+
+1. Enter contact information
+   - For the field "Email", ensure you enter the address of the person who will administer the Columinity environment. You can provide a different address for invoices further down.
+2. Choose the payment method
+   - Credit cards or SEPA are the most convenient as we can automatically withdraw for the new period.
+   - Payment by invoice is helpful for larger organizations. The invoice must be paid within 30 days to continue using Columinity. If you choose this option, you won't need to pay in the next step and the subscription will be created upon confirmation.
+3. If you are a European company, provide a valid VAT number. This removes 21% VAT from the invoice, which you are responsible for paying to your regional tax agency.
+4. Provide a payment reference, like a PO number, to be added to each invoice. Some organizations require this to link invoices to internal budgets.
+5. Accept the relevant terms of use.
+6. Click "Next" when you are ready. You can go back later if you need to change fields.
+
+![image](https://github.com/user-attachments/assets/9fc5ac82-b543-4f61-a5c8-eb55e2f2340b)
+
+## 3. Provide payment information
+
+If you chose to pay by credit card or SEPA, you are now required to provide the payment details. If you chose to pay by invoice, 
+
+![image](https://github.com/user-attachments/assets/28e9d1dd-d9ad-42c0-9b03-5d6ec108d356)
 
