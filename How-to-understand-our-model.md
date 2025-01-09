@@ -1,4 +1,4 @@
-The model behind the Scrum Team Survey offers guidance on what to improve. We developed this model through [our research](https://scrumteamsurvey.org/research) with over 1.900+ Scrum teams. We identified 5 core factors and many lower-order factors that determine how effective Scrum Teams are at delivering valuable outcomes.
+The model behind the Columinity offers guidance on what to improve. We developed this model through [our research](https://columinity.com/research) with over 1.900+ Scrum teams. We identified 5 core factors and many lower-order factors determining how effective Scrum Teams are at delivering valuable outcomes.
 
 ![image](https://user-images.githubusercontent.com/39433533/189829902-6cc42234-ad15-4302-a2f3-71201b7461e6.png)
 
@@ -6,7 +6,7 @@ The model behind the Scrum Team Survey offers guidance on what to improve. We de
 
 We consider a team effective when it has satisfied stakeholders (customers, users, internal stakeholders, etc) and when team morale is high. This definition doesn't cover everything (like ROI), but it works across many different teams. It is also [common in team research](https://arxiv.org/pdf/1801.06475.pdf).
 
-In the model visualization, team effectiveness is represented with the blue sphere. Its score is calculated from the measures of team morale, stakeholder happiness, and team value. The first two are measured from the perspective of team members, and the last is measured from the perspective of stakeholders. This means that we include both the evaluation of team members and stakeholders.
+In the model visualization, team effectiveness is represented with the blue sphere. Its score is calculated from the measures of team morale, stakeholder happiness, and team value. The first two are measured from the perspective of team members, and the last is measured from the perspective of stakeholders. This means that we include the evaluation of both team members and stakeholders.
 
 ## Five core factors
 
