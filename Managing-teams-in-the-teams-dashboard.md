@@ -123,6 +123,8 @@ Each row in the table shows a participant:
 - The fourth column, which is empty in the example, shows a warning icon (![image](https://github.com/user-attachments/assets/9e9d35a6-5e76-4269-97a5-7c145747962a)) if there are potential reliability issues with the participant's data. Hover your cursor over the icon to see details. Typical problems are that participants completed the survey too quickly to be able to read and answer each question correctly or that they marked it as a test. It is up to you to decide if you want to remove the participant.
 - The fifth column allows you to delete the participant ("Delete") or re-send an invite if Columinity invited this participant.
 
+ℹ️ **Tip**: _If you notice many warnings for your participants, this likely indicates that participants don't trust the survey, surveying platforms like Columinity, or your intentions. Treat this as a clear sign that a good conversation about these concerns is needed before you proceed_.
+
 ## 8. Deleting and archiving teams
 
 ## 9. Managing users
