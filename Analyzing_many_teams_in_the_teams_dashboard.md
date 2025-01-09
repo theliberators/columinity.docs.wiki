@@ -24,27 +24,23 @@ Once logged in, you are greeted with the Teams Dashboard overview:
 
 ![image](https://github.com/user-attachments/assets/58fd438c-692f-4c7f-aef7-3842f9d75412)
 
+### Teams, snapshots and scientific models
+
+Teams typically and ideally run multiple surveys over time to track their improvements. Each survey is a _snapshot_, tied to a particular scientific model. We offer several scientific models to help teams become more effective, each focusing on a few core factors and sub-factors. Teams often benefit from multiple models, each offering its perspective on the same team. You can toggle between models with this selector in the header, which effectively filters the entire Teams Dashboard to just the snapshots and results for that model:
+
+![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
+
+### Understanding the overview
+
 The overview (in blue) at the top shows you essential metrics for the **current period**. The length of the current period defaults to the past 3 months but can be adjusted with "Settings". Remember that a more extended period will naturally include more outdated data. The following metrics are shown:
 
-- **License use**: The number of active teams in your Teams Dashboard compared to your available team volume. If you have not reached the available volume, you can continue adding teams until reached.
+- **Active teams**: The number of active teams in your Teams Dashboard compared to your available team volume. If you have not reached the available volume, you can continue adding teams until reached.
 - **Recent snapshots**: The number of snapshots started in the current period.
--
-
-
-
-First, it is helpful to understand how many people participated in the survey. The Team Report hides results by default unless at least three people participated. Beyond that, the more people participate, the more reliable the results will typically be.
-
-1. Click "Report".
-2. Locate the box that says "[XX] Participants" (where XX is a number).
-3. Ideally, all team members participated. We also recommend inviting stakeholders and supporters to get a more complete view.
-3. You can always invite additional participants with the invitation links. The Team Report will update automatically.
-
-![image](https://github.com/user-attachments/assets/d62954cb-097a-4f37-8893-42ddb8c4596c)
-
-In addition to team members, Columinity encourages teams to include perspectives from people outside the team:
-
-- **Stakeholders**: Stakeholders fill in a survey to evaluate their satisfaction with the outcomes of this team. Stakeholders have a stake in your team's work; if you do well, they are satisfied but worry if your team is struggling, too. For product teams, these are typically customers, end-users, key users, product managers, and other stakeholders. External stakeholders will be the most honest and unbiased.
-- **Supporters**: Supporters fill in a survey to evaluate the support for your team. They are the people outside who support teams to be effective, like line managers, team managers, or team coaches.
+- **Open actions**: The number of improvement actions created by teams, categorized into "Open", "Done" and "Total".
+- **Due actions**: The number of improvement actions created by teams that are due, meaning their expected completion date has passed. Click the number to see details.
+- **Team Help Requests**: The number of improvement actions marked by teams as impeded. These are actions that teams are actively asking for help with. Click the number to see details.
+- **Participation rate**: The average participation rate for snapshots in the current period. This is calculated for all snapshots where a "participation goal" has been set, allowing Columinity to estimate the number of completed participants against the number of expected participants (the goal).
+- The bars for "Responsiveness", "Continuous Improvement" and so on show the average scores, the trend and the 15-85% scoring range on selected factors in the current period. You can change the factors shown here under "Settings". 
 
 ## 3. Review Team Effectiveness
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
