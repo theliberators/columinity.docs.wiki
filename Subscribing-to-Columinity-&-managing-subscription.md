@@ -21,11 +21,10 @@ To review the available features per plan in more detail, [please consult our su
 1. Go to https://subscriptions.columinity.com.
 2. Enter the number of teams you want to license (you can adjust up or down at any time).
 3. Choose the plan duration. Yearly plans are cheaper but offer less flexibility because we don't refund the time left on your plan if you cancel before the end.
-4. Choose the plan and click "Join plan". You can also view a demo environment by clicking "Try demo". The "Free"-plan immediately takes you to the flow to [set up a new team](![image](https://github.com/user-attachments/assets/e911585e-d70f-4bd0-b583-de28d7e097d9)).
-
-
-
-
+4. Choose the plan and click "Join plan". 
+   - You can also view a demo environment by clicking "Try demo". 
+   - The "Free" plan immediately initiates setting up a new team. [Follow this guide to do so](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team).
+   - The "Professional"- and "Enterprise"-plans take you to the sign-up flow to set up your account and payment. The guide below assumes you picked one of both.
 
 ![image](https://github.com/user-attachments/assets/faad96b4-9c51-44b9-8b38-ec3da664fc14)
 
