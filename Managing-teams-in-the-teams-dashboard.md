@@ -115,7 +115,7 @@ Once participants start joining the snapshot, the page updates to reflect this:
 
 ![image](https://github.com/user-attachments/assets/c97b7b16-d306-4296-a006-17d9ff04daa1)
 
-Each row shows a participant:
+Each row in the table shows a participant:
 
 - The first column contains an obfuscated version of the email address if a participant left one (this is optional). This is helpful to get a sense of who already participated. 
 - The second column specifies this participant's segment (team member, stakeholder, or supporter) and the version of the survey they took.
