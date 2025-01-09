@@ -38,6 +38,18 @@ This page shows the following:
   - A shield icon is shown when the user has Multi-Factor Authentication (MFA) enabled.
   - On the right of each account, we show the teams the user has access to and management options (the three dots).
 
+## 2. Adding a user
+
+1. Click "New" to add a new user.
+2. In the form, provide the email address for the account.
+3. Provide a user name.
+4. Set the permissions. If a user is an administrator, they have full access to this Teams Dashboard. If they are tied to specific teams, they can only manage those teams.
+5. Choose an account type. This is only available for Teams Dashboards under an "Enterprise"-plan and for clients with Single Sign-On (SSO) enabled. Otherwise, this field defaults to "Normal account".
+6. Select whether an additional login factor is required for extra security. This option is only available for Teams Dashboards under an "Enterprise" plan.
+7. Click "Save" if you're ready.
+
+![image](https://github.com/user-attachments/assets/9e96b4c9-ec72-4428-8862-433add7f8f45)
+
 
 
 
