@@ -113,10 +113,15 @@ Once the snapshot is created, you are redirected to the snapshot management page
 
 Once participants start joining the snapshot, the page updates to reflect this:
 
-![image](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/0e610ebc-db9a-407f-bf8c-5afac03e7eeb)
+![image](https://github.com/user-attachments/assets/c97b7b16-d306-4296-a006-17d9ff04daa1)
 
+Each row shows a participant:
 
-
+- The first column contains an obfuscated version of the email address if a participant left one (this is optional). This is helpful to get a sense of who already participated. 
+- The second column specifies this participant's segment (team member, stakeholder, or supporter) and the version of the survey they took.
+- The third column provides the number of questions answered by a participant. Participants can skip questions, which doesn't always add to 100%. If a participant has completed the survey, a green checkmark is shown (![image](https://github.com/user-attachments/assets/4ad2fdf2-759b-4b77-95fa-3bb6bc4ebd69)). Hover your cursor over the bar or the checkmark to see when the participant participated and completed the survey.
+- The fourth column, which is empty in the example, shows a warning icon (![image](https://github.com/user-attachments/assets/9e9d35a6-5e76-4269-97a5-7c145747962a)) if there are potential reliability issues with the participant's data. Hover your cursor over the icon to see details. Typical problems are that participants completed the survey too quickly to be able to read and answer each question correctly or that they marked it as a test. It is up to you to decide if you want to remove the participant.
+- The fifth column allows you to delete the participant ("Delete") or re-send an invite if Columinity invited this participant.
 
 ## 8. Deleting and archiving teams
 
