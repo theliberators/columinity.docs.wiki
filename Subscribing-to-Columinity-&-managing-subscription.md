@@ -62,9 +62,9 @@ If you chose to pay by credit card or SEPA, you must now provide the payment det
 ## Next steps
 
 If you acquired a "Professional"-plan, you will be greeted with an empty Teams Dashboard. 
-- [Managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard) - [Manage users users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
+- [Managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard). - [Manage users users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard).
 
 If you acquired an "Enterprise"-plan, you will be greeted with an empty Coaching Center. 
 - [managing organizations and their teams in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). 
-- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center).
 
