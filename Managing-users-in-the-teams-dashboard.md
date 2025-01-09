@@ -78,6 +78,6 @@ You can reset MFA for a dashboard account if a user
 
 On the next login, the user must reconfigure Google Authenticator (or similar) to continue.
 
-## Single sign-on (SSO) ("Enterprise"-plan)
+## 5. Single sign-on (SSO) ("Enterprise"-plan)
 
 Single Sign-On (SSO) is a technology that allows users to access Columinity with their company accounts. This is more convenient and secure because companies can enforce their log-in policies and manage accounts centrally. Columinity supports Single Sign-On for commonly used technologies. SSO is only available as a paid add-on for users on the "Enterprise"-plan. If you want more information, please contact us at [info@columinity.com](mailto:info@columinity.com).
