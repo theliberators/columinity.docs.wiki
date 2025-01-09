@@ -93,6 +93,7 @@ Once you've created the new team, you can start the first survey snapshot to est
 
 ![image](https://github.com/user-attachments/assets/9ef7d40c-0e4e-412c-b6ab-2c552604c663)
 
+### Managing the snapshot and inviting participants
 Once the snapshot is created, you are redirected to the snapshot management page. Here, you have several options:
 
 1. There are two complementary ways to invite team members, stakeholders, and supporters to fill in surveys for your team:
