@@ -33,21 +33,8 @@ Teams typically and ideally run multiple surveys over time to track their improv
 
 ![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
 
-## 3. Filtering teams and results by tags
+## 3. Viewing a team
 
-Teams are often grouped into clusters, value streams, business units, or organizational departments. When you analyze the results for teams, it often makes sense to focus on particular groupings. The "Team filter" in the header allows you to filter everything you see in the Teams Dashboard to only those teams that contain a tag (or a combination of tags). This includes any results shown under "Insights".
-
-![image](https://github.com/user-attachments/assets/899ccb68-af18-4ed0-b54b-c2d4d17a6e5f)
-
-To set tags for a team:
-
-1. Locate the team under "Teams".
-2. Click the bullets on the top right of the team box and click "Edit".
-3. Add or remove the tags for this team with the field in the form.
-
-![image](https://github.com/user-attachments/assets/8f471707-d5d3-4bc3-9584-61b64a1cb57e)
-
-## 4. Viewing a team
 To view a team, click "Teams" in the sidebar and locate the team. Each team has a mini dashboard:
 
 ![image](https://github.com/user-attachments/assets/61325cc1-c81b-4a33-b501-a436adc66869)
@@ -60,6 +47,20 @@ The mini dashboard shows actualized information for the team:
 - Below the top bar are the badges this team has gained. Each award reflects an accomplishment and is a cause for celebration.
 - Below the badges is a summary of the improvement goal and any improvement actions this team has identified. This team has 18 actions, 4 of which are open, 10 are completed and 4 are impeded.
 - Below the action summary are the three most recent snapshots. Click the small arrows above the list to go further back. For each snapshot, Columinity shows the start date, the differences in the core factors with the previous snapshot, the total number of participants so far, and management options.
+
+## 4. Filtering teams and results by tags
+
+Teams are often grouped into clusters, value streams, business units, or organizational departments. When you analyze the results for teams, it often makes sense to focus on particular groupings. The "Team filter" in the header allows you to filter everything you see in the Teams Dashboard to only those teams that contain a tag (or a combination of tags). This includes any results shown under "Insights".
+
+![image](https://github.com/user-attachments/assets/899ccb68-af18-4ed0-b54b-c2d4d17a6e5f)
+
+To set tags for a team:
+
+1. Locate the team under "Teams".
+2. Click the bullets on the top right of the team box and click "Edit".
+3. Add or remove the tags for this team with the field in the form.
+
+![image](https://github.com/user-attachments/assets/8f471707-d5d3-4bc3-9584-61b64a1cb57e)
 
 ## 5. Adding new teams
 
@@ -136,9 +137,14 @@ Each row in the table shows a participant:
 
 ℹ️ **Tip**: _If you notice many warnings for your participants, this likely indicates that participants don't trust the survey, surveying platforms like Columinity, or your intentions. Treat this as a clear sign that a good conversation about these concerns is needed before you proceed_.
 
-## 8. Deleting and archiving teams
+## 8. Removing and archiving teams
 
+You can remove or archive teams that are no longer relevant to your Teams Dashboard. To do so, locate the team, click the three dots, and choose between "Remove" or "Archive":
 
+- **Removal**: This unlinks the team from this Teams Dashboard and reverts it to the free plan. This removes the team from your license and creates space for a new team. No data about this team is lost with this operation, and the team can always be readded to the Teams Dashboard (see "Adding existing teams" earlier in this guide). These teams can continue to use Columinity, but their data is no longer accessible to you, and any paid features will be disabled.
+- **Archive**: Archive a team to retain its data in your Teams Dashboard but remove it from your license. Archival makes the team and its snapshots entirely read-only, meaning no new snapshots can be added, and existing snapshots can't be modified. This process is one-way and cannot be reversed. Archival is useful when the team has disbanded or stopped, and you don't want to lose the data for benchmarking purposes.
+
+![image](https://github.com/user-attachments/assets/68528e63-948d-4a67-ae79-5ca4f582df13)
 
 ## 9. Managing users
 [ WRITE ]
