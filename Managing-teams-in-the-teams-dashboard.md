@@ -146,12 +146,8 @@ You can remove or archive teams that are no longer relevant to your Teams Dashbo
 
 ![image](https://github.com/user-attachments/assets/68528e63-948d-4a67-ae79-5ca4f582df13)
 
-## 9. Managing users
+## 9. Exporting data
 [ WRITE ]
-
-## 10. Exporting data
-[ WRITE ]
-
 
 ## Next steps
 
