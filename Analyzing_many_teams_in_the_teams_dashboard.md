@@ -19,13 +19,14 @@ Columinity provides powerful insights into patterns across many teams in your or
 2. Log in with your credentials.
 3. If you can access multiple Teams Dashboards, choose the relevant one.
 
-### Teams, snapshots ,and scientific models
+## 2. Teams, snapshots, and scientific models
 
 Teams typically and ideally run multiple surveys over time to track their improvements. Each survey is a _snapshot_, tied to a particular scientific model. We offer several scientific models to help teams become more effective, each focusing on a few core factors and sub-factors. Teams often benefit from multiple models, each offering its perspective on the same team. You can toggle between models with this selector in the header, which effectively filters the entire Teams Dashboard to just the snapshots and results for that model:
 
 ![image](https://github.com/user-attachments/assets/c0180a4d-d65e-44e8-a801-15f750ef45a8)
 
 ## 2. Understanding the overview
+
 Once logged in, you are greeted with the Teams Dashboard overview:
 
 ![image](https://github.com/user-attachments/assets/58fd438c-692f-4c7f-aef7-3842f9d75412)
