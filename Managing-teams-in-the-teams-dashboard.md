@@ -48,7 +48,15 @@ To set tags for a team:
 ![image](https://github.com/user-attachments/assets/8f471707-d5d3-4bc3-9584-61b64a1cb57e)
 
 ## 4. Viewing a team
-[ write ]
+To view a team, click "Teams" in the sidebar and locate the team. Each team has a mini dashboard:
+
+![image](https://github.com/user-attachments/assets/61325cc1-c81b-4a33-b501-a436adc66869)
+
+The mini dashboard shows actualized information for the team:
+
+- The top bar shows the name of the team and any associated tags. The team type is automatically as a tag.
+- The top bar shows a flame icon (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)) _if the team has impeded actions and is requesting help_. Click on the icon to see the actions. 
+- The top bar allows you to edit, remove, or archive the team by clicking the three dots. We describe the removal and archival of teams in more detail later in this guide.
 
 ## 5. Adding new teams
 
@@ -126,6 +134,8 @@ Each row in the table shows a participant:
 ℹ️ **Tip**: _If you notice many warnings for your participants, this likely indicates that participants don't trust the survey, surveying platforms like Columinity, or your intentions. Treat this as a clear sign that a good conversation about these concerns is needed before you proceed_.
 
 ## 8. Deleting and archiving teams
+
+
 
 ## 9. Managing users
 [ WRITE ]
