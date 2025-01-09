@@ -60,8 +60,8 @@ If you choose to pay by credit card or SEPA, you must now provide the payment de
 
 You can change your subscription anytime. There are two ways to do this:
 
-1. Log in to either your Teams Dashboard or Coaching Center (whichever is applicable) and click "My Settings". The choose "Manage subscription". You are redirected to the customer portal where you can modify your subscription.
-2. Go to https://subscriptions.columinity.com and click "Manage subscription". You can just enter the email address where you receive the invoices, and we will send a secure login link to that address to access the customer portal.
+1. Log in to your Teams Dashboard or Coaching Center (whichever is applicable) and click "My Settings". Then, choose "Manage subscription". You are redirected to the customer portal, where you can modify your subscription. If you don't see the option to manage your subscription, it may be because you are not an administrator in your environment or another party manages your Teams Dashboard.
+2. Go to https://subscriptions.columinity.com and click "Manage subscription". You can enter the email address where you receive the invoices, and we will send a secure login link to that address to access the customer portal.
 
 Cancellations take effect at the end of your current period. So, if you cancel, you can continue using Columinity for the remainder of the period (month or year). We don't refund the remaining time. If you add or remove teams, the changes take effect immediately. If you add teams, you will receive an invoice for the difference in the current period. If you remove teams, any remaining time for those teams will go to your balance and be subtracted from future invoices.
 
