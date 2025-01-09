@@ -4,7 +4,7 @@ This step-by-step guide explains how to analyze the results from many teams in t
 
 - Users that are on our "Professional"- or "Enterprise"-plans and have access to the Teams Dashboard.
 
-## ⚠️ Teams should take the lead in analyzing results ⚠️ 
+## ⚠️ Using Columinity is a change initiative, whether you like it or not ⚠️ 
 
 Columinity provides powerful insights into patterns across many teams in your organization. This strength is also a risk. If teams sense that people outside the team are misusing the data, they will start answering the questions in a way that those people want to hear, and Columinity will lose its usefulness. Using Columinity _is_ a change initiative. As with any change initiative, it is necessary to clarify the intent, how it helps people, and who will benefit from it. We recommend you do at least the following:
 
