@@ -49,9 +49,18 @@ If you chose to pay by credit card or SEPA, you must now provide the payment det
 
 1. Enter payment details. We do not store your payment details; Stripe handles all this securely for us. 
 2. Click "Let's go" when you're ready
-3. Your payment method will now be charged. If all goes well, you will be redirected to a confirmation page. Columinity also sends the invoice to the invoice email address provided, and a 'confirmation email' and 'new account email' to the administrative email address provided.
+3. Your payment method will now be charged. If all goes well, you will be redirected to a confirmation page. 
 
 ![image](https://github.com/user-attachments/assets/28e9d1dd-d9ad-42c0-9b03-5d6ec108d356)
 
 ## 4. Setting up your environment
 
+1. Upon completion of the subscription, you should receive two emails at the administrative email you provided:
+   - The first email details your plan and how to get started.
+   - The second email contains a link to set up your administrative account.
+2. If you acquired a "Professional"-plan, you will be greeted with an empty Teams Dashboard. Follow our guide to managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard) to add your new or existing teams. To create user accounts, follow our [guide to managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
+3. If you acquired a "Enterprise"-plan, you will be greeted with an empty Coaching Center. To add Teams Dashboards and teams, follow our guide to [managing organizations and their teams in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). To create user accounts, follow our [guide to managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+
+## Next steps
+
+- [Manage teams and snapshots in the Teams Dashboard]
