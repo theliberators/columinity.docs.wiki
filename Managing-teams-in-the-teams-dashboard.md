@@ -105,11 +105,15 @@ Once the snapshot is created, you are redirected to the snapshot management page
 1. There are two complementary ways to invite team members, stakeholders, and supporters to fill in surveys for your team:
    - The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. To do so, enter their email address and role in the header, click "Add, " or use "Import" to upload a CSV with invitees. To learn how importing works, consult [this short guide](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots).
    - You can also use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. These links are advantageous because you don't need to provide members' email addresses, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
-2. You can edit the snapshot properties you entered in the previous steps by clicking "Edit". The questionnaire type and selected topics can only be changed if no people have participated.
+2. Click "Edit" to edit the snapshot properties you entered in the previous steps. However, you can only change the questionnaire type and selected topics if no one has participated.
 3. You can close the snapshot by clicking "Close". This effectively prevents more participants from joining and is helpful in "freezing" the results.
-4. Click "Remove" to remove the snapshot and all associated data (this can't be reversed).
+4. Click "Remove" to delete the snapshot and all associated data (this action cannot be reversed).
  
 ![image](https://github.com/user-attachments/assets/15aacea4-dca2-45c6-ab16-d40fa493a008)
+
+Once participants start joining the snapshot, the page updates to reflect this:
+
+![image](https://github.com/theliberators/scrumteamsurvey.docs/assets/39433533/0e610ebc-db9a-407f-bf8c-5afac03e7eeb)
 
 
 
