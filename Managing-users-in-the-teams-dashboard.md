@@ -54,11 +54,11 @@ This page shows the following:
 
 Users can be edited or deleted by clicking the three dots to the right of each account. If a user is deleted, their information is purged entirely from Columinity _unless_ a coach account exists for the same email address.
 
-## 4. Multi-factor authentication (MFA)
+## 4. Multi-factor authentication (MFA) ("Enterprise"-plan)
 
 Users on our "Enterprise"-plans can use multi-factor authentication (MFA) to add an extra layer of security to the login flow. At the moment, we support Google Authenticator and similar code apps. If enabled, a user must provide both their login and password _and_ a one-time code from their authenticator app to be able to log in.
 
-![image](https://github.com/user-attachments/assets/f9512426-c62d-488e-8ea0-6cb3814543a8)
+![image](https://githubv.com/user-attachments/assets/f9512426-c62d-488e-8ea0-6cb3814543a8)
 
 ### Enabling MFA
 
@@ -67,7 +67,7 @@ Users on our "Enterprise"-plans can use multi-factor authentication (MFA) to add
 3. Click the three dots on the right and choose "Edit".
 4. For the "Add additional login factor"-field, choose "Yes".
 
-On the next login, the user must configure Google Authenticator (or similar) to be able to continue.
+On the next login, the user must configure Google Authenticator (or similar) to continue.
 
 ### Reseting MFA
 You can reset MFA for a dashboard account if a user 
@@ -76,8 +76,8 @@ You can reset MFA for a dashboard account if a user
 2. Locate the user for whom you want to enable MFA.
 3. Click the three dots on the right and choose "Reset MFA".
 
-On the next login, the user must reconfigure Google Authenticator (or similar) to be able to continue.
+On the next login, the user must reconfigure Google Authenticator (or similar) to continue.
 
-## Single sign-on (SSO)
+## Single sign-on (SSO) ("Enterprise"-plan)
 
-
+Single Sign-On (SSO) is a technology that allows users to access Columinity with their company accounts. This is more convenient and secure because companies can enforce their log-in policies and manage accounts centrally. Columinity supports Single Sign-On for commonly used technologies. SSO is only available as a paid add-on for users on the "Enterprise"-plan. If you like more information, please contact us at [info@columinity.com](mailto:info@columinity.com).
