@@ -30,6 +30,24 @@ Additionally, the following can be branded:
 1. Go to https://coachingcenter.columinity.com.
 2. Log in with your account.
 3. Click "Branding" in the sidebar.
+4. Update the name of this agency or coaching center.
+5. Update the email address that is shown for inquiries.
+6. Update the email address that is shown for support requests.
+7. Set the URL of your company. This is shown in the footers.
+8. Choose a name for the platform. This defaults to 'Columinity', but can be set to something else. The platform name is used in the Team Report, Teams Dashboard, Questionnaire, and Coaching Center. It is also shown in emails. Facilitation guides are only branded if the paid-on for it is acquired on top of your "Enterprise"-plan (contact us for more information). Some occurrences of Columinity, like in this Wiki, are not replaced.
+9. Choose a custom domain (see below).
 
 ![image](https://github.com/user-attachments/assets/bd89d3cc-845e-4b25-989a-b65b80ee8e66)
 
+## 2. Setting a custom domain
+It is possible to provide a custom domain (also a 'vanity domain'). This allows users to come in through your custom domain. Columinity also uses your custom domain where possible. For example, the Coaching Center would be available under coachingcenter.yourdomain.com instead of coachingcenter.columinity.com. 
+
+![image](https://github.com/user-attachments/assets/97a9b833-a393-4347-8d90-715a7902fecc)
+
+To set a custom domain:
+
+1. First, please ensure you own the custom domain and access to its DNS settings.
+2. Follow the instructions in the screenshot, but replace 'yourdomain.com' with the actual custom domain.
+3. Click "Save" when ready.
+
+⚠️ Changes to the custom domain may disrupt users accessing the platform. We recommend changing the custom domain only when the platform is not actively accessed. Use at your own risk. ⚠️ 
