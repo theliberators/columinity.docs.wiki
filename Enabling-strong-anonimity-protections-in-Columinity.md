@@ -1,10 +1,10 @@
-Columinity goes to great lengths to protect the anonymity and privacy of participants. Consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) to learn more. Sometimes, the degree to which teams trust how the data will be used, or Columinity itself, is so low that additional measures may be necessary. This step-by-step guide explains how to do this.
+Columinity goes to great lengths to protect participants' anonymity and privacy. To learn more, consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections). Sometimes, the degree to which teams trust how the data will be used or Columinity itself is so low that additional measures may be necessary. This step-by-step guide explains how to do this.
 
 ## Who is this guide for?
 
 - Teams and organizations where trust in how data is collected and used is very low, and impedes use of Columinity
 
-## 1. Enable low-trust mode
+## How to enable low-trust mode
 Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. It can be turned on and off by a team in their Team Report ("Settings" > "Team Privacy Settings"). When enabled:
 
 - The Teams Dashboard no longer shows the differences in scores with previous snapshots for this team.
