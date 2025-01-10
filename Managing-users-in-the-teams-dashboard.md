@@ -11,14 +11,14 @@ Columinity has two types of accounts:
 - **Dashboard accounts**: These accounts are tied to one Teams Dashboard. They can be administrators with access to all teams in the dashboard or restricted to only selected teams. These accounts are created in the Teams Dashboard.
 - **Coach accounts**: These accounts are tied to a Coaching Center and are only available under the "Enterprise"-plan. Coaches can be administrators and have access to all Teams Dashboards under the Coaching Center or be restricted to only selected Teams Dashboards. These accounts are created in the Coaching Center.
 
-If you are on the "Enterprise" plan, we recommend using dashboard accounts as the default and only creating coach accounts for users who need access to multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of.
-
 The number of teams on your plan limits the number of accounts you can create:
 
 - 2 dashboard users for each licensed team
 - 1 coach for each team licensed (requires "Enterprise")
 
 For the remainder of this guide, we will consider how to manage dashboard users. Consult our [guide on coaches](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center) to manage such accounts.
+
+ℹ️ **Tip**: _If you are on the "Enterprise" plan, we recommend using dashboard accounts as the default and only creating coach accounts for users needing multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of._
 
 ## 1. Viewing dashboard users
 
