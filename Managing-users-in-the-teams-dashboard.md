@@ -70,7 +70,7 @@ Users on our "Enterprise"-plans can use multi-factor authentication (MFA) to add
 On the next login, the user must configure Google Authenticator (or similar) to continue.
 
 ### Reseting MFA
-You can reset MFA for a dashboard account if a user 
+You can reset MFA for a dashboard account:
 
 1. Click "Users".
 2. Locate the user for whom you want to enable MFA.
