@@ -44,11 +44,13 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 ## 4. Review Insights
 
 1. Click "Insights".
-2. You are now greeted with a visual representation of the results of your teams. We will discuss this step by step in the guide below.
+2. You now see a visual with scores. We will go through this step-by-step in the guide below.
 3. The top bar tells you which benchmark is selected ("Most teams in our database").
 4. The top bar also tells you what comparison mode is used and the associated color-coded legend.
 5. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically three months, counting back from today. To review the periods and the teams whose snapshots are included, please feel free to hover over the i-icons in the top bar.
 6. The settings discussed in the previous steps can be changed under "Settings". Please look over our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, review [this guide on how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results).
+
+Now, let's begin making sense of what everything else means.
 
 ## 5. Start with Team Effectiveness
 
