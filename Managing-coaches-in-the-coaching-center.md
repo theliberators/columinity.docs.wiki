@@ -16,9 +16,9 @@ The number of teams on your plan limits the number of accounts you can create:
 - 2 dashboard users for each licensed team
 - 1 coach for each team licensed (requires "Enterprise")
 
-ℹ️ **Tip**: _We recommend using dashboard accounts as the default and only creating coach accounts for users needing multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of._
-
 We will consider how to manage coaches for the remainder of this guide. Consult our [guide on dashboard accounts](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard) to manage such accounts.
+
+ℹ️ **Tip**: _We recommend using dashboard accounts as the default and only creating coach accounts for users needing multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of._
 
 ## 1. Viewing coaches
 
