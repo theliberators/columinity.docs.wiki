@@ -19,8 +19,8 @@
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
 **For Coaching Center**
-- [Managing Teams Dashboards](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-multiple-Teams-Dashboards-in-the-coaching-center) 
-- [Analyzing Teams Dashboards](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-dashboards-with-the-coaching-center)
+- [Managing organizations](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-multiple-Teams-Dashboards-in-the-coaching-center) 
+- [Analyzing organizations](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-dashboards-with-the-coaching-center)
 - [Managing coaches](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
 
