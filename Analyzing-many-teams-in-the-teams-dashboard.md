@@ -46,25 +46,24 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
 1. Click "Insights".
-2. The top bar tells you which benchmark is selected ("Most teams in our database"). The benchmark can be changed under "Settings".
-3. The top bar also tells you what comparison mode is used and the associated color-coded legend. This can be changed under "Settings".
-4. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically 3 months, counting back from today. To review the periods and the teams of which snapshots are included, please feel free to hover over the i-icons in the top bar. Periods can be changed under "Settings". Review our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, you can use the "Team Filter" to narrow down the results to just teams that have the selected tags. Review [this guide how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)
-4. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
-5. Review the sub-factors that contribute to team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55).
+2. The top bar tells you which benchmark is selected ("Most teams in our database").
+3. The top bar also tells you what comparison mode is used and the associated color-coded legend.
+4. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically three months, counting back from today. To review the periods and the teams whose snapshots are included, please feel free to hover over the i-icons in the top bar.
+5. The settings discussed in the previous steps can be changed under "Settings". Please look over our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, review [this guide on how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)
+5. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
+6. Review the sub-factors that contribute to team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55).
 
 ![image](https://github.com/user-attachments/assets/17f776f1-1ce9-443a-b6ac-cb747ea005e1)
 
 ### What it means
 
-- The score for Team Effectiveness (52) reflects the (weighted) average of snapshots from included teams.
- The score is plotted on a scale from 1 to 100. The green bar indicates the range of scores (15-85%). The bar is green because effectiveness has increased by 13 points since the previous period (see header)
-3. The benchmark is currently set to "Most teams in our database". Click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043) to change it. Teams on our paid plans can choose more benchmarks, such as "Most effective teams" or teams from certain sectors, regions, or organization sizes.
-4. The color of the bar for "Your team" indicates whether it is similar to (yellow/orange), lower (red), or higher (green) than the benchmark.
+- The score for Team Effectiveness (52) reflects the (weighted) average of snapshots from included teams. Consult [this guide to understand in detail how this aggregation works](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results). 
+- The green bar behind for Team Effectiveness reflects the 15-85% percentile to indicate the range of scores. A wide range indicates disagreement and/or different perspectives, which means the score has to be interpreted with caution. If the range is wide, a warning message will be shown as a "limitation" in the dialog that opens when you click a factor.
+- The bar for Team Effectiveness is green because the results improved from the previous period (39) by 13 points to the current period (52). Congratulations—teams are becoming more effective! The bar would've been yellow if the results hadn't improved or red when they worsened. This results from the "Comparison Mode" set under "Settings", which is currently set to "Previous period". It can also be set to compare against a selected benchmark, in which case the colors indicate the difference with a benchmark.
+- The four dots below the green bar for Team Effectiveness indicate the freshness of the data. Each dot reflects one month, so this data is several months old. The older the data, the less reliable it is to make informed decisions about what to improve now.
+- Click on the blue circle of Team Effectiveness to get a dialog with details. It includes a definition of the factor, a breakdown of scores by benchmark, teams, and segments, and actionable tips for improving. If there are issues with the data that complicate interpretation, they are shown in the yellow area. In this case, there is one limitation.
 
-
-
-
-You can use this score to see if your interventions are helping your team improve.
+![image](https://github.com/user-attachments/assets/110eb2de-4c2f-4572-ab1a-a777ca3e946d)
 
 ## 4. Review core factors that contribute to Team Effectiveness
 Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
