@@ -11,7 +11,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 - [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
 - [Setting up a survey for your team (repeat scan)](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
 - [Subscribing to Columinity and managing your subscription](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
-- [Enabling strong anonymity protections in Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Enabling-strong-anonimity-protections-in-Columinity) (TBD)
+- [Enabling stronger anonymity protections in Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
 
 For the Teams Dashboard ("Professional"-plan):
 - [Managing teams and snapshots with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
