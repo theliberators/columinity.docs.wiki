@@ -110,9 +110,9 @@ In this final step, we create and track improvement actions. These actions usual
 
 1. Click "Actions".
 2. Create, edit, or delete actions accordingly. Tie each action to one or more factors that you expect will improve because of it. This allows for much better testing of your actions' effectiveness at achieving that. 
-3. Clicking the flame icon marks an action as impeded (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)). This indicates that your team needs help from others, such as management or a coach, to resolve the issue. If your team is on a paid plan, impeded actions will appear in the **Teams Dashboard** so that team coaches and management can act proactively.
+3. Clicking the flame icon marks an action as impeded (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)). This indicates that this team needs help from others, such as management or a coach, to resolve the issue. Impeded actions will appear in the overview of the **Teams Dashboard** so that team coaches and management can act proactively.
 
-![image](https://github.com/user-attachments/assets/3678470e-4010-4b0f-a96c-3add0ea5b04a)
+![image](https://github.com/user-attachments/assets/c0aef9d7-4449-488c-9b04-6d4a5eec5f9a)
 
 ℹ️ Tip: _Many teams use other tools, like JIRA, to manage improvement tickets. With the paid plan, it is possible to export actions (CSV), which could then be imported into JIRA. However, we recommend that teams keep things simple and track model-based improvement actions in Columinity. With the paid plan, actions from all teams are also available in the Teams Dashboard._
 
