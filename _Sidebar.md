@@ -14,7 +14,7 @@
 
 **For Teams Dashboard**
 - [Managing teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
-- [Analyzing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
+- [Analyzing teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
 - [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
