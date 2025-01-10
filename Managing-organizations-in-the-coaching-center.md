@@ -77,4 +77,5 @@ The removal of a Teams Dashboard removes the dashboard and any associated dashbo
 
 ## Next steps
 
-- [Managing coaches in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+- [Analyzing teams across organizations in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)
