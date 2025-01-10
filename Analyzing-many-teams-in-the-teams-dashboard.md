@@ -48,7 +48,7 @@ With Columinity, we want to help your team become **more effective**. Teams are 
 1. Click "Insights".
 2. The top bar tells you which benchmark is selected ("Most teams in our database"). The benchmark can be changed under "Settings".
 3. The top bar also tells you what comparison mode is used and the associated color-coded legend. This can be changed under "Settings".
-4. The results in "Insights" are based on two samples: snapshots from teams in the current period and snapshots from teams in the previous period. Periods are typically 3 months, counting back from today. To review the periods and the teams of which snapshots are included, please feel free to hover over the i-icons in the top bar. This can be changed under "Settings". Consult our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results).
+4. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically 3 months, counting back from today. To review the periods and the teams of which snapshots are included, please feel free to hover over the i-icons in the top bar. Periods can be changed under "Settings". Review our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, you can use the "Team Filter" to narrow down the results to just teams that have the selected tags. Review [this guide how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)
 4. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
 5. Review the sub-factors that contribute to team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55).
 
@@ -56,8 +56,7 @@ With Columinity, we want to help your team become **more effective**. Teams are 
 
 ### What it means
 
-- 
-- The score for Team Effectiveness (52) reflects a range of scores. 
+- The score for Team Effectiveness (52) reflects the (weighted) average of snapshots from included teams.
  The score is plotted on a scale from 1 to 100. The green bar indicates the range of scores (15-85%). The bar is green because effectiveness has increased by 13 points since the previous period (see header)
 3. The benchmark is currently set to "Most teams in our database". Click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043) to change it. Teams on our paid plans can choose more benchmarks, such as "Most effective teams" or teams from certain sectors, regions, or organization sizes.
 4. The color of the bar for "Your team" indicates whether it is similar to (yellow/orange), lower (red), or higher (green) than the benchmark.
