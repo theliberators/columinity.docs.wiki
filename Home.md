@@ -6,6 +6,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 
 # Step-by-step guides
 
+For teams:
 - [Setting up a new survey for a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team)
 - [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
 - [Setting up a survey for your team (repeat scan)](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
