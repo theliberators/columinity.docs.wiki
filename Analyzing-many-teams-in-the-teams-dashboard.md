@@ -41,16 +41,29 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 - **Participation rate**: The average participation rate for snapshots in the current period. This is calculated for all snapshots where a "participation goal" has been set, allowing Columinity to estimate the number of completed participants against the number of expected participants (the goal).
 - The bars for "Responsiveness", "Continuous Improvement" and so on show the average scores, the trend and the 15-85% scoring range on selected factors in the current period. You can change the factors shown here under "Settings". 
 
-## 3. Review Team Effectiveness
+## 4. Review Team Effectiveness
 
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
-1. Click "Report".
-2. Locate the "Team Effectiveness Score" box and review your team's overall score (75). The score is plotted on a scale from 1 to 100.
+1. Click "Insights".
+2. The top bar tells you which benchmark is selected ("Most teams in our database"). The benchmark can be changed under "Settings".
+3. The top bar also tells you what comparison mode is used and the associated color-coded legend. This can be changed under "Settings".
+4. The results in "Insights" are based on two samples: snapshots from teams in the current period and snapshots from teams in the previous period. Periods are typically 3 months, counting back from today. To review the periods and the teams of which snapshots are included, please feel free to hover over the i-icons in the top bar. This can be changed under "Settings". Consult our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results).
+4. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
+5. Review the sub-factors that contribute to team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55).
+
+![image](https://github.com/user-attachments/assets/17f776f1-1ce9-443a-b6ac-cb747ea005e1)
+
+### What it means
+
+- 
+- The score for Team Effectiveness (52) reflects a range of scores. 
+ The score is plotted on a scale from 1 to 100. The green bar indicates the range of scores (15-85%). The bar is green because effectiveness has increased by 13 points since the previous period (see header)
 3. The benchmark is currently set to "Most teams in our database". Click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043) to change it. Teams on our paid plans can choose more benchmarks, such as "Most effective teams" or teams from certain sectors, regions, or organization sizes.
 4. The color of the bar for "Your team" indicates whether it is similar to (yellow/orange), lower (red), or higher (green) than the benchmark.
 
-![image](https://github.com/user-attachments/assets/e7e045fb-0095-4be9-ae07-0bb30e8ad9fe)
+
+
 
 You can use this score to see if your interventions are helping your team improve.
 
