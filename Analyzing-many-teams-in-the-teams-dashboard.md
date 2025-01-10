@@ -57,7 +57,7 @@ Now, let's begin making sense of what everything else means.
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
 1. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
-2. Review the sub-factors that compose team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55). Our algorithm combines the scores of these sub-factors into a score for team effectiveness. Consult this [guide for more detail](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
+2. Review the sub-factors that compose team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55). Our algorithm combines the scores of these sub-factors into a score for team effectiveness. Consult this [guide for more detail](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results).
 
 ![image](https://github.com/user-attachments/assets/0fdf81f6-20f6-4165-84f3-ec38caf7c0d7)
 
