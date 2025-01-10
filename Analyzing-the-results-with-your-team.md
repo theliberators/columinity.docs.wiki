@@ -159,7 +159,7 @@ Now that you have completed the scan, analyzed the results, and identified impro
 
 ℹ️ Tip: _If you repeat the scan later and measure the same topics, Columinity will show the changes for each factor. If you measure only a subset of factors again, Columinity will only show the changes for the re-scanned factors. You can also merge snapshots from the past 12 months and use the most recent data for each factor under "Settings" ("Combine snapshots")._
 
-## 10. Next steps
+## Next steps
 
 - [Setting up a repeat survey for an existing team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
 - [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
