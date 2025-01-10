@@ -95,27 +95,18 @@ With this in mind, let's review the high-level results. The examples will use th
 
 The arrows between the core factors reflect the effects we've found across them in our [academic research](https://columinity.com/research). The thicker the line, the stronger the effect. So, Stakeholder Concern has a strong positive impact on Team Effectiveness. Continuous Improvement, in turn, has a strong effect on Stakeholder Concern. On the other hand, Team Autonomy has a small impact on Stakeholder Concern, but a much stronger one on Continuous Improvement. Team Autonomy improves the ability of teams to improve continuously, which in turn improves Stakeholder Concern and Team Effectiveness. These arrows offer an advanced way to think about what you want to improve first.
 
-## 6. Review badges to celebrate successes
-Columinity awards badges to your team for specific accomplishments. Click "Report" to view the badges in the right sidebar. Click on a badge to see why you earned it or how you can earn it. Badges can be gained and lost over time:
-
-![image](https://github.com/user-attachments/assets/7c3f1e8d-2518-46bc-837f-b9873ed662be)
-
-ℹ️ **Tip**: _Make a habit of celebrating new and relevant badges with your team. Teams often focus so much on what isn't going well that they forget to celebrate what is going well._
-
-## 7. Review tips for improvement actions
+## 6. Review tips for improvement actions
 The first step in continuous improvement is to know what needs improvement. The second step is discovering how to improve, which is often more challenging. Columinity helps you in both areas. The previous steps helped you identify where issues exist. In this step, we review how Columinity helps you by suggesting actionable improvements:
 
 1. Click "Tips".
 2. Review the tips suggested by Columinity. The tips are grouped by factor and sorted by their expected impact (on a scale from 0 - 100). The impact scores take the model-based effect into account, as well as trends in the results. A detailed explanation is [provided here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated).
 3. Each tip includes insights from research (expand with "+") and concrete improvement actions (expand with "+"). We always include three broad strategies for improving, followed by a handful of quick tips that are easy to start with. Most tips also include a selection of facilitation guides for self-run team workshops to focus on improving this factor.
-4. We always recommend that teams do what makes sense to them. You know your team much better than Columinity ever can, so use tips that seem useful and relevant to you and discard others.
+4. We always recommend taking the tips as inspiration. Do what seems right, but don't worry if you deviate from the tips. Columinity's algorithm only knows so much about your teams and the context in which they operate.
 
 ![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
 
-ℹ️ _Tip: The free version of Columinity is limited to three tips, hides facilitation guides, and limits to one quick tip per factor). Your team can unleash full feedback if your organization acquires a paid plan._
-
-## 8. Create improvement actions
-In this final step, we create and track improvement actions. These actions typically result from the analysis you conduct with your team. If a new scan is performed a month or two later, we can assess the effectiveness of these actions and adjust accordingly.
+## 7. Create improvement actions
+In this final step, we create and track improvement actions. These actions usually result from the analysis you conduct together. If a new scan is performed a month or two later, we can assess the effectiveness of these actions and adjust accordingly.
 
 1. Click "Actions".
 2. Create, edit, or delete actions accordingly. Tie each action to one or more factors that you expect will improve because of it. This allows for much better testing of your actions' effectiveness at achieving that. 
