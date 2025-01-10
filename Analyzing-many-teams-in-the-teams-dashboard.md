@@ -115,6 +115,29 @@ In this final step, we create and track improvement actions. These actions usual
 
 ![image](https://github.com/user-attachments/assets/c0aef9d7-4449-488c-9b04-6d4a5eec5f9a)
 
+## 9. Exporting data
+
+Columinity offers several exports of data. Exports are always comma-separated files (CSV).
+
+1. To download the data under "Insights" in the form of a CSV:
+   - Click "Insights".
+   - Click "Export".
+   - Select a date range, a summary period, and a benchmark and export the results as CSV.
+2. To download participation rate data:
+   - Click "Teams".
+   - Click "Tools".
+   - Click "Export".
+   - In the dialog, choose "Export" for "Export participation report".
+3. To download team summaries:
+   - Click "Teams".
+   - Click "Tools".
+   - Click "Export".
+   - In the dialog, choose "Export" for "Export team summaries".
+
+ℹ️ **Tip**: _Exports help integrate Columinity into your ecosystem. You can import the files into PowerBI, Excel, SPSS, or other tooling_.
+
+![image](https://github.com/user-attachments/assets/e4971427-a4a6-49b3-bab0-dde5afcf120b)
+
 ## Next steps
 
 - [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
