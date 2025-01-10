@@ -13,14 +13,14 @@
 - [Enabling stronger anonymity protections](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
 
 **For Teams Dashboard**
-- [Managing teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
-- [Analyzing teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
-- [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
+- [Managing teams](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
+- [Analyzing teams](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
+- [Managing users](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
 **For Coaching Center**
-- [Managing Teams Dashboards in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-multiple-Teams-Dashboards-in-the-coaching-center) 
-- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+- [Managing Teams Dashboards](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-multiple-Teams-Dashboards-in-the-coaching-center) 
+- [Managing coaches](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
 
 # Security
