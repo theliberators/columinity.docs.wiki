@@ -15,12 +15,13 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 
 For the Teams Dashboard ("Professional"-plan):
 - [Managing teams and snapshots with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
-- [Analyzing many teams with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
+- [Analyzing teams with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
 - [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
 For the Coaching Center ("Enterprise"-plan):
 - [Managing teams across organizations in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-multiple-Teams-Dashboards-in-the-coaching-center)
+- [Analyzing Teams Dashboards with the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-dashboards-with-the-coaching-center)
 - [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
 - [Apply your Company Brand to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Apply-company-branding-to-columinity) (TBD)
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
