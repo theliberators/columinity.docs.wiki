@@ -15,7 +15,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 
 For the Teams Dashboard ("Professional"-plan):
 - [Managing teams and snapshots with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
-- [Analyzing many teams with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing_many_teams_in_the_coaching_center)
+- [Analyzing many teams with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
 - [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
 
