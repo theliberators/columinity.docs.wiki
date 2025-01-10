@@ -71,7 +71,7 @@ With Columinity, we want to help your team become **more effective**. Teams are 
 
 ![image](https://github.com/user-attachments/assets/110eb2de-4c2f-4572-ab1a-a777ca3e946d)
 
-## 5. Review core factors that contribute to Team Effectiveness
+## 6. Review core factors that contribute to Team Effectiveness
 
 Team Effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
 
@@ -95,7 +95,7 @@ With this in mind, let's review the high-level results. The examples will use th
 
 The arrows between the core factors reflect the effects we've found across them in our [academic research](https://columinity.com/research). The thicker the line, the stronger the effect. So, Stakeholder Concern has a strong positive impact on Team Effectiveness. Continuous Improvement, in turn, has a strong effect on Stakeholder Concern. On the other hand, Team Autonomy has a small impact on Stakeholder Concern, but a much stronger one on Continuous Improvement. Team Autonomy improves the ability of teams to improve continuously, which in turn improves Stakeholder Concern and Team Effectiveness. These arrows offer an advanced way to think about what you want to improve first.
 
-## 6. Review tips for improvement actions
+## 7. Review tips for improvement actions
 The first step in continuous improvement is to know what needs improvement. The second step is discovering how to improve, which is often more challenging. Columinity helps you in both areas. The previous steps helped you identify where issues exist. In this step, we review how Columinity helps you by suggesting actionable improvements:
 
 1. Click "Tips".
@@ -105,7 +105,7 @@ The first step in continuous improvement is to know what needs improvement. The 
 
 ![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
 
-## 7. Create improvement actions
+## 8. Create improvement actions
 In this final step, we create and track improvement actions. These actions usually result from the analysis you conduct together. If a new scan is performed a month or two later, we can assess the effectiveness of these actions and adjust accordingly.
 
 1. Click "Actions".
