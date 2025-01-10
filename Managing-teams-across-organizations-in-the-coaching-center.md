@@ -50,12 +50,12 @@ Columinity allows teams to apply multiple scientific models to their work, each 
 2. Click "New organization".
 3. In the form, provide a name for the new organization.
 4. Add an email address on which the organization can be contacted.
-5. Provide a limit to the number of teams created in this Teams Dashboard. This field effectively assigns team licenses from your "Enterprise"-plan to this Teams Dashboard. So, if you are licensed for 100 teams, you can assign up to 100 teams to this Teams Dashboard.
-6. Choose to onboard the organization yourself or let us do it. If we do it, Columinity sends a welcome email to the field provided at 4. and creates an administrative dashboard account for that email address.
+5. Provide a limit to the number of teams created in this Teams Dashboard. This field effectively assigns team licenses from your "Enterprise"-plan to this Teams Dashboard. So, if you are licensed for 100 teams, you can assign up to 100 teams to this Teams Dashboard. If you have no more teams available, you can either decrease the number of team licenses assigned to other Teams Dashboard or extend your license volume.
+6. Choose to onboard the organization yourself or let us do it. If we do, Columinity will send a welcome email to the field provided at step 4 and create an administrative dashboard account for that email address. If you decide to onboard yourself, you can manually create administrative accounts in the new Teams Dashboard or skip this step if people from that organization won't log in.
 
 ![image](https://github.com/user-attachments/assets/2001bcd3-0943-4ed3-9fb0-bc9f1f72022c)
 
-
+## 5. 
 
 
 ## 9. Exporting team data
@@ -72,4 +72,4 @@ Columinity offers several exports of team data. Exports are always comma-separat
 
 ## Next steps
 
-- [Analyzing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
+- [Managing coaches in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
