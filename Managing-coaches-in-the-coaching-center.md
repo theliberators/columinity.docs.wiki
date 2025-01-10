@@ -57,7 +57,7 @@ Coaches can be edited or deleted by clicking the three dots to the right of each
 
 Multi-factor authentication (MFA) is required to add an extra layer of security to the login flow. At the moment, we support Google Authenticator and similar code apps. If enabled, coaches must provide their login and password and a one-time code from their authenticator app to log in.
 
-![image](https://githubv.com/user-attachments/assets/f9512426-c62d-488e-8ea0-6cb3814543a8)
+![image](https://github.com/user-attachments/assets/838bb468-c2ce-49a8-a662-05fb4591ee49)
 
 ### Enabling MFA
 
