@@ -119,16 +119,16 @@ In this final step, we create and track improvement actions. These actions usual
 
 Columinity offers several exports of data. Exports are always comma-separated files (CSV).
 
-1. To download the data under "Insights" in the form of a CSV:
+1. To export the data under "Insights" in the form of a CSV:
    - Click "Insights".
    - Click "Export".
    - Select a date range, a summary period, and a benchmark and export the results as CSV.
-2. To download participation rate data:
+2. To export participation rate data (CSV):
    - Click "Teams".
    - Click "Tools".
    - Click "Export".
    - In the dialog, choose "Export" for "Export participation report".
-3. To download team summaries:
+3. To export team summaries (CSV):
    - Click "Teams".
    - Click "Tools".
    - Click "Export".
