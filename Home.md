@@ -21,7 +21,7 @@ For the Teams Dashboard ("Professional"-plan):
 
 For the Coaching Center ("Enterprise"-plan):
 - [Managing teams across organizations in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-multiple-Teams-Dashboards-in-the-coaching-center)
-- [Analyzing Teams Dashboards with the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-dashboards-with-the-coaching-center)
+- [Analyzing Teams Dashboards with the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)
 - [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
 - [Apply your Company Brand to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Apply-company-branding-to-columinity) (TBD)
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
