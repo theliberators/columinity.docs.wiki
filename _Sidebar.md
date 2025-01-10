@@ -43,10 +43,9 @@
 
 # API
 
-- [Getting Started](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
-- [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
 
 # Miscellaneous
 
+- [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
 - [Definitions for exports (.csv)](wiki/Export-File-Definitions)
 <br>
