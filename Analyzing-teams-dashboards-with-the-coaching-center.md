@@ -94,16 +94,14 @@ With this in mind, let's review the high-level results. The examples will use th
 
 The arrows between the core factors reflect the effects we've found across them in our [academic research](https://columinity.com/research). The thicker the line, the stronger the effect. So, Stakeholder Concern has a strong positive impact on Team Effectiveness. Continuous Improvement, in turn, has a strong effect on Stakeholder Concern. On the other hand, Team Autonomy has a small impact on Stakeholder Concern, but a much stronger one on Continuous Improvement. Team Autonomy improves the ability of teams to improve continuously, which in turn improves Stakeholder Concern and Team Effectiveness. These arrows offer an advanced way to think about what you want to improve first.
 
-## 7. Review tips for improvement actions
+## 7. Find facilitation guides in the library
 
-The first step in continuous improvement is to know what needs improvement. The second step is discovering how to improve, which is often more challenging. Columinity helps you in both areas. The previous steps helped you identify where issues exist. In this step, we review how Columinity helps you by suggesting actionable improvements:
+The Coaching Center offers facilitation guides to organize workshops with teams, management, stakeholders, and supporters to get the most out of the data. Each facilitation guide provides a step-by-step process for making sense of the data and developing action for improvement.
 
-1. Click "Tips".
-2. Review the tips suggested by Columinity. The tips are grouped by factor and sorted by their expected impact (on a scale from 0 - 100). The impact scores take the model-based effect into account, as well as trends in the results. A detailed explanation is [provided here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated).
-3. Each tip includes insights from research (expand with "+") and concrete improvement actions (expand with "+"). We always include three broad strategies for improving, followed by a handful of quick tips that are easy to start with. Most tips also include a selection of facilitation guides for self-run team workshops to focus on improving this factor.
-4. We always recommend taking the tips as inspiration. Do what seems right, but don't worry if you deviate from the tips. Columinity's algorithm only knows so much about your teams and the context in which they operate.
+1. Click "Library".
+2. Download applicable workshops (PDF).
 
-![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
+![image](https://github.com/user-attachments/assets/c268f25d-e083-4b19-9ad9-aad07fdc774c)
 
 ## 8. Exporting data
 
