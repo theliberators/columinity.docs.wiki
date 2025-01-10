@@ -160,4 +160,4 @@ Columinity offers several exports of team data. Exports are always comma-separat
 
 ## Next steps
 
-- Analyzing results in the Teams Dashboard
+- [Analyzing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
