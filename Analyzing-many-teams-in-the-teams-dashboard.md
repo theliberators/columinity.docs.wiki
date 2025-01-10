@@ -41,19 +41,23 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 - **Participation rate**: The average participation rate for snapshots in the current period. This is calculated for all snapshots where a "participation goal" has been set, allowing Columinity to estimate the number of completed participants against the number of expected participants (the goal).
 - The bars for "Responsiveness", "Continuous Improvement" and so on show the average scores, the trend and the 15-85% scoring range on selected factors in the current period. You can change the factors shown here under "Settings". 
 
-## 4. Review Team Effectiveness
+## 4. Review Insights
+
+1. Click "Insights".
+2. You are now greeted with a visual representation of the results of your teams. We will discuss this step by step in the guide below.
+3. The top bar tells you which benchmark is selected ("Most teams in our database").
+4. The top bar also tells you what comparison mode is used and the associated color-coded legend.
+5. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically three months, counting back from today. To review the periods and the teams whose snapshots are included, please feel free to hover over the i-icons in the top bar.
+6. The settings discussed in the previous steps can be changed under "Settings". Please look over our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, review [this guide on how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results).
+
+## 5. Start with Team Effectiveness
 
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
-1. Click "Insights".
-2. The top bar tells you which benchmark is selected ("Most teams in our database").
-3. The top bar also tells you what comparison mode is used and the associated color-coded legend.
-4. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically three months, counting back from today. To review the periods and the teams whose snapshots are included, please feel free to hover over the i-icons in the top bar.
-5. The settings discussed in the previous steps can be changed under "Settings". Please look over our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, review [this guide on how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results).
-5. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
-6. Review the sub-factors that compose team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55). The scores of these sub-factors are combined by our algorithm into a score for team effectiveness. Consult this [guide for more detail](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
+1. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
+2. Review the sub-factors that compose team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55). Our algorithm combines the scores of these sub-factors into a score for team effectiveness. Consult this [guide for more detail](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results)
 
-![image](https://github.com/user-attachments/assets/17f776f1-1ce9-443a-b6ac-cb747ea005e1)
+![image](https://github.com/user-attachments/assets/0fdf81f6-20f6-4165-84f3-ec38caf7c0d7)
 
 ### What it means
 
