@@ -27,16 +27,15 @@ Columinity allows teams to apply multiple scientific models to their work, each 
 
 ## 3. Understanding the overview
 
-Once logged in, you are greeted with the Teams Dashboard overview:
+Once logged in, you are greeted with the Coaching Center overview:
 
-![image](https://github.com/user-attachments/assets/58fd438c-692f-4c7f-aef7-3842f9d75412)
+![image](https://github.com/user-attachments/assets/ee4eb3a7-7b66-4959-ad10-80cd02b8f474)
 
 The overview (in blue) at the top shows you essential metrics for the **current period**. The length of the current period defaults to the past 3 months but can be adjusted with "Settings". Remember that a more extended period will naturally include more outdated data. The following metrics are shown:
 
-- **Active teams**: The number of active teams in your Teams Dashboard compared to your available team volume. If you have not reached the available volume, you can continue adding teams until reached.
-- **Recent snapshots**: The number of snapshots started in the current period.
-- **Open actions**: The number of improvement actions created by teams, categorized into "Open", "Done" and "Total".
-- **Due actions**: The number of improvement actions created by teams that are due, meaning their expected completion date has passed. Click the number to see details.
+- **Organizations**: The number of organizations/teams dashboards in your Coaching Center.
+- **Coaches**: The number of coaches in your Coaching Center.
+- **Assigned/licensed teams**: The number of team licenses assigned to Teams Dashboards versus the number in your license.
 - **Team Help Requests**: The number of improvement actions marked by teams as impeded. These are actions that teams are actively asking for help with. Click the number to see details.
 - **Participation rate**: The average participation rate for snapshots in the current period. This is calculated for all snapshots where a "participation goal" has been set, allowing Columinity to estimate the number of completed participants against the number of expected participants (the goal).
 - The bars for "Responsiveness", "Continuous Improvement" and so on show the average scores, the trend and the 15-85% scoring range on selected factors in the current period. You can change the factors shown here under "Settings". 
