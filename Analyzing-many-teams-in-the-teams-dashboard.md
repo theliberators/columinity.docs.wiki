@@ -116,17 +116,7 @@ In this final step, we create and track improvement actions. These actions usual
 
 ℹ️ Tip: _Many teams use other tools, like JIRA, to manage improvement tickets. With the paid plan, it is possible to export actions (CSV), which could then be imported into JIRA. However, we recommend that teams keep things simple and track model-based improvement actions in Columinity. With the paid plan, actions from all teams are also available in the Teams Dashboard._
 
-## 9. Repeat
-Now that you have completed the scan, analyzed the results, and identified improvements, it is time to implement them. We recommend that you repeat the scan (with at least the topics that are issues now) one or two months later. That way, you can see if your improvements worked out and celebrate success or adjust course. 
-
-1. Click "Repeat".
-2. Either repeat now if you're ready or choose "Set reminder" to be notified later.
-
-![image](https://github.com/user-attachments/assets/99776bf9-56ca-4748-a38f-30f244380e30)
-
-ℹ️ Tip: _If you repeat the scan later and measure the same topics, Columinity will show the changes for each factor. If you measure only a subset of factors again, Columinity will only show the changes for the re-scanned factors. You can also merge snapshots from the past 12 months and use the most recent data for each factor under "Settings" ("Combine snapshots")._
-
-## 10. Next steps
+## Next steps
 
 - [Setting up a repeat survey for an existing team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
 - [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
