@@ -41,9 +41,6 @@
 - [How not to fool yourself with statistics](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-not-to-fool-yourself-with-statistics)
 - [Frequenty asked questions & oddities](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions)
 
-# API
-
-
 # Miscellaneous
 
 - [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
