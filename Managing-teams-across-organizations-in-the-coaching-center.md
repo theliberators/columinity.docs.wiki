@@ -42,6 +42,22 @@ Columinity allows teams to apply multiple scientific models to their work, each 
    - The there dots allow you to edit or delete an organization if you are an administrator in the Coaching Center.
    - Click the arrow on the right of each organization to go to their Teams Dashboard.
 
+![image](https://github.com/user-attachments/assets/fabf5fa0-21e2-4683-83c2-67ef904042e7)
+
+## 4. Adding a Teams Dashboard/organization
+
+1. Click "Orgs" in the sidebar.
+2. Click "New organization".
+3. In the form, provide a name for the new organization.
+4. Add an email address on which the organization can be contacted.
+5. Provide a limit to the number of teams created in this Teams Dashboard. This field effectively assigns team licenses from your "Enterprise"-plan to this Teams Dashboard. So, if you are licensed for 100 teams, you can assign up to 100 teams to this Teams Dashboard.
+6. Choose to onboard the organization yourself or let us do it. If we do it, Columinity sends a welcome email to the field provided at 4. and creates an administrative dashboard account for that email address.
+
+![image](https://github.com/user-attachments/assets/2001bcd3-0943-4ed3-9fb0-bc9f1f72022c)
+
+
+
+
 ## 9. Exporting team data
 
 Columinity offers several exports of team data. Exports are always comma-separated files (CSV).
