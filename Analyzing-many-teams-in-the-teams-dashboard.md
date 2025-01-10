@@ -1,4 +1,4 @@
-This step-by-step guide explains how to analyze the results from many teams in the **Teams Dashboard**. A Demo Teams Dashboard is [available here](https://columinity.com/try/b).
+This step-by-step guide explains how to analyze the results from many teams in the **Teams Dashboard**. A Demo Teams Dashboard is [available here](https://columinity.com/try/b). The examples in this guide will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 ## Who is this guide for?
 
@@ -44,7 +44,7 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 ## 4. Review Insights
 
 1. Click "Insights".
-2. You now see a visual with scores. We will go through this step-by-step in the guide below.
+2. You now see a visual with scores. The guide below will walk you through this step-by-step.
 3. The top bar tells you which benchmark is selected ("Most teams in our database").
 4. The top bar also tells you what comparison mode is used and the associated color-coded legend.
 5. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically three months, counting back from today. To review the periods and the teams whose snapshots are included, please feel free to hover over the i-icons in the top bar.
@@ -71,69 +71,25 @@ With Columinity, we want to help your team become **more effective**. Teams are 
 
 ![image](https://github.com/user-attachments/assets/110eb2de-4c2f-4572-ab1a-a777ca3e946d)
 
-## 4. Review core factors that contribute to Team Effectiveness
-Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
+## 5. Review core factors that contribute to Team Effectiveness
+
+Team Effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
 
 With this in mind, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
-1. Click "Report".
-2. Enable "Show range of scores in my team" (this feature is only available on our paid plans).
-3. Below, the "Core Factors" of the scientific model you picked will be visible. You can expand each core factor ("+") to review the sub-factors.
-
-![image](https://github.com/user-attachments/assets/95640671-db62-4665-a65f-24f9cc54be4e)
-
-### What it means
-Let's use the factor "Responsiveness" as an example.
-
-- Click the factor to see its definition.
-- The arrows indicate the scores by the various segments (team members, stakeholders, and supporters):
-  - ![image](https://github.com/user-attachments/assets/7dd9522f-a851-488b-a06c-0f8bff80ba44) Green indicates **team members**. In this case, three team members gave this a score of 65 (on a scale from 1 to 100). The green bar shows the range of scores among team members (15-85% percentile), from 58 to 68. This is a modest spread, which indicates that team members mostly agree.
-  - ![image](https://github.com/user-attachments/assets/990fd395-6b30-4434-8580-6199ebd9cb32) Yellow indicates **stakeholders**. In this case, four stakeholders gave it a score of 64 (on a scale from 1 to 100). The yellow bar shows the substantial score spread, meaning stakeholders have different perspectives. A high spread suggests disagreement or at least different perspectives, so you must interpret the single number cautiously. In such cases, we recommend discussing what caused the spread and identifying if there are real issues underneath.
-  - ![image](https://github.com/user-attachments/assets/d99e7176-6966-46f9-9637-d16bfe8646aa) Red indicates **supporters**. This example does not show scores by supporters.
-- The pink bar ![image](https://github.com/user-attachments/assets/8868e21b-fc44-45e0-bdae-9d56141a03b5) represents the selected benchmarks (15-85% percentiles). To change it, click ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). The benchmark gives you a sense of how your team scores compared to other teams. Because every team is different, we always recommend interpreting this with caution.
-- The arrow next to each factor (
-![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)) shows the change since the previous scan for this team (if any). A small change such as this reflects natural variation and is no need for concern. Larger changes, such as for "Refinement" (-18), are more meaningful. Each large improvement is cause for celebration with your team, particularly if it concerns core factors.
-- Each factor has a yellow, red, or green icon that indicates how it compares (
-![image](https://github.com/user-attachments/assets/ea9e50ae-08fc-4004-b75e-ee10b554ddee) 
-) to either the benchmark or the previous survey for this team, depending on what is set under "What should we compare with" in the settings ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). 
-- The link "How to improve" leads you to actionable tips and improvements to improve this factor with your team.
-
-ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
-
-ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)._
-
-
-
-### A possible interpretation
-We recommend that you look over these results with your team. A facilitation guide is available in the Team Report that shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
-
-1. Team effectiveness has remained constant (delta is 0). The team has not become more or less effective, so any improvement actions we took between surveys have not yet improved our effectiveness.
-2. However, we see improvements in some core factors. Management support has significantly increased (+14), followed by Team Autonomy (+5). Stakeholder Concern has gone up by 3, which is probably not significant. 
-3. While Responsiveness is stable, Continuous Improvement has decreased significantly (-7). This is reflected in most of the subfactors, and the scores for many are also below the benchmark.
-4. Our best bet for improving overall team effectiveness is to invest in Continuous Improvement, particularly in how effectively we learn as a team.
-
-## 5. Review "Insights" to understand how factors interact
-We offer several views in Columinity to analyze your team. In the previous step, we used a tabular overview. Let's consult a visual representation of the same results in this step. This is useful for understanding how factors fit together (based on scientific research) and guiding improvement actions.
-
-1. Click "Insights".
-2. The visualization shows all core factors and subfactors in one overview. If you only see core factors, your browser window is too small. Either enlarge the window or view on a bigger screen to view the whole model.
-
-Below is a screenshot of what you see. This example is based on the Agile/Scrum Team Effectiveness model. If you choose another model, the factors will be different, but the principles will be the same.
-
-![image](https://github.com/user-attachments/assets/24b88b7c-ea0c-4188-b10e-ecee7a94b2af)
+![image](https://github.com/user-attachments/assets/af8db6b7-ad25-4b56-8927-23ce6e870d35)
 
 ### What it means
 
 - Team Effectiveness is shown on the right, in the blue circle. Any analysis should start here and work back through the core factors (circles) and their sub-factors (squares).
-- If you click on a factor, a dialog with the definition, a breakdown by segment, and quick actions will appear.
-- Each factor shows the average score of team members, stakeholders, and supporters (50). Click on the factor to see a breakdown by segment.
-The red bar behind "Continuous Improvement" shows how this score compares to the previous snapshot. The top bar shows a legend for the colors. If you click "Settings," you can compare against a selected benchmark. The colors of the bars and the legend are updated accordingly.
-- The arrow below each shows the difference since the previous snapshot (![image](https://github.com/user-attachments/assets/92b8e3b4-7099-480f-a908-df027799be01)). If no previous snapshot exists, a question mark is shown instead.
-- The dots below the factor reflect how many months ago the data was surveyed (![image](https://github.com/user-attachments/assets/8d05b419-a4ca-4b64-97fb-07041b29eb23)). Each dot reflects one month. The older the data, the less reliable it is for deciding what to do now.
 - Each factor shows relevant improvement actions for this factor created by the team. We will talk about this in more detail below. If any actions are marked as impeded by the team, their number is shown in the orange circle (![image](https://github.com/user-attachments/assets/3217faa6-b20b-4cdf-a81b-e7987b6b1920)). The number of open and completed actions for a factor is shown in the dark circle (![image](https://github.com/user-attachments/assets/f4724732-8ca7-41bb-a5d1-f615b5ffd2ae)). Click on either circle to go directly to the relevant actions.
 - Some factors are measured only among team members (like "Refinement", "Team Morale" or "Sprint Goals"), whereas others are measured only among stakeholders (like "Stakeholders: Team Value"). Other factors are measured across multiple segments of participants, like "Support for Team Autonomy". Consult the breakdown of scores by clicking a factor to understand which groups of participants provided their perspective on it.
 
 ℹ️ **Tip**: _Customize this view with "Settings". These settings are tied to your session and not shared with other visitors. [Consult this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results) to learn more about how the various settings impact the visualization._
+
+ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
+
+ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)._
 
 ### Effects between factors
 
