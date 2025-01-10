@@ -105,19 +105,16 @@ The first step in continuous improvement is to know what needs improvement. The 
 
 ![image](https://github.com/user-attachments/assets/a2f045be-c280-4601-9275-f9976844180e)
 
-## 8. Create improvement actions
+## 8. Managing improvement actions
 In this final step, we create and track improvement actions. These actions usually result from the analysis you conduct together. If a new scan is performed a month or two later, we can assess the effectiveness of these actions and adjust accordingly.
 
 1. Click "Actions".
 2. Create, edit, or delete actions accordingly. Tie each action to one or more factors that you expect will improve because of it. This allows for much better testing of your actions' effectiveness at achieving that. 
 3. Clicking the flame icon marks an action as impeded (![image](https://github.com/user-attachments/assets/0b5363d5-f5b6-44f3-a8cd-24397bcdfa68)). This indicates that this team needs help from others, such as management or a coach, to resolve the issue. Impeded actions will appear in the overview of the **Teams Dashboard** so that team coaches and management can act proactively.
+4. Click "Export" to export the actions in CSV format. This allows import or analyses in other tools. For example, the CSV could be imported into a tool like JIRA.
 
 ![image](https://github.com/user-attachments/assets/c0aef9d7-4449-488c-9b04-6d4a5eec5f9a)
 
-ℹ️ Tip: _Many teams use other tools, like JIRA, to manage improvement tickets. With the paid plan, it is possible to export actions (CSV), which could then be imported into JIRA. However, we recommend that teams keep things simple and track model-based improvement actions in Columinity. With the paid plan, actions from all teams are also available in the Teams Dashboard._
-
 ## Next steps
 
-- [Setting up a repeat survey for an existing team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
-- [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
-- [Managing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
+- [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
