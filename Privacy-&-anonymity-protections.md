@@ -50,16 +50,4 @@ Columinity works best when at least the majority of a team, along with stakehold
 When you choose to let us send invites, it is essential to note that we do not store the actual email addresses you provide. Instead, we store a "hash" of the email address (with SHA256). This is a cryptographically irreversible code that is unique for each e-mail address. So, even we, with full access to the database, cannot reverse a hash back into the original email address. However, we can use the hash to determine whether an email address has participated.
 
 ## Low-trust mode
-Finally, Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. It can be turned on and off by a team in their Team Report ("Settings" > "Team Privacy Settings"). When enabled:
-
-- The Teams Dashboard no longer shows the differences in scores with previous snapshots for this team.
-- In score breakdowns, the team's name is replaced with 'Anonymized'.
-- The list of invitees for a snapshot is completely anonymized.
-- Access to the Team Report for this team requires a pin code (set by the team).
-
-Once a team has enabled low-trust mode, only they can turn it off (as doing so requires the pin code).
-
-Teams that have it enabled are marked with an icon in the overview:
-![image](https://github.com/user-attachments/assets/1b974620-d631-42fc-a627-7f90ecdc3d88)
-
-If a team turns on low-trust mode, it indicates that teams have concerns about how their data will be used within the organization. Consequently, some functionality may be limited. As only teams can turn this off, we highly recommend directly engaging with teams and their concerns.
+Finally, Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. Consult [this guide how to turn this on](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Enabling-stronger-anonimity-protections-in-Columinity).
