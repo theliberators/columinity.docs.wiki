@@ -23,7 +23,7 @@ For the Coaching Center ("Enterprise"-plan):
 - [Managing teams across organizations in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-organizations-in-the-coaching-center)
 - [Analyzing organizations with the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)
 - [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
-- [Apply your Company Brand to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Apply-company-branding-to-columinity) (TBD)
+- [Apply custom branding](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Apply-company-branding-to-columinity)
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
 
 # Quick Help
