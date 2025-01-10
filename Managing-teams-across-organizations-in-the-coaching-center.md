@@ -75,18 +75,6 @@ Columinity allows teams to apply multiple scientific models to their work, each 
 
 The removal of a Teams Dashboard removes the dashboard and any associated dashboard accounts. The teams in the Teams Dashboard revert to the "Free"-plan, and their data won't be lost. Teams can continue using Columinity, repeat surveys, and so on. Any previous Team Reports will remain accessible to them, although details are hidden 14 days after the Team Report was issued. If a new paid plan is acquired, these teams can be re-linked. Consult [this guide how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard#6-adding-existing-teams).
 
-## 9. Exporting team data
-
-Columinity offers several exports of team data. Exports are always comma-separated files (CSV).
-
-1. Click "Teams" in the sidebar.
-2. Click "Tools", then "Export"
-3. The dialog shows available exports (CSV) and export definitions. 
-
-ℹ️ **Tip**: _Exports help integrate Columinity into your ecosystem. You can import the files into PowerBI, Excel, SPSS, or other tooling_.
-
-![image](https://github.com/user-attachments/assets/e4971427-a4a6-49b3-bab0-dde5afcf120b)
-
 ## Next steps
 
 - [Managing coaches in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
