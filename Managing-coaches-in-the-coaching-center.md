@@ -11,72 +11,71 @@ Columinity has two types of accounts:
 - **Coach accounts**: These accounts are tied to a Coaching Center. Coaches can be administrators and have access to all Teams Dashboards under the Coaching Center or be restricted to only selected Teams Dashboards. These accounts are created in the Coaching Center.
 - **Dashboard accounts**: These accounts are tied to one Teams Dashboard. They can be administrators with access to all teams in the dashboard or restricted to only selected teams. These accounts are created in the Teams Dashboard.
 
-ℹ️ **Tip**: _We recommend using dashboard accounts as the default and only creating coach accounts for users needing multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of._
-
 The number of teams on your plan limits the number of accounts you can create:
 
 - 2 dashboard users for each licensed team
 - 1 coach for each team licensed (requires "Enterprise")
 
-For the remainder of this guide, we will consider how to manage dashboard users. Consult our [guide on coaches](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center) to manage such accounts.
+ℹ️ **Tip**: _We recommend using dashboard accounts as the default and only creating coach accounts for users needing multiple Teams Dashboards. This conservative strategy maximizes the limits (below) and prevents users from accidentally gaining access to environments that they aren't part of._
 
-## 1. Viewing dashboard users
+We will consider how to manage coaches for the remainder of this guide. Consult our [guide on dashboard accounts](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard) to manage such accounts.
 
-1. Go to https://teamsdashboard.columinity.com to open the relevant Teams Dashboard.
-2. Click "Users" in the sidebar.
-3. You now see a list of users.
+## 1. Viewing coaches
 
-![image](https://github.com/user-attachments/assets/e52ddaf0-8ad7-492a-9e1a-91788820387d)
+1. Go to https://coachingcenter.columinity.com to open the relevant Teams Dashboard.
+2. Click "Coaches" in the sidebar.
+3. You now see a list of coaches.
+
+![image](https://github.com/user-attachments/assets/dce4e2d5-a5e1-4e0a-a18b-8a7176b1f5d0)
 
 This page shows the following:
-- Under "Your users", you can see the dashboard users for this Teams Dashboard. 
-- Under "Your coaches", you can see any coach accounts with access to this Teams Dashboard. If no coaches have access, this list isn't visible.
-- For each dashboard account, we show the following:
+- Under "Your coaches", you can see the coaches for this Coaching Center. 
+- For each coach, we show the following:
   - A user avatar (can be set by each user in their user profile)
   - The name of the account
   - A crown icon is shown when the user is an administrator.
-  - A shield icon is shown when the user has Multi-Factor Authentication (MFA) enabled.
-  - On the right of each account, we show the teams the user has access to and management options (the three dots).
+  - A shield icon is shown when the user has enabled Multi-Factor Authentication (MFA).
+  - On the right of each account, we show the Teams Dashboards the user can access and management options (the three dots).
 
-## 2. Adding a user
+## 2. Adding a coach
 
-1. Click "New" to add a new user.
-2. In the form, provide the email address for the account.
+1. Click "New" to add a new coach.
+2. In the form, provide the email address for the account. If the email is already associated with an existing coach, you can invite them instead.
 3. Provide a user name.
-4. Set the permissions. If a user is an administrator, they have full access to this Teams Dashboard. If they are tied to specific teams, they can only manage those teams.
-5. Choose an account type. This is only available for Teams Dashboards under an "Enterprise"-plan and for clients with Single Sign-On (SSO) enabled. Otherwise, this field defaults to "Normal account".
-6. Select whether an additional login factor is required for extra security. This option is only available for Teams Dashboards under an "Enterprise" plan.
+4. Set the permissions. If a coach is an administrator, they have full access to this Coaching Center and all Teams Dashboards. Otherwise, a coach can only access and manage the selected Teams Dashboards.
+5. Select an account type. This field is only available for customers with Single Sign-On (SSO) enabled. Otherwise, it defaults to "Normal account."
+6. Select whether an additional login factor is required for extra security.
 7. Click "Save" if you're ready.
 
-![image](https://github.com/user-attachments/assets/9e96b4c9-ec72-4428-8862-433add7f8f45)
+![image](https://github.com/user-attachments/assets/c736ad58-fd61-408a-b096-5da1ae3f7830)
 
-## 3. Editing and deleting users
+## 3. Editing and deleting coaches
 
-Users can be edited or deleted by clicking the three dots to the right of each account. If a user is deleted, their information is purged entirely from Columinity _unless_ a coach account exists for the same email address.
+Coaches can be edited or deleted by clicking the three dots to the right of each account. If a coach is deleted, their information is purged entirely from Columinity _unless_ they are also associated with other coaching centers.
 
-## 4. Multi-factor authentication (MFA) ("Enterprise"-plan)
+## 4. Multi-factor authentication (MFA)
 
-Users on our "Enterprise"-plans can use multi-factor authentication (MFA) to add an extra layer of security to the login flow. At the moment, we support Google Authenticator and similar code apps. If enabled, a user must provide both their login and password _and_ a one-time code from their authenticator app to be able to log in.
+Multi-factor authentication (MFA) is required to add an extra layer of security to the login flow. At the moment, we support Google Authenticator and similar code apps. If enabled, coaches must provide their login and password and a one-time code from their authenticator app to log in.
 
 ![image](https://githubv.com/user-attachments/assets/f9512426-c62d-488e-8ea0-6cb3814543a8)
 
 ### Enabling MFA
 
-1. Click "Users".
-2. Locate the user for whom you want to enable MFA.
+1. Click "Coaches".
+2. Locate the coach for whom you want to enable MFA.
 3. Click the three dots on the right and choose "Edit".
 4. For the "Add additional login factor"-field, choose "Yes".
 
-On the next login, the user must configure Google Authenticator (or similar) to continue.
+On the next login, the coach must configure Google Authenticator (or similar) to continue.
 
 ### Reseting MFA
-You can reset MFA for a dashboard account if a user 
+You can reset MFA for a coach:
 
-1. Click "Users".
-2. Locate the user for whom you want to enable MFA.
+1. Click "Coaches".
+2. Locate the coach for whom you want to enable MFA.
 3. Click the three dots on the right and choose "Reset MFA".
 
-On the next login, the user must reconfigure Google Authenticator (or similar) to continue.
+On the next login, the coach must reconfigure Google Authenticator (or similar) to continue.
 
 ## 5. Single sign-on (SSO) ("Enterprise"-plan)
 
