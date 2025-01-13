@@ -7,7 +7,7 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 
 ## 1. Start the wizard
 
-ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
+ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
 1. Go to https://questionnaire.columinity.com. It is also possible to create a new team directly from the Teams Dashboard if your company is on a paid plan, but we'll assume the wizard in this go. 
 2. Click "Start" to begin.
@@ -99,7 +99,7 @@ Finally, review the settings under "Summary" make any changes you want, and clic
 
 ## Next steps
 
-- [Analyze the results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
-- [Setting up a repeat scan for your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
-- [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
-- [Managing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
+- [Analyze the results with your team](https://columinity.com/wiki/Analyzing-the-results-with-your-team)
+- [Setting up a repeat scan for your team](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Subscribing to Columinity](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
+- [Managing many teams in the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)

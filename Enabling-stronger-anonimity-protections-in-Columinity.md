@@ -1,4 +1,4 @@
-Columinity goes to great lengths to protect participants' anonymity and privacy. To learn more about our default strategies, consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections). Sometimes, the degree to which teams trust how the data will be used or Columinity itself is so low that additional measures may be necessary. This step-by-step guide explains how to do this.
+Columinity goes to great lengths to protect participants' anonymity and privacy. To learn more about our default strategies, consult [this page](https://columinity.com/wiki/Privacy-&-anonymity-protections). Sometimes, the degree to which teams trust how the data will be used or Columinity itself is so low that additional measures may be necessary. This step-by-step guide explains how to do this.
 
 ## Who is this guide for?
 

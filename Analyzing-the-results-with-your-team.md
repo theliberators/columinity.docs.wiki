@@ -10,7 +10,7 @@ Columinity is designed for teams, and the Team Report data is theirs. If teams s
 
 1. Before starting with Columinity, create buy-in with teams and schedule a team workshop to analyze the results. A facilitation guide can be downloaded in the Team Report (in the box "Interpret the results together") and other places.
 2. Create work agreements about who - beyond the team - can access the Team Report. This can be enforced by setting a "Team Pincode" in the Team Report under "Settings" > "Team settings/privacy".
-3. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this.
+3. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this.
 4. Create a plan/structure for what happens after you've done the first survey. Will more surveys be run? Will other teams be involved? How will new teams be introduced?
 
 ## 1. Go to your Team Report
@@ -78,9 +78,9 @@ Let's use the factor "Responsiveness" as an example.
 ) to either the benchmark or the previous survey for this team, depending on what is set under "What should we compare with" in the settings ![image](https://github.com/user-attachments/assets/0fc07f03-3e39-4167-858c-2fe6beacc043). 
 - The link "How to improve" leads you to actionable tips and improvements to improve this factor with your team.
 
-ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
+ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://columinity.com/wiki/How-Statistical-Settings-impact-the-results)._
 
-ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)._
+ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://columinity.com/wiki/How-the-questionnaire-links-to-factors)._
 
 
 
@@ -113,7 +113,7 @@ The red bar behind "Continuous Improvement" shows how this score compares to the
 - Each factor shows relevant improvement actions for this factor created by the team. We will talk about this in more detail below. If any actions are marked as impeded by the team, their number is shown in the orange circle (![image](https://github.com/user-attachments/assets/3217faa6-b20b-4cdf-a81b-e7987b6b1920)). The number of open and completed actions for a factor is shown in the dark circle (![image](https://github.com/user-attachments/assets/f4724732-8ca7-41bb-a5d1-f615b5ffd2ae)). Click on either circle to go directly to the relevant actions.
 - Some factors are measured only among team members (like "Refinement", "Team Morale" or "Sprint Goals"), whereas others are measured only among stakeholders (like "Stakeholders: Team Value"). Other factors are measured across multiple segments of participants, like "Support for Team Autonomy". Consult the breakdown of scores by clicking a factor to understand which groups of participants provided their perspective on it.
 
-ℹ️ **Tip**: _Customize this view with "Settings". These settings are tied to your session and not shared with other visitors. [Consult this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results) to learn more about how the various settings impact the visualization._
+ℹ️ **Tip**: _Customize this view with "Settings". These settings are tied to your session and not shared with other visitors. [Consult this page](https://columinity.com/wiki/How-Statistical-Settings-impact-the-results) to learn more about how the various settings impact the visualization._
 
 ### Effects between factors
 
@@ -130,7 +130,7 @@ Columinity awards badges to your team for specific accomplishments. Click "Repor
 The first step in continuous improvement is to know what needs improvement. The second step is discovering how to improve, which is often more challenging. Columinity helps you in both areas. The previous steps helped you identify where issues exist. In this step, we review how Columinity helps you by suggesting actionable improvements:
 
 1. Click "Tips".
-2. Review the tips suggested by Columinity. The tips are grouped by factor and sorted by their expected impact (on a scale from 0 - 100). The impact scores take the model-based effect into account, as well as trends in the results. A detailed explanation is [provided here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-impact-score-is-calculated).
+2. Review the tips suggested by Columinity. The tips are grouped by factor and sorted by their expected impact (on a scale from 0 - 100). The impact scores take the model-based effect into account, as well as trends in the results. A detailed explanation is [provided here](https://columinity.com/wiki/How-the-impact-score-is-calculated).
 3. Each tip includes insights from research (expand with "+") and concrete improvement actions (expand with "+"). We always include three broad strategies for improving, followed by a handful of quick tips that are easy to start with. Most tips also include a selection of facilitation guides for self-run team workshops to focus on improving this factor.
 4. We always recommend that teams do what makes sense to them. You know your team much better than Columinity ever can, so use tips that seem useful and relevant to you and discard others.
 
@@ -161,6 +161,6 @@ Now that you have completed the scan, analyzed the results, and identified impro
 
 ## Next steps
 
-- [Setting up a repeat survey for an existing team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
-- [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
-- [Managing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
+- [Setting up a repeat survey for an existing team](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Subscribing to Columinity](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
+- [Managing many teams in the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)

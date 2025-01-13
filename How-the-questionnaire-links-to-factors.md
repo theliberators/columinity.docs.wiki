@@ -8,8 +8,8 @@ Sometimes, teams want to learn exactly how each question connect with each facto
 
 ## Models
 
-- [Agile/Scrum Team Effectiveness Model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors#https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
-- [Teamwork Quality Model](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
+- [Agile/Scrum Team Effectiveness Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#https://columinity.com/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
+- [Teamwork Quality Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
 
 
 ## Agile/Scrum Team Effectiveness Model

@@ -23,7 +23,7 @@ To review the available features per plan in more detail, [please consult our su
 3. Choose the plan duration. Yearly plans are cheaper but offer less flexibility because we don't refund the time left on your plan if you cancel before the end.
 4. Choose the plan and click "Join plan". 
    - You can also view a demo environment by clicking "Try demo". 
-   - The "Free" plan immediately initiates setting up a new team. [Follow this guide to do so](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team).
+   - The "Free" plan immediately initiates setting up a new team. [Follow this guide to do so](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team).
    - The "Professional"- and "Enterprise"-plans take you to the sign-up flow to set up your account and payment. The guide below assumes you picked one of both.
 
 ![image](https://github.com/user-attachments/assets/faad96b4-9c51-44b9-8b38-ec3da664fc14)
@@ -68,9 +68,9 @@ Cancellations take effect at the end of your current period. So, if you cancel, 
 ## Next steps
 
 If you acquired a "Professional"-plan, you will be greeted with an empty Teams Dashboard. 
-- [Managing teams and snapshots in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard). 
-- [Manage users users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard).
+- [Managing teams and snapshots in the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard). 
+- [Manage users users in the Teams Dashboard](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard).
 
 If you acquired an "Enterprise"-plan, you will be greeted with an empty Coaching Center. 
-- [Managing organizations and their teams in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). 
-- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center).
+- [Managing organizations and their teams in the Coaching Center](https://columinity.com/wiki/Managing_organizations_and_their_teams_in_the_coaching_center). 
+- [Managing coaches in the Coaching Center](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center).

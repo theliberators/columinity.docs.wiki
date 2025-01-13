@@ -73,9 +73,9 @@ Columinity allows teams to apply multiple scientific models to their work, each 
 4. Click "Remove". This option is unavailable when you don't have administrative permissions.
 5. Confirm removal or cancel.
 
-The removal of a Teams Dashboard removes the dashboard and any associated dashboard accounts. The teams in the Teams Dashboard revert to the "Free"-plan, and their data won't be lost. Teams can continue using Columinity, repeat surveys, and so on. Any previous Team Reports will remain accessible to them, although details are hidden 14 days after the Team Report was issued. If a new paid plan is acquired, these teams can be re-linked. Consult [this guide how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard#6-adding-existing-teams).
+The removal of a Teams Dashboard removes the dashboard and any associated dashboard accounts. The teams in the Teams Dashboard revert to the "Free"-plan, and their data won't be lost. Teams can continue using Columinity, repeat surveys, and so on. Any previous Team Reports will remain accessible to them, although details are hidden 14 days after the Team Report was issued. If a new paid plan is acquired, these teams can be re-linked. Consult [this guide how to do this](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard#6-adding-existing-teams).
 
 ## Next steps
 
-- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
-- [Analyzing teams across organizations in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)
+- [Managing coaches in the Coaching Center](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center)
+- [Analyzing teams across organizations in the Coaching Center](https://columinity.com/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)

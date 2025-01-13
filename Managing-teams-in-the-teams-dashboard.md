@@ -89,7 +89,7 @@ Teams often try Columinity on our "Free"-plan before a subscription is acquired.
 
 Once you've created the new team, you can start the first survey snapshot to establish a baseline.
 
-ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
+ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
 1. Click "Teams" in the sidebar to see the teams.
 2. Locate the team for which you want to start a snapshot.
@@ -115,7 +115,7 @@ Columinity is designed to let teams self-manage their snapshots. They can do so 
 Once the snapshot is created, you are redirected to the snapshot management page. You can also reach it by locating the team under "Teams", locate the new snapshot underneath it and clicking "![image](https://github.com/user-attachments/assets/11912aa2-e345-4549-89c5-6bf363a92922)" followed by "Edit". Here, you have several options:
 
 1. There are two complementary ways to invite team members, stakeholders, and supporters to fill in surveys for your team:
-   - The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. To do so, enter their email address and role in the header, click "Add, " or use "Import" to upload a CSV with invitees. To learn how importing works, consult [this short guide](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots).
+   - The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. To do so, enter their email address and role in the header, click "Add, " or use "Import" to upload a CSV with invitees. To learn how importing works, consult [this short guide](https://columinity.com/wiki/Import-participants-for-snapshots).
    - You can also use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. These links are advantageous because you don't need to provide members' email addresses, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
 2. Click "Edit" to edit the snapshot properties you entered in the previous steps. However, you can only change the questionnaire type and selected topics if no one has participated.
 3. You can close the snapshot by clicking "Close". This effectively prevents more participants from joining and is helpful in "freezing" the results.
@@ -160,4 +160,4 @@ Columinity offers several exports of team data. Exports are always comma-separat
 
 ## Next steps
 
-- [Analyzing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
+- [Analyzing many teams in the Teams Dashboard](https://columinity.com/wiki/Analyzing-many-teams-in-the-teams-dashboard)

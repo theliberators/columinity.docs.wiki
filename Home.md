@@ -7,24 +7,24 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 # Step-by-step guides
 
 For teams:
-- [Setting up a new survey for a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team)
-- [Analyzing results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
-- [Setting up a survey for your team (repeat scan)](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
-- [Subscribing to Columinity and managing your subscription](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
-- [Enabling stronger anonymity protections](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
+- [Setting up a new survey for a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team)
+- [Analyzing results with your team](https://columinity.com/wiki/Analyzing-the-results-with-your-team)
+- [Setting up a survey for your team (repeat scan)](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Subscribing to Columinity and managing your subscription](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
+- [Enabling stronger anonymity protections](https://columinity.com/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
 
 For the Teams Dashboard ("Professional"-plan):
-- [Managing teams and snapshots with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
-- [Analyzing teams with the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard)
-- [Managing users in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-users-in-the-teams-dashboard)
-- [Invite participants for snapshots](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Import-participants-for-snapshots)
+- [Managing teams and snapshots with the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)
+- [Analyzing teams with the Teams Dashboard](https://columinity.com/wiki/Analyzing-many-teams-in-the-teams-dashboard)
+- [Managing users in the Teams Dashboard](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard)
+- [Invite participants for snapshots](https://columinity.com/wiki/Import-participants-for-snapshots)
 
 For the Coaching Center ("Enterprise"-plan):
-- [Managing teams across organizations in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-organizations-in-the-coaching-center)
-- [Analyzing organizations with the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)
-- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
-- [Apply custom branding](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Apply-company-branding-to-columinity)
-- [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
+- [Managing teams across organizations in the Coaching Center](https://columinity.com/wiki/Managing-organizations-in-the-coaching-center)
+- [Analyzing organizations with the Coaching Center](https://columinity.com/wiki/Analyzing-teams-across-organizations-with-the-coaching-center)
+- [Managing coaches in the Coaching Center](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center)
+- [Apply custom branding](https://columinity.com/wiki/Apply-company-branding-to-columinity)
+- [Getting started with our API](https://columinity.com/wiki/Getting-Started-with-the-API)
 
 To start enduring change initiatives with Columinity:
 - [Facilitation guide](https://scrumteamsurvey.org/scrumteamsurvey/assets/workshop.pdf)
@@ -32,5 +32,5 @@ To start enduring change initiatives with Columinity:
 
 # Quick Help
 
-- [Getting seemingly odd results? Check our FAQ](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Frequenty-Asked-Questions)
+- [Getting seemingly odd results? Check our FAQ](https://columinity.com/wiki/Frequenty-Asked-Questions)
 - Or mail to [support@columinity.com](mailto:support@columinity.com)

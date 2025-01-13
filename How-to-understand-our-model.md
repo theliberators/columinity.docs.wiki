@@ -28,4 +28,4 @@ Our model covers the areas that we found to be most relevant to the effectivenes
 
 We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions through [our research](https://arxiv.org/pdf/1801.06475.pdf).
 
-Learn more about how we calculate the results [here](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-calculate-factor-scores).
+Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).

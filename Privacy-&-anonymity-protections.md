@@ -50,4 +50,4 @@ Columinity works best when at least the majority of a team, along with stakehold
 When you choose to let us send invites, it is essential to note that we do not store the actual email addresses you provide. Instead, we store a "hash" of the email address (with SHA256). This is a cryptographically irreversible code that is unique for each e-mail address. So, even we, with full access to the database, cannot reverse a hash back into the original email address. However, we can use the hash to determine whether an email address has participated.
 
 ## Low-trust mode
-Finally, Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. Consult [this guide how to turn this on](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Enabling-stronger-anonimity-protections-in-Columinity).
+Finally, Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. Consult [this guide how to turn this on](https://columinity.com/wiki/Enabling-stronger-anonimity-protections-in-Columinity).

@@ -7,7 +7,7 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
 
 ## 1. Start the wizard
 
-ℹ️ **Tip**: _Inform your team upfront that you will invite them. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
+ℹ️ **Tip**: _Inform your team upfront that you will invite them. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
 1. There are two ways to start the Repeat Wizard:
    - Open the Team Report you received for the previous survey and click "Repeat" in the sidebar.
@@ -19,14 +19,14 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
 
 ## 2. Review information about your team
 
-1. Review the information about your team and update if something has changed. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team) to learn what the fields are for.
+1. Review the information about your team and update if something has changed. Consult the [guide to create a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team) to learn what the fields are for.
 2. Click "Next" if you are ready.
 
 ![image](https://github.com/user-attachments/assets/2a359399-4b05-403b-ab64-3557c1213a62)
 
 ## 3. Review improvement goals
 
-Now it's time to reconsider what you want to achieve with Columinity and your team. We can recommend relevant topics or scientific models if we know your goals. More importantly, Columinity exists to help your team improve continuously, which benefits from a clear goal. Consult the [guide to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#3-choose-improvement-goals) to refresh what improvement goals are for.
+Now it's time to reconsider what you want to achieve with Columinity and your team. We can recommend relevant topics or scientific models if we know your goals. More importantly, Columinity exists to help your team improve continuously, which benefits from a clear goal. Consult the [guide to create a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team#3-choose-improvement-goals) to refresh what improvement goals are for.
 
 1. Review the improvement goals and make any changes you want.
 2. Click "Next" if you are ready.
@@ -47,7 +47,7 @@ Next, choose the scientific model to apply to your team. Columinity offers multi
 
 ## 5. Select topics
 
-With the model selected, you can now fine-tune the topic included in the survey. Consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#5-select-topics) to refresh how topic selection works.
+With the model selected, you can now fine-tune the topic included in the survey. Consult this [guide on how to create a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team#5-select-topics) to refresh how topic selection works.
 
 ![image](https://github.com/user-attachments/assets/c64c7f06-3834-4df9-92ea-858532817df7)
 
@@ -62,7 +62,7 @@ You can now personalize the invitation for the survey. The invitation is shown i
 
 ## 7. Invite team members, stakeholders, and supporters
 
-You can now let us invite participants for you or do so yourself later. To refresh your understanding of how this works, consult this [guide on how to create a new team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters).
+You can now let us invite participants for you or do so yourself later. To refresh your understanding of how this works, consult this [guide on how to create a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters).
 
 ℹ️ **Tip**: _Columinity does not remember the e-mail addresses of prior participants to protect their privacy and anonymity. While inconvenient, it ensures that we store as little information about your team as possible. Our paid plan allows you to use the Teams Dashboard to upload a CSV with invitees, which can be kept up-to-date and reused to simplify invitations._
 
@@ -84,6 +84,6 @@ Finally, review the settings under "Summary" make any changes you want, and clic
 
 ## Next steps
 
-- [Analyze the results with your team](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-the-results-with-your-team)
-- [Subscribing to Columinity](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
-- [Managing many teams in the Teams Dashboard](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-teams-in-the-teams-dashboard)
+- [Analyze the results with your team](https://columinity.com/wiki/Analyzing-the-results-with-your-team)
+- [Subscribing to Columinity](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
+- [Managing many teams in the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)

@@ -10,7 +10,7 @@ Columinity provides powerful insights into patterns across many teams in organiz
 
 1. Before starting with Columinity, create buy-in with teams first.
 2. Create work agreements about who can access the Teams Dashboard.
-3. Review [how we protect anonymity and privacy](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Privacy-&-anonymity-protections) if your teams have questions about this.
+3. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this.
 4. Create a plan/structure for how you will embed this change initiative. Who is leading it? How often do people meet? What happens with the data? 
 
 ## 1. Go to your Coaching Center
@@ -47,7 +47,7 @@ The overview (in blue) at the top shows you essential metrics for the **current 
 3. The top bar tells you which benchmark is selected ("Most teams in our database").
 4. The top bar also tells you what comparison mode is used and the associated color-coded legend.
 5. For this example, the results in "Insights" are based on two samples: snapshots from teams in the current period compared to snapshots from teams in the previous period. Periods are typically three months, counting back from today. To review the periods and the teams whose snapshots are included, please feel free to hover over the i-icons in the top bar.
-6. The settings discussed in the previous steps can be changed under "Settings". Please look over our [guide on statistical settings to learn more](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results). Additionally, review [this guide on how to do this](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results).
+6. The settings discussed in the previous steps can be changed under "Settings". Please look over our [guide on statistical settings to learn more](https://columinity.com/wiki/How-Statistical-Settings-impact-the-results). Additionally, review [this guide on how to do this](https://columinity.com/wiki/How-Statistical-Settings-impact-the-results).
 
 Now, let's begin making sense of what everything else means.
 
@@ -56,13 +56,13 @@ Now, let's begin making sense of what everything else means.
 With Columinity, we want to help your team become **more effective**. Teams are effective when they can satisfy their stakeholders through a work process that is also enjoyable to team members. Team Effectiveness is the starting point for any analysis in Columinity. All the other factors we measure contribute to team effectiveness in one form or another, according to [scientific studies](https://columinity.com/research).
 
 1. Locate the factor "Team Effectiveness" (in blue) to review the average score of your teams (52).
-2. Review the sub-factors that compose team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55). Our algorithm combines the scores of these sub-factors into a score for team effectiveness. Consult this [guide for more detail](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results).
+2. Review the sub-factors that compose team effectiveness, in this case, "Team Morale" (55), "Stakeholder Satisfaction" (52), and "Stakeholders: Team Value" (55). Our algorithm combines the scores of these sub-factors into a score for team effectiveness. Consult this [guide for more detail](https://columinity.com/wiki/How-we-aggregate-results).
 
 ![image](https://github.com/user-attachments/assets/00c2563c-44df-48de-b95a-d7d42f1939bc)
 
 ### What it means
 
-- The score for Team Effectiveness (52) reflects the (weighted) average of snapshots from teams from organizations in the current period. Consult [this guide to understand in detail how this aggregation works](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-we-aggregate-results). 
+- The score for Team Effectiveness (52) reflects the (weighted) average of snapshots from teams from organizations in the current period. Consult [this guide to understand in detail how this aggregation works](https://columinity.com/wiki/How-we-aggregate-results). 
 - The green bar behind for Team Effectiveness reflects the 15-85% percentile to indicate the range of scores. A wide range indicates disagreement and/or different perspectives, meaning the score must be interpreted cautiously. If the range is wide, a warning message will be shown as a "limitation" in the dialog that opens when you click a factor.
 - The bar for Team Effectiveness is green because the results improved from the previous period (39) by 13 points to the current period (52). Congratulations—teams are becoming more effective! The bar would've been yellow if the results hadn't improved or red when they worsened. This results from the "Comparison Mode" set under "Settings", which is currently set to "Previous period". It can also be set to compare against a selected benchmark, in which case the colors indicate the difference with a benchmark.
 - The dots below the green bar for Team Effectiveness indicate the freshness of the data. Each dot represents one month, so this data is several months old. The older the data, the less reliable it is for making informed decisions about what to improve now.
@@ -84,11 +84,11 @@ With this in mind, let's review the high-level results. The examples will use th
 - Each factor shows relevant improvement actions for this factor created by the team. We will talk about this in more detail below. If any actions are marked as impeded by the team, their number is shown in the orange circle (![image](https://github.com/user-attachments/assets/3217faa6-b20b-4cdf-a81b-e7987b6b1920)). The number of open and completed actions for a factor is shown in the dark circle (![image](https://github.com/user-attachments/assets/f4724732-8ca7-41bb-a5d1-f615b5ffd2ae)).
 - Some factors are measured only among team members (like "Refinement", "Team Morale" or "Sprint Goals"), whereas others are measured only among stakeholders (like "Stakeholders: Team Value"). Other factors are measured across multiple segments of participants, like "Support for Team Autonomy". Consult the breakdown of scores by clicking a factor to understand which groups of participants provided their perspective on it.
 
-ℹ️ **Tip**: _Customize this view with "Settings". These settings are tied to your session and not shared with other visitors. [Consult this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results) to learn more about how the various settings impact the visualization._
+ℹ️ **Tip**: _Customize this view with "Settings". These settings are tied to your session and not shared with other visitors. [Consult this page](https://columinity.com/wiki/How-Statistical-Settings-impact-the-results) to learn more about how the various settings impact the visualization._
 
-ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-Statistical-Settings-impact-the-results)._
+ℹ️ **Tip**: _Columinity hides a lot of statistical complexities from you. This can sometimes lead to seemingly counter-intuitive results. If you find something odd, please consult our [FAQ which lists many such scenarios](https://columinity.com/wiki/How-Statistical-Settings-impact-the-results)._
 
-ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://github.com/theliberators/scrumteamsurvey.docs/wiki/How-the-questionnaire-links-to-factors)._
+ℹ️ **Tip**: _If you want to know which questions in the survey link to each factor, please consult [this page](https://columinity.com/wiki/How-the-questionnaire-links-to-factors)._
 
 ### Effects between factors
 
@@ -111,10 +111,10 @@ Columinity offers several exports of data. Exports are always comma-separated fi
    - Click "Insights".
    - Click "Export".
    - Select a date range, a summary period, and a benchmark and export the results as CSV.
-2. Additional exports are available in the various Teams Dashboards. Consult [this guide](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Analyzing-many-teams-in-the-teams-dashboard#9-exporting-data) to use them.
+2. Additional exports are available in the various Teams Dashboards. Consult [this guide](https://columinity.com/wiki/Analyzing-many-teams-in-the-teams-dashboard#9-exporting-data) to use them.
 
 ℹ️ **Tip**: _Exports help integrate Columinity into your ecosystem. You can import the files into PowerBI, Excel, SPSS, or other tooling_.
 
 ## Next steps
 
-- [Managing coaches in the Coaching Center](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Managing-coaches-in-the-coaching-center)
+- [Managing coaches in the Coaching Center](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center)
