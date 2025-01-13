@@ -26,7 +26,6 @@
 - [Getting started with our API](https://github.com/theliberators/scrumteamsurvey.docs/wiki/Getting-Started-with-the-API)
 
 **Enduring change initiatives**
-To start enduring change initiatives with Columinity:
 - [Facilitation guide](https://scrumteamsurvey.org/scrumteamsurvey/assets/workshop.pdf)
 - [How to improve teams with Columinity](https://medium.com/the-liberators/a-guide-on-how-to-improve-your-team-with-columinity-606fc9bf455d)
 
