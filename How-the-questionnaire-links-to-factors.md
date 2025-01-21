@@ -250,3 +250,8 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 |Supporting Leadership       |Supporting Leadership 3    |I frequently interact with this team to learn where they need my support.           |X                |X                   |X          |
 |Support For Team Autonomy   |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.  |X                |X                   |X          |
 |Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
+
+## Agile Mindset Model
+This model is currently in beta. More information will follow soon.
+
+If you have questions about this model or how questions link to factors, please contact us at [info@columinity.com](mailto:info@columinity.com)
