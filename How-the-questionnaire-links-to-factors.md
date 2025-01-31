@@ -1,6 +1,8 @@
 The tables below show how the questions in our questionnaires for team members, stakeholders, and supporters link to the various factors in our model. We omitted questions that serve a technical purpose or are designed to reduce response bias. Some questions depend on the team type (Scrum (software), Scrum (non-software), and generic Agile). 
 
-**IMPORTANT: Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivates, provided you share derivatives under the same BY-NC-SA 4.0 license. What is explicitly not allowed by this license is to use them for direct or indirect commercial use.**
+## License
+
+**Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivates, provided you share derivatives under the same BY-NC-SA 4.0 license. What is explicitly not allowed by this license is to use them for direct or indirect commercial use.**
 
 ## A cautionary note
 
