@@ -17,7 +17,7 @@ Columinity is designed for teams, and the Team Report data is theirs. If teams s
 Open the **Team Report** for the team. The report is available in several ways:
 
 - The person who started the survey receives the report by email if they provide a notification email.
-- Any participating team member received a personalized Team Report upon completing the survey. When they provided an email address, it is also sent there. The Team Report without personal scores can be found by clicking "Invite" in the sidebar and then under "Share team report." 
+- Any participating team member received a personalized Team Report upon completing the survey. When they provide an email address, it is also sent there. The Team Report without personal scores can be found by clicking "Invite" in the sidebar and then under "Share team report." 
 - If you are on a paid plan, you can always find your Team Reports in the Teams Dashboard.
 
 The Demo Team Report we use in this guide is [available here](https://teamreport.columinity.com/snapshot/b0983c9c-39f3-47df-9fd9-b807146e1256/report). It shows:
@@ -85,7 +85,7 @@ Let's use the factor "Responsiveness" as an example.
 
 
 ### A possible interpretation
-We recommend that you look over these results with your team. A facilitation guide is available in the Team Report that shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
+We recommend that you look over these results with your team. A facilitation guide in the Team Report shows exercises on how to do this in a way that maximizes inclusion. Here is one way to read the results:
 
 1. Team effectiveness has remained constant (delta is 0). The team has not become more or less effective, so any improvement actions we took between surveys have not yet improved our effectiveness.
 2. However, we see improvements in some core factors. Management support has significantly increased (+14), followed by Team Autonomy (+5). Stakeholder Concern has gone up by 3, which is probably not significant. 
@@ -98,7 +98,7 @@ We offer several views in Columinity to analyze your team. In the previous step,
 1. Click "Insights".
 2. The visualization shows all core factors and subfactors in one overview. If you only see core factors, your browser window is too small. Either enlarge the window or view on a bigger screen to view the whole model.
 
-Below is a screenshot of what you see. This example is based on the Agile/Scrum Team Effectiveness model. The factors will be different if you choose another model, but the principles will be the same.
+Below is a screenshot of what you see. This example is based on the Agile/Scrum Team Effectiveness model. If you choose another model, the factors will be different, but the principles will be the same.
 
 ![image](https://github.com/user-attachments/assets/24b88b7c-ea0c-4188-b10e-ecee7a94b2af)
 
