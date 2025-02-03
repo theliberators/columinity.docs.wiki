@@ -12,6 +12,7 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 1. Go to https://questionnaire.columinity.com. It is also possible to create a new team directly from the Teams Dashboard if your company is on a paid plan, but we'll assume the wizard in this go. 
 2. Click "Start" to begin.
 3. Review and accept the terms of use.
+4. Choose the "Advanced setup" to see all the steps below. If you want to leave more decisions to us, choose "Quick setup". The "Quick Setup" does not ask for improvement goals, topic selection, personalization and invitees.
 
 ![image](https://github.com/user-attachments/assets/74181366-ab5e-4270-91d1-88bf4d756ff8)
 
