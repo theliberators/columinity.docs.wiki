@@ -13,7 +13,8 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
    - Open the Team Report you received for the previous survey and click "Repeat" in the sidebar.
    - Columinity sends an email reminder to the team's notification address when a reminder is set. To set it, go to "Settings" > "Team Settings" > "Reminder" in the Team Report. Alternatively, a reminder can be set when a survey is created.
 2. Click "Start".
-3. Tell us if you are part of the team or not. Click "Next".
+3. Tell us if you are part of the team or not. 
+4. Choose the "Advanced setup" to see all the steps below. If you want to leave more decisions to us, choose "Quick setup". The "Quick Setup" does not ask for improvement goals, topic selection, personalization and invitees. Click "Next".
 
 ![image](https://github.com/user-attachments/assets/3530080f-ae07-47d1-abdf-719bb5748cd0)
 
