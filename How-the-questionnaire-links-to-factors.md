@@ -4,7 +4,7 @@ The tables below show how the questions in our questionnaires for team members, 
 
 **Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivates, provided you share derivatives under the same BY-NC-SA 4.0 license and correctly attribute us. What is explicitly not allowed by this license is to use the questions for direct or indirect commercial use without explicit permission.**
 
-## A cautionary note
+## ⚠️⚠️ A cautionary note ⚠️⚠️
 
 Sometimes, teams want to learn exactly how each question connect with each factor. However, we caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. Its also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations and cultural contexts. Some questions will work really well for some teams, and not so well for others. We work hard to retain those questions that work best for most teams. If you get results for some factors that don't match your shared experience as a team, acknowledge this and move on to another factor. Otherwise you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
 
