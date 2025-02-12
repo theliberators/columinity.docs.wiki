@@ -164,7 +164,6 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 
 **IMPORTANT: We are working to publish this model to a peer-reviewed academic publication. Until then, we consider it 'beta' in our environment. However, the model has already passed three rounds of validation (with 50, 200, and 800 teams), so we're quite confident that it measures teamwork quality and its factors accurately and reliably.**
 
-
 ### Team Member Questionnaire
 |Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
 |-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
@@ -254,6 +253,53 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 |Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
 
 ## Agile Mindset Model
-This model is currently in beta. More information will follow soon.
+An agile mindset is an essential strategic capability in a globalized and rapidly-changing market. Evaluate whether your team(s) has an agile mindset, receive evidence-based feedback and resolve broader organizational issues. Developed by Peters et. al. (2020) and expanded by Eilers, Peters & Leimester (2022), the 'Agile Mindset' plays a pivotal role in determing organizational agility and the adoption of digital tools. The Agile Mindset model was adapted to the team-level by Eilers & Verwijs (2025).
 
-If you have questions about this model or how questions link to factors, please contact us at [info@columinity.com](mailto:info@columinity.com)
+**IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500) and the final validation-step is to publish it to an academic peer-reviewed journal.**
+
+### Team Member Questionnaire
+| Core Factor         | Question Name / Factor              | Question Label                                                                 | Scrum | Scrum (Non-Software) | Agile/Other |
+|---------------------|-------------------------------------|-------------------------------------------------------------------------------|-------|-----------------------|-------------|
+| Knowledge Impulses  | Shared Learning 1                  | This team frequently works with other groups or teams to solve shared problems. | X     | X                     | X           |
+| Knowledge Impulses  | Shared Learning 2                  | Teams in this organization share what they learn with other teams.            | X     | X                     | X           |
+| Knowledge Impulses  | Shared Learning 3                  | Members from this team frequently meet with other teams to identify improvements. | X     | X                     | X           |
+| Knowledge Impulses  | Psychological Safety 1             | In this team, it is easy for members to bring up concerns.                    | X     | X                     | X           |
+| Knowledge Impulses  | Psychological Safety 2             | Members of this team are understanding when someone makes a mistake.          | X     | X                     | X           |
+| Knowledge Impulses  | Psychological Safety 3             | In this team, it is easy to give open and honest feedback to each other.      | X     | X                     | X           |
+| Knowledge Impulses  | Psychological Safety 4             | Members of this team make an effort to listen to each others' views.          | X     | X                     | X           |
+| Work Design         | Value Focus 1                      | The Product Owner of this team has a clear vision for the product.            | X     | X                     |             |
+| Work Design         | Value Focus 2                      | The Product Backlog of this team is ordered with a strategy in mind.          | X     | X                     | X           |
+| Work Design         | Value Focus 3                      | Everyone in this team is familiar with the vision for the product.            | X     | X                     | X           |
+| Work Design         | Value Focus 4                      | This team has a clear vision for the product.                                 |       |                       | X           |
+| Work Design         | Shared Goals 1                   	| This team generally has clear Sprint Goals.                                  	| X    	| X                    	|            	|
+| Work Design        	| Shared Goals 2                   	| During Sprint Planning, this team formulates a clear goal for the Sprint.   	|	X	   		|
+
+### Stakeholder Questionnaire
+
+|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
+|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
+|Stakeholder Feedback |Quality 1        |What this team delivers is of high quality.                                          |X                |X                   |X          |
+|Stakeholder Feedback |Quality 2        |I am satisfied with the quality of what this team delivers.                          |X                |X                   |X          |
+|Stakeholder Feedback |Quality 3        |When the team delivers a new version, it is usually free of serious bugs.            |X                |                    |X          |
+|Stakeholder Feedback |Quality 4        |When the team delivers a new version, it is usually free of serious issues.          |                 |X                   |           |
+|Stakeholder Feedback |Responsiveness 1 |I frequently meet or interact with members of this team.                             |X                |X                   |X          |
+|Stakeholder Feedback |Responsiveness 2 |I have a good sense of what this team is working on.                                 |X                |X                   |X          |
+|Stakeholder Feedback |Responsiveness 3 |When I have an idea or suggestion, members of the team are available to listen to me.|X                |X                   |X          |
+|Stakeholder Feedback |Responsiveness 4 |The team frequently asks for my feedback, ideas or thoughts.                         |X                |X                   |X          |
+|Stakeholder Feedback |Team Value 1     |I am satisfied with the value that this teams delivers.                              |X                |X                   |X          |
+|Stakeholder Feedback |Team Value 2     |I am happy with the value that this team delivers every Sprint.                      |X                |X                   |           |
+|Stakeholder Feedback |Team Value 3     |I am happy with the value that this team delivers every iteration.                   |                 |                    |X          |
+
+### Supporter Questionnaire
+
+|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
+|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
+|Supporting Leadership       |Supporting Leadership 1    |It is important for me to create a sense of community among employees.              |X                |X                   |X          |
+|Supporting Leadership       |Supporting Leadership 2    |I spend time to form quality relationships with this team.                          |X                |X                   |X          |
+|Supporting Leadership       |Supporting Leadership 3    |I frequently interact with this team to learn where they need my support.           |X                |X                   |X          |
+|Support For Team Autonomy   |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.  |X                |X                   |X          |
+|Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
+|Management Support  |Support For Continuous Improvement 1|I encourage this team to improve their processes, technologies and work methods.     |X               |X                   |X    |
+|Management Support  |Support For Continuous Improvement 2|I create an environment for this team where they can learn, experiment and improve.  |X               |X                   |X    |
+|Management Support  |Support For Responsiveness 1|I do what I can to help this team to release more frequently.                        |X               |X                   |X    |
+|Management Support  |Support For Responsiveness 2|I remove obstacles that make it hard for this team to release (more) frequently.     |X               |X                   |X    |
