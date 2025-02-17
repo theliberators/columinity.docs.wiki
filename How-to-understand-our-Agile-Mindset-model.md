@@ -12,11 +12,11 @@ We consider a team effective when it has satisfied stakeholders (customers, user
 
 In the model visualization, team effectiveness is represented with the blue sphere. Its score is calculated from the measures of team morale, stakeholder happiness, and team value. The first two are measured from the perspective of team members, and the last is measured from the perspective of stakeholders. This means that we include the evaluation of both team members and stakeholders.
 
-## Five core factors
+## Agile Mindset
 
-What makes some teams more effective than others? With data from over 2.000 teams, we identified five core factors that explain a large chunk of team effectiveness. These are: stakeholder concern, responsiveness, continuous improvement, team autonomy, and management support. Each core factor represents several lower-order factors.
+Many factors influence team effectiveness. This model focuses on how the presence of an "Agile Mindset" in teams shapes their effectiveness and, by extension, that of the broader organization. An agile mindset is an essential strategic capability in a globalized and rapidly changing market. The notion of Agile mindset was coined by [Peters et. al. (2020)](https://www.researchgate.net/publication/346570278_Future_Organization_Report_2020) and expanded by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650), an Agile mindset plays a pivotal role in determining organizational agility and the adoption of digital tools. The Agile Mindset model was adapted to the team-level by Eilers & Verwijs (2025).
 
-The gray spheres in the model visualization represent the core factors. The score for each is calculated from the lower-order factors, which are represented as the white squares. For example, **Team Autonomy** is based on **Self-Management** and **Cross-Functionality**.
+An Agile mindset is composed of four sub-factors identified by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650) but adapted to the team-level: customer collaboration, learning spirit, empowered self-guidance and collaborative exchanged.
 
 ## Effects
 
