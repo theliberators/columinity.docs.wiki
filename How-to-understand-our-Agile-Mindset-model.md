@@ -4,7 +4,7 @@ This model includes "Agile Mindset" as a central construct. It is composed of fo
 
 **IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500) and the final validation-step is to publish it to an academic peer-reviewed journal.**
 
-![image](https://user-images.githubusercontent.com/39433533/189829902-6cc42234-ad15-4302-a2f3-71201b7461e6.png)
+![image](https://github.com/user-attachments/assets/1c65b450-53e4-41e4-9bdf-d2d23cf69372)
 
 ## Effective teams
 
