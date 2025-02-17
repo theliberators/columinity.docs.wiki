@@ -14,8 +14,33 @@ In the model visualization, team effectiveness is represented with the blue sphe
 
 Many factors influence team effectiveness. This model focuses on how the presence of an "Agile Mindset" in teams shapes their effectiveness and, by extension, that of the broader organization. An agile mindset is an essential strategic capability in a globalized and rapidly changing market. The notion of Agile mindset was coined by [Peters et. al. (2020)](https://www.researchgate.net/publication/346570278_Future_Organization_Report_2020) and expanded by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650), an Agile mindset plays a pivotal role in determining organizational agility and the adoption of digital tools. The Agile Mindset model was adapted to the team-level by Eilers & Verwijs (2025).
 
-An Agile mindset is composed of four sub-factors identified by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650) but adapted to the team-level: customer collaboration, learning spirit, empowered self-guidance and collaborative exchanged.
+An Agile mindset is composed of four sub-factors identified by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650) but adapted to the team-level: customer co-creation, learning spirit, empowered self-guidance and collaborative exchange.
 
+### Customer collaboration
+[Cunha et al. (2020)](https://doi.org/10.1111/peps.12488) highlighted that organizations often struggle to accurately interpret changes in the market environment, leading to a lack of the necessary strategic sensitivity ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006); [Morton et al., 2018](https://aisel.aisnet.org/ecis2018_rip/69/)). They argued that addressing this challenge requires adopting a new mindset. In this context, the "attitude towards customer co-creation" dimension of the agile mindset plays a crucial role.
+
+The theory of strategic agility capabilities ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006)) suggests that individuals with a strong “attitude towards customer co-creation” are more closely connected to their customers—and consequently to market dynamics. By continuously reflecting on and integrating customer feedback, organizations can better interpret dynamic market developments.
+
+This perspective reinforces the importance of external knowledge in driving innovation ([Ferraris et. al., 2017](https://doi.org/10.1108/MD-07-2018-0825)), improving firm performance, and maintaining competitiveness ([Dezi et al., 2021](https://doi.org/10.1108/mrr-07-2017-0213)).
+
+### Learning spirit
+By emphasizing continuous learning, employees enhance their strategic sensitivity—an essential capability for achieving agility ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006); [Morton et al., 2018](https://aisel.aisnet.org/ecis2018_rip/69/); [Shams et al., 2021](http://dx.doi.org/10.1016/j.intman.2020.100737)). Through an ongoing pursuit of new knowledge, employees develop a heightened awareness of their environment and market dynamics, enabling them to respond effectively.
+
+[Eilers, Peters & Leimester, 2022](https://doi.org/10.1016/j.techfore.2022.121650) and [Miler and Gaida (2019)](https://dx.doi.org/10.15439/2019F198) identified an "open mind" as a key component of the agile mindset, and therby going along with [Senapathi and Srinivasan (2013)](https://doi.org/10.1145/2460999.2461016), who highlighted the importance of seizing learning opportunities.
+
+### Empowered self-guidance
+Agility capabilities ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006); [Morton et al., 2018](https://aisel.aisnet.org/ecis2018_rip/69/); [Debellis et al., 2021](https://doi.org/10.1016/j.jwb.2020.101144)) can be enhanced through a self-organized and data-driven approach, which is characteristic of agile mindset of employees. By proactively seeking the most value-driven work processes, they contribute to strengthening strategic sensitivity. In this context, being value-oriented also involves making resources—identified through self-reflection—readily available, thereby promoting resource fluidity.
+
+A strong "attitude towards empowered self-guidance" emphasizes the importance of making informed decisions within the scope of one's own work processes to achieve the highest sustainable value contribution. This dimension of Agile Mindset is closely linked to leadership unity, effectively translating strategic agility capabilities to the individual level.
+
+Furthermore, the ability to experiment and view mistakes as opportunities for self-directed improvement aligns with existing research on VUCA (volatility, uncertainty, complexity, and ambiguity) ([Bresciani et al., 2021](http://dx.doi.org/10.1016/j.jbusres.2021.02.003)).
+
+### Collaborative exchange
+The "attitude towards collaborative exchange" expands on existing theories of strategic agility capabilities. By making work processes transparent, engaging openly with others, and facilitating knowledge exchange, resources can be more efficiently allocated within an organization. This, in turn, enhances the strategic agility capability of "resource fluidity" ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006); [Morton et al., 2018](https://aisel.aisnet.org/ecis2018_rip/69/); [Debellis et al., 2021](https://doi.org/10.1016/j.jwb.2020.101144)).
+
+Research has further emphasized the importance of knowledge sharing and explored the individual and interpersonal factors that can prevent knowledge sabotage ([Perotti et al., 2022](https://doi.org/10.1111/beer.12657)). Additionally, previous studies have demonstrated that innovation is driven by interactions between IT personnel and key promoters ([Kettinger and Lee, 2002](https://doi.org/10.2307/25148702); [Fink and Neumann, 2007](https://aisel.aisnet.org/jais/vol8/iss8/25); [Panda and Rath, 2017](http://dx.doi.org/10.1108/MRR-07-2016-0172)), as well as by combining internal and external knowledge sources ([Ferraris et al., 2017](https://doi.org/10.1108/MD-07-2018-0825)).
+
+To foster collaborative exchange, organizations could consider implementing elements of organizational democracy, which has been shown to positively impact knowledge sharing ([Rezaei, Khalilzadeh & Soleimani, 2021](https://doi.org/10.1155/2021/8857572)).
 ## Antecedents
 
 The Agile Mindset model also includes three groups of antecedents that we expect to influence Agile mindset based on existing scientific knowledge. Although there is existing research to support these effects (see below), they are still hypotheses until we can confirm them with data from teams (stage 2 and 3 validation).
@@ -41,4 +66,4 @@ Our model covers the areas that we found to be most relevant to the effectivenes
 
 We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions designed to measure the same factor but from a *slightly* different angle. This reduces bias due to various interpretations and provides more statistical variance. We carefully developed the scales and their questions through our research.
 
-Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).
+Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).=
