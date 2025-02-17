@@ -20,9 +20,9 @@ An Agile mindset is composed of four sub-factors identified by [Eilers, Peters &
 
 ## Antecedents
 
-The Agile Mindset model also includes three groups of antecedents that we hypothesize as influencing the ability of teams to evolve an Agile mindset. These are "Knowledge Impulses", "Work Design" and "Leadership".
+The Agile Mindset model also includes three groups of antecedents that we expect to influence Agile mindset based on existing scientific knowledge. Although there is existing research to support these effects (see below), they are still hypotheses until we can confirm them with data from teams (stage 2 and 3 validation).
 
-### Knowledge Imnpulses
+### Knowledge Impulses
 For an Agile mindset to form, teams must operate in environments that encourage continuous learning. Such learning is essential to deal with the inherent unpredictability of complex environments (VUCA) ([Bennett & Lemoine, 2014](https://doi.org/10.1016/j.bushor.2014.01.001). New knowledge and experience can help teams adjust how they work and set goals ([Argyris, 1999](https://books.google.de/books?id=JmTIWYs3yhwC&hl=de&source=gbs_book_other_versions)). Learning can be encouraged through proper knowledge impulses. First, [Berntzen et. al. (2022)](https://doi.org/10.1109/TSE.2022.3160873) recognize the need for inter-team learning to support change and increase knowledge transfer ([Argote, 1993](https://doi.org/10.1111/j.2044-8309.1993.tb00984.x)). Second, teams benefit from on-the-job training, meetups and conferences as a way to expand their skills ([Kozlowski & Bell, 2007](https://psycnet.apa.org/record/2008-05348-002)). However, such impulses alone will not act as learning triggers when teams don't feel sufficient safety to learn ([Edmondson & Lei, 2014](https://doi.org/10.1146/annurev-orgpsych-031413-091305)).
 
 ### Work Design
@@ -37,10 +37,10 @@ How leadership influences Agile mindset is still under study. Schreiter et al. (
 
 ## Models are always incomplete simplifications
 
-Our model covers the areas that we found to be most relevant to the effectiveness of most teams. This is a great starting point to diagnose and improve teams. However, every model is inherently a simplification of a complex reality. Models are also a generalization. So don't limit your diagnosis to just our model. your team may be influenced strongly by factors that we didn't include in our model. So interpret the results and identify improvements together. And let us know at [info@scrumteamsurvey.org](mailto:info@scrumteamsurvey.org) what you think is missing.
+Our model covers the areas that we found to be most relevant to the effectiveness of most teams. This is a great starting point to diagnose and improve teams. However, every model is inherently a simplification of a complex reality. Models are also a generalization. So don't limit your diagnosis to just our model. your team may be influenced strongly by factors that we didn't include in our model. So interpret the results and identify improvements together. And let us know at [info@columinity.org](mailto:info@columinity.org) what you think is missing.
 
 ## How do we measure this model?
 
-We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions through [our research](https://arxiv.org/pdf/1801.06475.pdf).
+We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions designed to measure the same factor but from a *slightly* different angle. This reduces bias due to various interpretations and provides more statistical variance. We carefully developed the scales and their questions through our research.
 
 Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).
