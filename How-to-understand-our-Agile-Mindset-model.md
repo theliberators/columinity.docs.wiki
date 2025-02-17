@@ -16,7 +16,7 @@ Many factors influence team effectiveness. This model focuses on how the presenc
 
 An Agile mindset is composed of four sub-factors identified by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650) but adapted to the team-level: customer co-creation, learning spirit, empowered self-guidance and collaborative exchange.
 
-### Customer collaboration
+### Customer co-creation
 [Cunha et al. (2020)](https://doi.org/10.1111/peps.12488) highlighted that organizations often struggle to accurately interpret changes in the market environment, leading to a lack of the necessary strategic sensitivity ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006); [Morton et al., 2018](https://aisel.aisnet.org/ecis2018_rip/69/)). They argued that addressing this challenge requires adopting a new mindset. In this context, the "attitude towards customer co-creation" dimension of the agile mindset plays a crucial role.
 
 The theory of strategic agility capabilities ([Doz and Kosonen, 2010](https://doi.org/10.1016/j.lrp.2009.07.006)) suggests that individuals with a strong “attitude towards customer co-creation” are more closely connected to their customers—and consequently to market dynamics. By continuously reflecting on and integrating customer feedback, organizations can better interpret dynamic market developments.
