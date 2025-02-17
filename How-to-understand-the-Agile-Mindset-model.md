@@ -1,4 +1,4 @@
-How Agile is the mindset in your team(s), and how does it impact team effectiveness? This evidence-based model assesses the attitudes typical to an Agile mindset and investigates to what extent a foundation is present to foster such a mindset.
+How Agile is the mindset in your team(s), and how does it impact team effectiveness? This evidence-based model assesses the attitudes typical to an Agile mindset and investigates to what extent a foundation is present to foster such a mindset. This model is based on research by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650).
 
 **IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500), and the final validation step is to publish it to an academic peer-reviewed journal.**
 
