@@ -252,12 +252,9 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 |Support For Team Autonomy   |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.  |X                |X                   |X          |
 |Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
 
-## Agile Mindset Model
-An agile mindset is an essential strategic capability in a globalized and rapidly-changing market. Evaluate whether your team(s) has an agile mindset, receive evidence-based feedback and resolve broader organizational issues. Developed by [Peters et. al. (2020)](https://www.researchgate.net/publication/346570278_Future_Organization_Report_2020) and expanded by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650), the 'Agile Mindset' plays a pivotal role in determing organizational agility and the adoption of digital tools. The Agile Mindset model was adapted to the team-level by Eilers & Verwijs (2025).
+## Agile Mindset Model (Beta)
+Learn more about this model and how to understand it [here](https://github.com/theliberators/columinity.docs/wiki/How-to-understand-the-Agile-Mindset-model).
 
-This model includes "Agile Mindset" as a central construct. It is composed of four sub-factors identified by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650) but adapted to the team-level: customer collaboration, learning spirit, empowered self-guidance and collaborative exchanged. We also includes "Team Effectiveness" as outcome variable and included three likely antecedents that shape Agile Mindset: work design, knowledge impulses and leadership. These antecedents are hypotheses from literature, but have not yet been tested empirically as part of this model.
-
-**IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500) and the final validation-step is to publish it to an academic peer-reviewed journal.**
 
 ### Team Member Questionnaire
 | Core Factor         | Question Name / Factor              | Question Label                                                                 | Scrum | Scrum (Non-Software) | Agile/Other |
