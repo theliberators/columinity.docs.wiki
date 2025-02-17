@@ -33,8 +33,8 @@ To start enduring change initiatives with Columinity:
 # About our models
 
 - [Agile/Scrum Team Effectiveness](https://columinity.com/wiki/How-to-understand-the-Team-Effectiveness-model)
-- [Teamwork Quality](https://columinity.com/wiki/How-to-understand-our-Teamwork-quality-model)
-- [Agile Mindset](https://columinity.com/wiki/How-to-understand-our-Agile-mindset-model)
+- [Teamwork Quality](https://columinity.com/wiki/How-to-understand-the-Teamwork-quality-model)
+- [Agile Mindset](https://columinity.com/wiki/How-to-understand-the-Agile-mindset-model)
 
 # Quick Help
 
