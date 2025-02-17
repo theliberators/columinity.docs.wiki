@@ -36,7 +36,7 @@
 
 # Our models
 
-- [Agile/Scrum Team Effectiveness](https://columinity.com/wiki/How-to-understand-our-Team-Effectiveness-model)
+- [Agile/Scrum Team Effectiveness](https://columinity.com/wiki/How-to-understand-the-Team-Effectiveness-model)
 - [Teamwork Quality](https://columinity.com/wiki/How-to-understand-our-Teamwork-quality-model)
 - [Agile Mindset](https://columinity.com/wiki/How-to-understand-our-Agile-mindset-model)
 
