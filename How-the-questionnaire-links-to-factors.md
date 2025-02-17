@@ -16,7 +16,7 @@ Sometimes, teams want to learn exactly how each question connect with each facto
 
 ## Agile/Scrum Team Effectiveness Model
 
-The majority of the questions for this model were [developed as part of a peer-reviewed scientific study](https://dl.acm.org/doi/10.1145/3571849) that includes 13 case studies and data from 2.000 Scrum/Agile teams. Where possible, we adapted items from existing studies. A [full attribution](https://scrumteamsurvey.org/attribution) is available here. We also published a blog post that [outlines the process of how to develop a questionnaire](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf).
+Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Team-Effectiveness-model).
 
 ### Team Member Questionnaire
 
@@ -159,10 +159,7 @@ The majority of the questions for this model were [developed as part of a peer-r
 |Management Support  |Supporting Leadership 3|I frequently interact with this team to learn where they need my support.            |X               |X                   |X    |
 
 ## Teamwork Quality Model
-
-This model aims to assess the quality of teamwork. Teams are “bounded social systems whose members are interdependent for a shared purpose, and who interact as a unit with other individuals and groups in achieving that purpose” ([Hackman, in Tindale et. al., 1999](https://psycnet.apa.org/doi/10.1037/1089-2699.3.4.313)). [Gladstein, 1984](https://doi.org/10.2307/2392936) and [Sundstrom, De Meuse, & Futrell, 1990](https://%20https//doi.org/10.1037/0003-066X.45.2.120) offer similar definitions. With this model, we quantify factors that are commonly identified as contributing to high-quality teamwork, such as task cohesion, task interdependence, task goal commitment, social cohesion, and more. The attributions for the various adapted measurements are available in Columinity itself (hover over a factor to see its attribution).
-
-**IMPORTANT: We are working to publish this model to a peer-reviewed academic publication. Until then, we consider it 'beta' in our environment. However, the model has already passed three rounds of validation (with 50, 200, and 800 teams), so we're quite confident that it measures teamwork quality and its factors accurately and reliably.**
+Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Teamwork-quality-model).
 
 ### Team Member Questionnaire
 |Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
@@ -254,7 +251,6 @@ This model aims to assess the quality of teamwork. Teams are “bounded social s
 
 ## Agile Mindset Model (Beta)
 Learn more about this model and how to understand it [here](https://github.com/theliberators/columinity.docs/wiki/How-to-understand-the-Agile-Mindset-model).
-
 
 ### Team Member Questionnaire
 | Core Factor         | Question Name / Factor              | Question Label                                                                 | Scrum | Scrum (Non-Software) | Agile/Other |
