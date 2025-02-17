@@ -34,9 +34,14 @@
 - [Privacy & anonymity protections](https://columinity.com/wiki/Privacy-&-anonymity-protections)
 - [SOC2 or ISO27001 compliancy](https://columinity.com/wiki/Are-you-SOC2-or-ISO27001-compliant)
 
+# Our models
+
+- [Agile/Scrum Team Effectiveness](https://columinity.com/wiki/How-to-understand-our-Team-Effectiveness-model)
+- [Teamwork Quality](https://columinity.com/wiki/How-to-understand-our-Teamwork-quality-model)
+- [Agile Mindset](https://columinity.com/wiki/How-to-understand-our-Agile-mindset-model)
+
 # Statistical questions
 
-- [How to understand our model](https://columinity.com/wiki/How-to-understand-our-model)
 - [How questions link to factors](https://columinity.com/wiki/How-the-questionnaire-links-to-factors)
 - [How we calculate factor scores](https://columinity.com/wiki/How-we-calculate-factor-scores)
 - [How we aggregate results](https://columinity.com/wiki/How-we-aggregate-results)
