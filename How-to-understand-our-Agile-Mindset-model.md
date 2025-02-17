@@ -2,7 +2,7 @@ An agile mindset is an essential strategic capability in a globalized and rapidl
 
 This model includes "Agile Mindset" as a central construct. It is composed of four sub-factors identified by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650) but adapted to the team-level: customer collaboration, learning spirit, empowered self-guidance and collaborative exchanged. We also includes "Team Effectiveness" as outcome variable and included three likely antecedents that shape Agile Mindset: work design, knowledge impulses and leadership. These antecedents are hypotheses from literature, but have not yet been tested empirically as part of this model.
 
-⚠️ IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500) and the final validation-step is to publish it to an academic peer-reviewed journal.⚠️
+**IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500) and the final validation-step is to publish it to an academic peer-reviewed journal.**
 
 ![image](https://user-images.githubusercontent.com/39433533/189829902-6cc42234-ad15-4302-a2f3-71201b7461e6.png)
 
