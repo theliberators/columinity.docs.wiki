@@ -30,6 +30,12 @@ To start enduring change initiatives with Columinity:
 - [Facilitation guide](https://scrumteamsurvey.org/scrumteamsurvey/assets/workshop.pdf)
 - [How to improve teams with Columinity](https://medium.com/the-liberators/a-guide-on-how-to-improve-your-team-with-columinity-606fc9bf455d)
 
+# About our models
+
+- [Agile/Scrum Team Effectiveness](https://columinity.com/wiki/How-to-understand-our-Team-Effectiveness-model)
+- [Teamwork Quality](https://columinity.com/wiki/How-to-understand-our-Teamwork-quality-model)
+- [Agile Mindset](https://columinity.com/wiki/How-to-understand-our-Agile-mindset-model)
+
 # Quick Help
 
 - [Getting seemingly odd results? Check our FAQ](https://columinity.com/wiki/Frequenty-Asked-Questions)
