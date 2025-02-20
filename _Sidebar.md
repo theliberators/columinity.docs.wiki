@@ -39,6 +39,7 @@
 - [Agile/Scrum Team Effectiveness](https://columinity.com/wiki/How-to-understand-the-Team-Effectiveness-model)
 - [Teamwork Quality](https://columinity.com/wiki/How-to-understand-the-Teamwork-Quality-model)
 - [Agile Mindset](https://columinity.com/wiki/How-to-understand-the-Agile-mindset-model)
+- [Choosing between models](https://columinity.com/wiki/How-to-choose-between-models)
 
 # Statistical questions
 
