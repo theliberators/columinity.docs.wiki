@@ -7,3 +7,9 @@ However, each model has its focus:
 - The Teamwork Quality model focuses on whether or not a team is actually a team, or just a group of individuals called a "team", and improving teamwork.
 
 All models are available to all teams. Licenses are not tied to specific models. Models overlap to some extent. For example, all models have "Team Effectiveness" as their outcome. Some factors also overlap. If you measure a factor as part of one model, its data will also be available as part of other models that use it.
+
+## Recommendation: focus on one foundation model and augment it with others
+
+We recommend organizations pick one model as the foundation. Which model is most suitable depends on the type of teams and the focus of a change initiative for which data is collected. Other models can be used additionally by teams based on preference and usefulness.
+
+
