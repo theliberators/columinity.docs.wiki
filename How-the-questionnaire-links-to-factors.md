@@ -111,7 +111,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Outcomes           | Team Morale 2                     | I am enthusiastic about the work that I do for this team.                                     | X                       | X                         | X              |
 | Outcomes           | Team Morale 3                     | I find the work that I do for this team full of meaning and purpose.                          | X                       | X                         | X              |
 
-* This question is currently being A/B tested against a more generic version. It may be removed in the near future (March 2025) in favor of other, more generic questions from the same factor
+- Items with * are currently being A/B tested against a more generic version. It may be removed in the near future (March 2025) in favor of other, more generic questions from the same factor
 
 
 ### Stakeholder Questionnaire
