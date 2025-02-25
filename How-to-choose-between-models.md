@@ -2,7 +2,7 @@ Columinity offers teams different scientific models. Each model provides a diffe
 
 However, each model has its focus:
 
-- The Agile/Scrum Team Effectiveness model is ideal for Agile teams. It focuses on five core factors that shape effective Agile teams.
+- The Agile Team Effectiveness model is ideal for Agile teams. It focuses on five core factors that shape effective Agile teams.
 - The Agile Mindset model focuses on the mindset of teams, how Agile it is, and to what extent the organization provides an environment in which such a mindset can grow
 - The Teamwork Quality model focuses on whether or not a team is actually a team, or just a group of individuals called a "team", and improving teamwork.
 

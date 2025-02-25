@@ -54,7 +54,7 @@ You can use this score to see if your interventions are helping your team improv
 ## 4. Review core factors that contribute to Team Effectiveness
 Team effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
 
-With this in mind, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
+With this in mind, let's review the high-level results. The examples will use the "Agile Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 1. Click "Report".
 2. Enable "Show range of scores in my team" (this feature is only available on our paid plans).
@@ -98,7 +98,7 @@ We offer several views in Columinity to analyze your team. In the previous step,
 1. Click "Insights".
 2. The visualization shows all core factors and subfactors in one overview. If you only see core factors, your browser window is too small. Either enlarge the window or view on a bigger screen to view the whole model.
 
-Below is a screenshot of what you see. This example is based on the Agile/Scrum Team Effectiveness model. If you choose another model, the factors will be different, but the principles will be the same.
+Below is a screenshot of what you see. This example is based on the Agile Team Effectiveness model. If you choose another model, the factors will be different, but the principles will be the same.
 
 ![image](https://github.com/user-attachments/assets/24b88b7c-ea0c-4188-b10e-ecee7a94b2af)
 

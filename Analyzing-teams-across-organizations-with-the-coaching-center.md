@@ -1,4 +1,4 @@
-This step-by-step guide explains how to analyze the results across many organizations and teams with the Coaching Center. A Demo Coaching Center is [available here](https://columinity.com/try/d). The examples in this guide will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
+This step-by-step guide explains how to analyze the results across many organizations and teams with the Coaching Center. A Demo Coaching Center is [available here](https://columinity.com/try/d). The examples in this guide will use the "Agile Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 ## Who is this guide for?
 
@@ -74,7 +74,7 @@ With Columinity, we want to help your team become **more effective**. Teams are 
 
 Team Effectiveness is the outcome we're after with Columinity. But many factors contribute to it. The scientific model you picked when you set up the survey determines which factors are surveyed and analyzed. Each model identifies a handful of **core factors** that research has shown to be relevant, with each **core factor** typically having several **sub-factors**.
 
-With this in mind, let's review the high-level results. The examples will use the "Agile/Scrum Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
+With this in mind, let's review the high-level results. The examples will use the "Agile Team Effectiveness" model. If you pick another model, the factors will be different. But the principles are the same.
 
 ![image](https://github.com/user-attachments/assets/af8db6b7-ad25-4b56-8927-23ce6e870d35)
 
