@@ -6,3 +6,4 @@ Columinity hides a lot of statistical complexities from users. Sometimes, this r
 - [Why can a personal score for a factor fall outside the range of scores for that team?](https://columinity.com/wiki/Why-can-a-personal-score-for-a-factor-fall-outside-the-range-of-scores-for-that-team)
 - [Why is the score for a core factor not the mean of its lower‐order factors?](https://columinity.com/wiki/Why-is-the-score-for-a-core-factor-not-the-mean-of-its-lower‐order-factors)
 - [Why is the average score not always in the middle of the range?](https://columinity.com/wiki/Why-is-the-average-score-not-always-in-the-middle-of-the-range)
+- [What is the optimal team size for Columinity?](https://columinity.com/wiki/What-is-the-optimal-team-size-for-columinity)
