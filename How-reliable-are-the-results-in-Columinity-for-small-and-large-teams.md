@@ -18,6 +18,7 @@ Columinity is purposefully designed to aggregate the data from teams into larger
 - For factors with a very high range (Columinity marks these with a warning), talk with each other if this is an actual signal or just noise.
 - Emphasize the value of conversations based on data over a deep data analysis. 
 
-
+## Summary
+The more data points you have for your team, the more likely results will be reliable. However, the inverse is not automatically true. Ultimately, it is important to talk about with the results with your team to understand if the signal reported by Columinity is real, or whether it is noise.
 
 
