@@ -10,7 +10,10 @@ This example shows that the extremely low score has a more significant impact on
 
 It is important to note that Columinity uses more advanced algorithms to calculate team-level scores than those shown above, but the example would become too complicated otherwise. Columinity uses all individual questions as data points and uses median averages, which are less susceptible to extreme scores. Finally, Columinity shows the range of scores in a team and highlights factors with a very high range. This indicates disagreement or at least different perspectives.
 
-### Recommendations
+## Aggregation is useful
+Columinity is purposefully designed to aggregate the data from teams into larger groupings. Even if the data at the level of a small team may be less prone to noise, this often dissipates when aggregating into larger samples. For example, small teams can be tagged in the Teams Dashboard to analyze them separately (as a grouping) and to identify patterns and impediments unique to such teams. When small teams are not included in Columinity, such opportunities would be lost.
+
+## Recommendations
 - In your interpretation, pay attention to the range of scores for each factor. While small teams are more susceptible to higher ranges, this is not necessarily true.
 - For factors with a very high range (Columinity marks these with a warning), talk with each other if this is an actual signal or just noise.
 - Emphasize the value of conversations based on data over a deep data analysis. 
