@@ -27,7 +27,7 @@ For the Coaching Center ("Enterprise"-plan):
 - [Getting started with our API](https://columinity.com/wiki/Getting-Started-with-the-API)
 
 To start enduring change initiatives with Columinity:
-- [Facilitation guide](https://scrumteamsurvey.org/scrumteamsurvey/assets/workshop.pdf)
+- [Facilitation guide](https://github.com/theliberators/columinity.docs/blob/main/gettingstarted-guide.pdf)
 - [How to improve teams with Columinity](https://medium.com/the-liberators/a-guide-on-how-to-improve-your-team-with-columinity-606fc9bf455d)
 
 # About our models
