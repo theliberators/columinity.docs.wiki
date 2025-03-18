@@ -66,4 +66,4 @@ Our model covers the areas that we found to be most relevant to the effectivenes
 
 We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions designed to measure the same factor but from a *slightly* different angle. This reduces bias due to various interpretations and provides more statistical variance. We carefully developed the scales and their questions through our research.
 
-Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).=
+Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).
