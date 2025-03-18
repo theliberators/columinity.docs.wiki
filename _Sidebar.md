@@ -32,6 +32,7 @@
 
 # Security
 - [Privacy & anonymity protections](https://columinity.com/wiki/Privacy-&-anonymity-protections)
+- [Security mechanisms](https://columinity.com/wiki/Security-mechanisms)
 - [SOC2 or ISO27001 compliancy](https://columinity.com/wiki/Are-you-SOC2-or-ISO27001-compliant)
 
 # Our models
