@@ -12,7 +12,7 @@ Sometimes, teams want to learn exactly how each question connect with each facto
 
 - [Agile Team Effectiveness Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#https://columinity.com/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
 - [Teamwork Quality Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#teamwork-quality-model)
-- [Agile Mindset](https://github.com/theliberators/columinity.docs/wiki/How-the-questionnaire-links-to-factors#agile-mindset-model)
+- [Agile Mindset](https://github.com/theliberators/columinity.docs/wiki/How-the-questionnaire-links-to-factors#agile-mindset-model-beta)
 
 ## Agile Team Effectiveness Model
 
