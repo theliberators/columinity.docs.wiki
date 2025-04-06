@@ -373,3 +373,16 @@ Learn more about this model and how to understand it [here](https://github.com/t
 
 ### Supporter Questionnaire
 
+| Core Factor | Sub Factor                     | Question Name | Question Label     
+|--------------|-----------------------------------|-----------|---------------------------------------------------------------------------|
+| Leadership   | Support for continuous improvement | SUPCI1L   | I encourage this team to improve their processes, technologies and work methods. |
+| Leadership   | Support for continuous improvement | SUPCI2L   | I create an environment for this team where they can learn, experiment and improve. |
+| Leadership   | Support for responsiveness         | SUPRES1L  | I do what I can to help this team to release more frequently.             |
+| Leadership   | Support for responsiveness         | SUPRES2L  | I remove obstacles that make it hard for this team to release (more) frequently. |
+| Leadership   | Support for stakeholder collaboration | SUPSC1L  | I actively support this team to work (more) closely with stakeholders.    |
+| Leadership   | Support for stakeholder collaboration | SUPSC2L  | I make sure that this team knows why their work is important.             |
+| Leadership   | Supporting leadership              | SUPL1     | It is important for me to create a sense of community among employees.    |
+| Leadership   | Supporting leadership              | SUPL2     | I spend time to form quality relationships with this team.                |
+| Leadership   | Supporting leadership              | SUPL3     | I frequently interact with this team to learn where they need my support. |
+| You          |                                   | SupporterRole  | What role best describes your supporting role towards this team?          |
+| You          |                                   | SpanOfControl  | How many teams are you supporting?                                        |
