@@ -57,8 +57,8 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Responsiveness        | Refinement                       | RE1                              | During the iteration, this team usually works on many small items. |
 | Responsiveness        | Refinement                       | RE2                              | During the iteration, this team spends time to clarify work for the next couple of iterations. |
 | Responsiveness        | Refinement                       | RE3                              | During the iteration, this team spends time breaking down work for coming iterations. |
-| Responsiveness        | Release Automation               | RA1                              | The process this team uses to deploy software to production is mostly automated. |
-| Responsiveness        | Release Automation               | RA2                              | A release to production can generally be performed without manual steps. |
+| Responsiveness        | Release Automation               | RA1 *                            | The process this team uses to deploy software to production is mostly automated. |
+| Responsiveness        | Release Automation               | RA2 *                            | A release to production can generally be performed without manual steps. |
 | Responsiveness        | Release Frequency                | RF1                              | For this team, most iterations result in something (i.e. increment, feature, deliverable) that can be released to users. |
 | Responsiveness        | Release Frequency                | RF2                              | The majority of iterations of this team result in something (i.e. increment, feature, deliverable) that can be delivered to stakeholders. |
 | Responsiveness        | Release Frequency                | RF3                              | For most of its iterations, this team is able to deliver something new (i.e. increment, feature, deliverable) to stakeholders. |
