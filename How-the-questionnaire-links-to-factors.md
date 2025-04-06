@@ -161,137 +161,215 @@ Learn more about this model and how to understand it [here](https://columinity.c
 Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Teamwork-quality-model).
 
 ### Team Member Questionnaire
-|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
-|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
-|Teaming Support Structures|Cross-Functionality (Pooling) 1      |The members of this team have a clear understanding of each other's skills and expertise.                      |X     |X                   |X          |
-|Teaming Support Structures|Cross-Functionality (Pooling) 2      |Within this team, members know how to effectively combine their skills to achieve team goals.                  |X     |X                   |X          |
-|Teaming Support Structures|Cross-Functionality (Pooling) 3      |There is a high level of coordination and integration of skills within the team.                               |X     |X                   |X          |
-|Teaming Support Structures|Cross-Functionality (Skill) 1        |The members of this team have the skills needed to overcome the issues they face in their work.                 |X     |X                   |X          |
-|Teaming Support Structures|Cross-Functionality (Skill) 2        |Everyone on this team has enough training and/or experience for the work they do.                              |X     |X                   |X          |
-|Teaming Support Structures|Cross-Functionality (Skill) 3        |This team has all the skills it needs to achieve its goals.                                                    |X     |X                   |X          |
-|Teaming Support Structures|Dynamic Reteaming 1                  |Teams in our organization generally remain together for a year or more.                                        |X     |X                   |X          |
-|Teaming Support Structures|Dynamic Reteaming 2                  |In our organization, teams change frequently.                                                                  |X     |X                   |X          |
-|Teaming Support Structures|Dynamic Reteaming 4                  |The members of a team mostly remain with that team for a long time.                                            |X     |X                   |X          |
-|Teaming Support Structures|Dynamic Reteaming Support Structures 1|This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements).        |X     |X                   |X          |
-|Teaming Support Structures|Dynamic Reteaming Support Structures 2|Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration).|X     |X                   |X      |
-|Teaming Support Structures|Dynamic Reteaming Support Structures 3|This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools).|X     |X                   |X      |
-|Teaming Support Structures|Support for Team Autonomy 1         |People in a management position encourage this team to make our own choices rather than being told what to do.  |X     |X                   |X          |
-|Teaming Support Structures|Support for Team Autonomy 2         |People in a management position actively support this team to manage how we do our work.                        |X     |X                   |X          |
-|Teaming Support Structures|Team Compositional Autonomy 1       |Team members have a say over who is part of a (new) team.                                                      |X     |X                   |X          |
-|Teaming Support Structures|Team Compositional Autonomy 2       |When a new team is formed, the preferences of potential members are considered.                                 |X     |X                   |X          |
-|Teaming Support Structures|Team Compositional Autonomy 3       |Members are involved in the decision over who is in a team.                                                    |X     |X                   |X          |
-|Teamwork Quality        |Psychological Safety 2                |Members of this team are understanding when someone makes a mistake.                                           |X     |X                   |X          |
-|Teamwork Quality        |Psychological Safety 3                |In this team, it is easy to give open and honest feedback to each other.                                       |X     |X                   |X          |
-|Teamwork Quality        |Psychological Safety 4                |Members of this team make an effort to listen to each other's views.                                           |X     |X                   |X          |
-|Teamwork Quality        |Psychological Safety 1                |In this team, it is easy for members to bring up concerns.                                                     |X     |X                   |X          |
-|Teamwork Quality        |Relational Conflict 1                 |The members of this team often experience moments of friction with each other.                                  |X     |X                   |X          |
-|Teamwork Quality        |Relational Conflict 2                 |Different personalities in this team often clash or disagree with each other.                                   |X     |X                   |X          |
-|Teamwork Quality        |Relational Conflict 3                 |There are often moments of tension between members of this team.                                               |X     |X                   |X          |
-|Teamwork Quality        |Social Cohesion 1                     |Our team celebrates personal milestones (e.g. birthdays, childbirth, weddings, etc).                           |X     |X                   |X          |
-|Teamwork Quality        |Social Cohesion 2                     |This team often engages in social activities (e.g. teambuilding, social outings, games).                        |X     |X                   |X          |
-|Teamwork Quality        |Social Cohesion 3                     |Our team celebrates individual and collective achievements together.                                           |X     |X                   |X          |
-|Teamwork Quality        |Social Cohesion 4                     |Team members frequently undertake social activities together (e.g. getting coffee, lunch, Friday drinks).       |X     |X                   |X          |
-|Teamwork Quality        |Social Identification 1               |I feel committed to my team.                                                                                   |X     |X                   |X          |
-|Teamwork Quality        |Social Identification 2               |I am glad to be on this team.                                                                                  |X     |X                   |X          |
-|Teamwork Quality        |Social Identification 3               |I identify with this team.                                                                                     |X     |X                   |X          |
-|Teamwork Quality        |Task Cohesion 1                       |Our team is united in trying to reach its performance goals.                                                   |X     |X                   |X          |
-|Teamwork Quality        |Task Cohesion 2                       |I'm happy with my team's level of commitment to the task.                                                      |X     |X                   |X          |
-|Teamwork Quality        |Task Cohesion 3                       |Our team members have similar ambitions for the performance of our team.                                        |X     |X                   |X          |
-|Teamwork Quality        |Task Interdependence 1                |The work done by members of this team depends on the progress of other members.                                 |X     |X                   |X          |
-|Teamwork Quality        |Task Interdependence 2                |Other members of my team depend on the work I do to perform their tasks.                                        |X     |X                   |X          |
-|Teamwork Quality        |Team Goal Commitment 1                |I am committed to pursuing the team's goal.                                                                    |X     |X                   |X          |
-|Teamwork Quality        |Team Goal Commitment 2                |I think it is important to reach the team's goal.                                                              |X     |X                   |X          |
-|Teamwork Quality        |Team Goal Commitment 3                |I really care about achieving the team's goal.                                                                 |X     |X                   |X          |
-|Teamwork Quality        |Work Disruptions 1                    |I am frequently interrupted in my work for this team by other issues.                                           |X     |X                   |X          |
-|Teamwork Quality        |Work Disruptions 2                    |I struggle to concentrate on tasks for this team due to disruptions (questions, meetings, emails, etc.).        |X     |X                   |X          |
-|Teamwork Quality        |Work Disruptions 3                    |Getting distracted from the work I do for this team is a common occurrence.                                     |X     |X                   |X          |
-|Teamwork Quality        |Work Focus 1                          |I am able to focus on high-priority tasks.                                                                     |X     |X                   |X          |
-|Teamwork Quality        |Work Focus 2                          |On most workdays, I can maintain focus on my tasks.                                                            |X     |X                   |X          |
-|Teamwork Quality        |Work Focus 3                          |On most workdays, I am able to sustain attention on my tasks without difficulty.                                |X     |X                   |X          |
-|Outcomes               |Stakeholder Satisfaction 1            |Stakeholders are generally happy with the software this team delivers.                                         |X     |                    |           |
-|Outcomes               |Stakeholder Satisfaction 2            |Stakeholders are generally happy with how fast this team responds to their needs.                               |X     |X                   |X          |
-|Outcomes               |Stakeholder Satisfaction 3            |Our stakeholders compliment us with the value that we deliver to them.                                         |X     |X                   |X          |
-|Outcomes               |Stakeholder Satisfaction 4            |Stakeholders are generally happy with what this team delivers.                                                 |      |X                   |           |
-|Outcomes               |Team Morale 1                         |I am proud of the work that I do for this team..                                                                                     |X     |X                   |X          |
-|Outcomes               |Team Morale 2                         |I am enthusiastic about the work that I do for this team..                                                                                       |X     |X                   |X          |
-|Outcomes               |Team Morale 3                         |I find the work that I do for this team full of meaning and purpose.                                                            |X     |X                   |X          |
-|Outcomes               |Team Performance 1                         |This team achieves its assigned performance goals.                                                                      |X     |X                   |X          |
-|Outcomes               |Team Performance 2                         |This team produces quality work.                                                                     |X     |X                   |X          |
-|Outcomes               |Team Performance 3                         |This team is productive..                                                                     |X     |X                   |X          |
+
+| Core Factor       | Sub Factor                         | Question Name                   | Question Label                                                                 |
+|------------------|-------------------------------------|----------------------------------|--------------------------------------------------------------------------------|
+| Your team         |                                     | Colocation                       | Are the members of this team generally in the same room?                       |
+| Your team         |                                     | Location                         | Where is this team based?                                                     |
+| Your team         |                                     | Team Size Finegrained            | How many members are in this team?                                            |
+| Your team         |                                     | Team Focus                       | In a typical week, how many teams do you perform work for (i.e. you join their meetings or perform tasks for them)? |
+| Your team         |                                     | Team Longevity                   | How long have the members of this team worked together as a team?             |
+| Your team         |                                     | Team Stability                   | In a normal situation, how often do new members join, or existing members leave, your current team? |
+| Your team         |                                     | Team Work Type                   | What kind of work best describes what your team does most of the time?        |
+| Your team         |                                     | Team Change                      | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
+| Your team         |                                     | Metateam Size                    | How large is the metateam from which teams are drawn in your organization?    |
+| Your organization |                                     | Organisation Sector              | Which sector is this organisation mostly active in?                           |
+| Your organization |                                     | Organisation Size                | What is the size of this organisation?                                        |
+| Your organization |                                     | Organizational Change            | In the past 2 months, what changes in your organisation have impacted your team's ability to work together effectively? |
+| Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING1                | Teams in our organization generally remain together for a year or more.       |
+| Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING2                | In our organizaton, teams change frequently.                                  |
+| Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING4                | The members of a team mostly remain with that team for a long time.           |
+| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
+| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
+| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
+| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY9             | Members of this team make an effort to listen to each others' views.          |
+| Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY1         | Team members have a say over who is part of a (new) team.                     |
+| Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY2         | When a new team is formed, the preferences of potential members are considered. |
+| Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY3         | Members are involved in the decision over who is in a team.                   |
+| Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT1         | This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements). |
+| Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT2         | Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration). |
+| Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT4         | This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools). |
+| Support structures| Task Interdependance               | TASKINTERDEPENDENCE2             | The work done by members of this team depends on the progress of other members. |
+| Support structures| Task Interdependance               | TASKINTERDEPENDENCE3             | Other members of my team depend on the work I do to perform their tasks.      |
+| Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL1         | The members of this team have the skills needed to overcome the issues they face in their work. |
+| Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL2         | Everyone on this team has enough training and/or experience for the work they do. |
+| Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL4         | This team has all the skills it needs to achieve its goals.                   |
+| Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING1       | The members of this team have a clear understanding of each other's skills and expertise. |
+| Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING2       | Within this team, members know how to effectively combine their skills to achieve team goals. |
+| Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
+| Support structures| Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
+| Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
+| Support structures| Team Conflict                      | RC1                              | The members of this team often experience moments of friction with each other. |
+| Support structures| Team Conflict                      | RC2                              | Different personalities in this team often clash or disagree with each other. |
+| Support structures| Team Conflict                      | RC3                              | There are often moments of tension between members of this team.              |
+| Teamwork          | Work Focus                         | WORKDISRUPTIONS1                 | I am frequently interrupted in my work for this team by other issues.         |
+| Teamwork          | Work Focus                         | WORKDISRUPTIONS4                 | I struggle to concentrate on tasks for this team due to disruptions (questions, meetings, emails, etc). |
+| Teamwork          | Work Focus                         | WORKDISRUPTIONS5                 | Getting distracted from the work I do for this team is a common occurrence.   |
+| Teamwork          | Work Focus                         | WORKFOCUS1                       | I am able to focus on high-priority tasks.                                    |
+| Teamwork          | Work Focus                         | WORKFOCUS2                       | On most workdays, I can maintain focus on my tasks.                           |
+| Teamwork          | Work Focus                         | WORKFOCUS5                       | On most workdays, I am able to sustain attention on my tasks without difficulty. |
+| Teamwork          | Task Cohesion                      | TASKCOHESION1                    | Our team is united in trying to reach its performance goals.                  |
+| Teamwork          | Task Cohesion                      | TASKCOHESION2                    | I’m happy with my team’s level of commitment to the task.                     |
+| Teamwork          | Task Cohesion                      | TASKCOHESION3                    | Our team members have similar ambitions for the performance of our team.      |
+| Teamwork          | Team Goal Commitment               | TEAMGOALCOMMITMENT1              | I am committed to pursuing the team’s goal.                                   |
+| Teamwork          | Team Goal Commitment               | TEAMGOALCOMMITMENT2              | I think it is important to reach the team’s goal.                             |
+| Teamwork          | Team Goal Commitment               | TEAMGOALCOMMITMENT3              | I really care about achieving the team’s goal.                                |
+| Teamwork          | Social Identification              | SOCIALIDENTIFICATION1            | I feel committed to my team.                                                  |
+| Teamwork          | Social Identification              | SOCIALIDENTIFICATION2            | I am glad to be on this team.                                                 |
+| Teamwork          | Social Identification              | SOCIALIDENTIFICATION3            | I identify with this team.                                                    |
+| Teamwork          | Social Cohesion                    | SOCIALCOHESION1                  | Our team celebrates personal milestones (e.g. birthdays, child birth, weddings, etc). |
+| Teamwork          | Social Cohesion                    | SOCIALCOHESION2                  | This team often engages in social activities (e.g. teambuilding, social outings, games). |
+| Teamwork          | Social Cohesion                    | SOCIALCOHESION3                  | Our team celebrates individual and collective achievements together.          |
+| Teamwork          | Social Cohesion                    | SOCIALCOHESION4                  | Team members frequently undertake social activities together (e.g. getting coffee, lunch, friday drinks). |
+| Outcomes          | Team Performance                   | TEAMPERFORMANCE1                 | This team achieves its assigned performance goals.                            |
+| Outcomes          | Team Performance                   | TEAMPERFORMANCE2                 | This team produces quality work.                                              |
+| Outcomes          | Team Performance                   | TEAMPERFORMANCE3                 | This team is productive.                                                      |
+| Outcomes          | Team Morale                        | TM1                              | I am proud of the work that I do for this team.                               |
+| Outcomes          | Team Morale                        | TM2                              | I am enthusiastic about the work that I do for this team.                     |
+| Outcomes          | Team Morale                        | TM3                              | I find the work that I do for this team full of meaning and purpose.          |
+| Outcomes          | Stakeholder Satisfaction           | SH1                              | Stakeholders are generally happy with what this team delivers.                |
+| Outcomes          | Stakeholder Satisfaction           | SH2                              | Stakeholders are generally happy with how fast this team responds to their needs. |
+| Outcomes          | Stakeholder Satisfaction           | SH3                              | Our stakeholders compliment us with the value that we deliver to them.        |
+| You               |                                     | Seniority                        | How long is your experience in your current role (or one similar to it)?      |
+| You               |                                     | Age Group                        | What is your age? (why we ask this)                                           |
+| You               |                                     | Role                             | What role best describes what you do in this team? (why we ask this)          |
+| You               | Personal Values: Self-Direction     | SELFDIRECTION1                   | It is important for me to think up new ideas.                                 |
+| You               | Personal Values: Self-Direction     | SELFDIRECTION2                   | I like to do things in my own way.                                            |
+| You               | Personal Values: Self-Direction     | SELFDIRECTION3                   | It is very important for me to be able to make my own decisions about what I do. |
+| You               | Personal Values: Self-Direction     | SELFDIRECTION4                   | I want to minimize my dependencies on other people.                           |
+| You               | Personal Values: Achievement        | ACHIEVEMENT1                     | It's very important for me to able to show my abilities.                      |
+| You               | Personal Values: Achievement        | ACHIEVEMENT2                     | I like it when people admire what I do.                                       |
+| You               | Personal Values: Achievement        | ACHIEVEMENT4                     | I hope people will recognize my achievements.                                 |
 
 ### Stakeholder Questionnaire
 
-|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
-|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
-|Stakeholder Feedback|Quality 1            |What this team delivers is of high quality.                                          |X               |X                   |X    |
-|Stakeholder Feedback|Quality 2            |I am satisfied with the quality of what this team delivers.                          |X               |X                   |X    |
-|Stakeholder Feedback|Quality 3            |When the team delivers work, it is usually free of serious issues (bugs, errors, mistakes).            |X               |X                    |X    |
-|Stakeholder Feedback|Responsiveness 1          |I frequently meet or interact with members of this team.                             |X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 2          |I have a good sense of what this team is working on.                                 |X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 3         |When I have an idea or suggestion, members of the team are available to listen to me.|X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 4          |The team frequently asks for my feedback, ideas or thoughts.                         |X               |X                   |X    |
-|Stakeholder Feedback|Release Frequency 1           |This team frequently delivers new versions.                                          |X               |X                   |X    |
-|Stakeholder Feedback|Release Frequency 2           |I am satisfied with how often new versions are released.                             |X               |X                   |X    |
-|Stakeholder Feedback|Release Frequency 3           |The frequency of new releases is good enough for my needs.                           |X               |X                   |X    |
-|Stakeholder Feedback|Team Value 1           |I am satisfied with the value that this teams delivers.                              |X               |X                   |X    |
-|Stakeholder Feedback|Team Value 3         |I am happy with the value that this team delivers every iteration.                   |X                |X                    |X    |
-|Stakeholders Context|Stakeholder Type|What best describes your stake in what this team delivers?                           |X               |X                   |X    |
+| Core Factor | Sub Factor                     | Question Name | Question Label                                                                 |
+|-------------|--------------------------------|----------------|---------------------------------------------------------------------------------|
+| Outcomes    | Stakeholders: Quality          | SHQ1           | What this team delivers is of high quality.                                     |
+| Outcomes    | Stakeholders: Quality          | SHQ2           | I am satisfied with the quality of what this team delivers.                     |
+| Outcomes    | Stakeholders: Quality          | SHQ3           | When the team delivers work, it is usually free of serious issues (bugs, errors, mistakes). |
+| Outcomes    | Stakeholders: Team Value       | SHTV1          | I am satisfied with the value that this team delivers.                          |
+| Outcomes    | Stakeholders: Team Value       | SHTV2          | I am happy with the value that this team delivers every iteration.              |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES1         | I frequently meet or interact with members of this team.                        |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES2         | I have a good sense of what this team is working on.                            |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES3         | When I have an idea or suggestion, members of the team are available to listen to me. |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES4         | The team frequently asks for my feedback, ideas or thoughts.                    |
+| Outcomes    | Stakeholders: Release Frequency| SHRF1          | The frequency of new releases is good enough for my needs.                      |
+| Outcomes    | Stakeholders: Release Frequency| SHRF2          | I am satisfied with how often this team delivers outcomes (i.e. releases, versions & other work). |
+| Outcomes    | Stakeholders: Release Frequency| SHRF3          | The frequency with which this team delivers outcomes (i.e. releases, versions & other work) is good enough for my needs. |
+| You         |                                |                |                                                                                 |
+| You         |                                | Stakeholder Type | What best describes your stake in what this team delivers?                      |
 
 ### Supporter Questionnaire
 
-|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
-|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
-|Supporting Leadership       |Supporting Leadership 1    |It is important for me to create a sense of community among employees.              |X                |X                   |X          |
-|Supporting Leadership       |Supporting Leadership 2    |I spend time to form quality relationships with this team.                          |X                |X                   |X          |
-|Supporting Leadership       |Supporting Leadership 3    |I frequently interact with this team to learn where they need my support.           |X                |X                   |X          |
-|Support For Team Autonomy   |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.  |X                |X                   |X          |
-|Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
+| Core Factor       | Sub Factor                 | Question Name | Question Label                                                                  |
+|-------------------|----------------------------|---------------|----------------------------------------------------------------------------------|
+| Support structures| Supporting Leadership      | SUPL1         | It is important for me to create a sense of community among employees.          |
+| Support structures| Supporting Leadership      | SUPL2         | I spend time to form quality relationships with this team.                      |
+| Support structures| Supporting Leadership      | SUPL3         | I frequently interact with this team to learn where they need my support.       |
+| Support structures| Support for Team Autonomy  | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
+| Support structures| Support for Team Autonomy  | SUPTA2L       | I actively support this team to manage how they do their work.                  |
+| You               |                            | SupporterRole | What role best describes your supporting role towards this team?                |
+| You               |                            | SpanOfControl | How many teams are you supporting?                                              |
 
 ## Agile Mindset Model (Beta)
 Learn more about this model and how to understand it [here](https://github.com/theliberators/columinity.docs/wiki/How-to-understand-the-Agile-Mindset-model).
 
 ### Team Member Questionnaire
-| Core Factor         | Question Name / Factor              | Question Label                                                                 | Scrum | Scrum (Non-Software) | Agile/Other |
-|---------------------|-------------------------------------|-------------------------------------------------------------------------------|-------|-----------------------|-------------|
-| Knowledge Impulses  | Shared Learning 1                  | This team frequently works with other groups or teams to solve shared problems. | X     | X                     | X           |
-| Knowledge Impulses  | Shared Learning 2                  | Teams in this organization share what they learn with other teams.            | X     | X                     | X           |
-| Knowledge Impulses  | Shared Learning 3                  | Members from this team frequently meet with other teams to identify improvements. | X     | X                     | X           |
-| Knowledge Impulses  | Psychological Safety 1             | In this team, it is easy for members to bring up concerns.                    | X     | X                     | X           |
-| Knowledge Impulses  | Psychological Safety 2             | Members of this team are understanding when someone makes a mistake.          | X     | X                     | X           |
-| Knowledge Impulses  | Psychological Safety 3             | In this team, it is easy to give open and honest feedback to each other.      | X     | X                     | X           |
-| Knowledge Impulses  | Psychological Safety 4             | Members of this team make an effort to listen to each others' views.          | X     | X                     | X           |
-| Work Design         | Value Focus 1                      | The Product Owner of this team has a clear vision for the product.            | X     | X                     |             |
-| Work Design         | Value Focus 2                      | The Product Backlog of this team is ordered with a strategy in mind.          | X     | X                     | X           |
-| Work Design         | Value Focus 3                      | Everyone in this team is familiar with the vision for the product.            | X     | X                     | X           |
-| Work Design         | Value Focus 4                      | This team has a clear vision for the product.                                 |       |                       | X           |
-| Work Design         | Shared Goals 1                   	| This team generally has clear Sprint Goals.                                  	| X    	| X                    	|            	|
-| Work Design        	| Shared Goals 2                   	| During Sprint Planning, this team formulates a clear goal for the Sprint.   	|	X	   		|
+
+| Core Factor           | Sub Factor                          | Question Name                | Question Label                                                                                   |
+|-----------------------|-------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
+| Your team             |                                     | Colocation                   | Are the members of this team generally in the same room?                                         |
+| Your team             |                                     | Team Size Finegrained        | How many members are in this team?                                                               |
+| Your team             |                                     | Team Longevity               | How long have the members of this team worked together as a team?                               |
+| Your team             |                                     | Team Stability               | In a normal situation, how often do new members join, or existing members leave, your current team? |
+| Your team             |                                     | Team Work Type               | What kind of work best describes what your team does most of the time?                          |
+| Your team             |                                     | Team Change                  | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
+| Your team             |                                     | Location                     | Where is this team based?                                                                        |
+| Your organization     |                                     | Organisation Sector          | Which sector is this organisation mostly active in?                                              |
+| Your organization     |                                     | Organisation Size            | What is the size of this organisation?                                                           |
+| Your organization     |                                     | Organizational Change        | In the past 2 months, what changes in your organisation have impacted your team's ability to work together effectively? |
+| Knowledge impulses    | Shared Learning                     | SL1                          | This team frequently works with other groups or teams to solve shared problems.                 |
+| Knowledge impulses    | Shared Learning                     | SL2                          | Teams in this organization share what they learn with other teams.                              |
+| Knowledge impulses    | Shared Learning                     | SL3                          | Members from this team frequently meet with other teams to identify improvements.               |
+| Knowledge impulses    | Learning Opportunities              | LEARNINGOPPORTUNITIES1       | In my organization, it is is encouraged to attend professional conferences or events.           |
+| Knowledge impulses    | Learning Opportunities              | LEARNINGOPPORTUNITIES2       | I have access to a variety of learning resources (e.g. online courses, workshops, literature, meet-ups) in this organization. |
+| Knowledge impulses    | Learning Opportunities              | LEARNINGOPPORTUNITIES3       | My organization frequently organizes events or meetings to promote informal knowledge transfer. |
+| Knowledge impulses    | Learning Opportunities              | LEARNINGOPPORTUNITIES4       | My organization regularly provides opportunities for professional development                   |
+| Knowledge impulses    | Learning Opportunities              | LEARNINGOPPORTUNITIES5       | My organization provides platforms (e.g., internal forums, knowledge bases, wikis, blogs) for employees to share and access knowledge. |
+| Knowledge impulses    | Psychological Safety                | PSYCHOLOGICALSAFETY4         | In this team, it is easy for members to bring up concerns.                                       |
+| Knowledge impulses    | Psychological Safety                | PSYCHOLOGICALSAFETY6         | Members of this team are understanding when someone makes a mistake.                            |
+| Knowledge impulses    | Psychological Safety                | PSYCHOLOGICALSAFETY8         | In this team, it is easy to give open and honest feedback to each other.                        |
+| Knowledge impulses    | Psychological Safety                | PSYCHOLOGICALSAFETY9         | Members of this team make an effort to listen to each others' views.                            |
+| Work design           | Cross-Functionality                 | CROSSFUNCTIONALITYSKILL1     | The members of this team have the skills needed to overcome the issues they face in their work. |
+| Work design           | Cross-Functionality                 | CROSSFUNCTIONALITYSKILL2     | Everyone on this team has enough training and/or experience for the work they do.               |
+| Work design           | Cross-Functionality                 | CROSSFUNCTIONALITYSKILL4     | This team has all the skills it needs to achieve its goals.                                     |
+| Work design           | Self Management                     | SM1                          | This team has control over the scheduling of teamwork.                                           |
+| Work design           | Self Management                     | SM2                          | This team is free to choose the method(s) to use in carrying out work.                          |
+| Work design           | Self Management                     | SM3                          | This team is able to choose the way to go about its work.                                       |
+| Work design           | Shared Goals                        | SG1                          | This team generally has clear goals for each iteration.                                          |
+| Work design           | Shared Goals                        | SG2                          | At the start of each iteration, this team formulates a clear goal.                              |
+| Work design           | Value Focus                         | VF1                          | Everyone in this team is familiar with the vision for the product.                              |
+| Work design           | Value Focus                         | VF2                          | The work backlog for this team is prioritized with a longer-term strategy in mind.              |
+| Work design           | Value Focus                         | VF3                          | Our team's decisions about which work to prioritize are guided by a clear strategy or vision.   |
+| Work design           | Value Focus                         | VF4                          | This team has a clear strategy or vision for determining the value of potential work.           |
+| Leadership            | Experienced management support      | MS1                          | People in a management position generally understand why this team uses an Agile approach (i.e. Scrum, XP, LeSS). |
+| Leadership            | Experienced management support      | MS2                          | People in a management position help this team work with Agile (i.e. Scrum, XP, LeSS).          |
+| Leadership            | Support for continuous improvement  | SUPCI1                       | People in a management position encourage this team to improve our processes, technologies and work methods. |
+| Leadership            | Support for continuous improvement  | SUPCI2                       | People in a management position create an environment for this team to learn, experiment and improve. |
+| Leadership            | Support for responsiveness          | SUPRES1                      | People in a management position do what they can to help this team to release more frequently.  |
+| Leadership            | Support for responsiveness          | SUPRES2                      | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
+| Leadership            | Support for stakeholder collaboration | SUPSC1                    | People in a management position actively support this team to work (more) closely with stakeholders. |
+| Leadership            | Support for stakeholder collaboration | SUPSC2                    | People in a management position help this team to understand why our work is important.         |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION1          | It is important to our team that we involve customers from the start.                           |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION2          | Our team strives to understand what customers need by interacting with them directly.           |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION3          | Members in my team find it essential to interact with customers frequently.                     |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION4          | It is important for our team to evaluate our work with customers.                               |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION5          | It is essential for our team to get frequent feedback from customers.                           |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE1       | Our team prefers to address work problems openly.                                                |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE2       | When our team encounters difficulties, we find it important to discuss solutions together.      |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE3       | Our team members like to share their thoughts when someone in the team seeks advice.            |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE4       | Members in our team find it valuable to ask each other for advice on work problems.             |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE5       | As a team, we like to seek input from each other when tackling complex issues.                  |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT1              | Members of this team like to come up with new ideas to better complete our tasks.               |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT2              | Our team sees the value in trying new approaches to learn from them.                            |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT3              | It is important to our team to learn lessons from new problems we face at work.                 |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT4              | Members of this team like to explore new ways to better complete our work.                      |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT5              | When our team runs into difficulties at work, we like to search for different ways to overcome them. |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE1       | We want to be accountable for the work we do as a team.                                          |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE2       | Our team prefers to have the autonomy to contribute to decisions on how to proceed.             |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE3       | Our team prefers to decide together how best to approach our work.                              |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE4       | It is important for our team to contribute to setting goals for the work we do.                 |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE5       | Our team likes to take initiative in organizing tasks and responsibilities.                     |
+| Outcomes              | Team Performance                    | TEAMPERFORMANCE1             | This team achieves its assigned performance goals.                                               |
+| Outcomes              | Team Performance                    | TEAMPERFORMANCE2             | This team produces quality work.                                                                |
+| Outcomes              | Team Performance                    | TEAMPERFORMANCE3             | This team is productive.                                                                        |
+| Outcomes              | Team Morale                         | TM1                          | I am proud of the work that I do for this team.                                                  |
+| Outcomes              | Team Morale                         | TM2                          | I am enthusiastic about the work that I do for this team.                                        |
+| Outcomes              | Team Morale                         | TM3                          | I find the work that I do for this team full of meaning and purpose.                             |
+| Outcomes              | Stakeholder Satisfaction            | SH1                          | Stakeholders are generally happy with what this team delivers.                                   |
+| Outcomes              | Stakeholder Satisfaction            | SH2                          | Stakeholders are generally happy with how fast this team responds to their needs.               |
+| Outcomes              | Stakeholder Satisfaction            | SH3                          | Our stakeholders compliment us with the value that we deliver to them.                          |
+| You                   |                                     | Age Group                    | What is your age? (why we ask this)                                                              |
+| You                   |                                     | Role                         | What role best describes what you do in this team? (why we ask this)
 
 ### Stakeholder Questionnaire
 
-|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
-|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
-|Stakeholder Feedback|Quality 1            |What this team delivers is of high quality.                                          |X               |X                   |X    |
-|Stakeholder Feedback|Quality 2            |I am satisfied with the quality of what this team delivers.                          |X               |X                   |X    |
-|Stakeholder Feedback|Quality 3            |When the team delivers work, it is usually free of serious issues (bugs, errors, mistakes).            |X               |X                    |X    |
-|Stakeholder Feedback|Responsiveness 1          |I frequently meet or interact with members of this team.                             |X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 2          |I have a good sense of what this team is working on.                                 |X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 3         |When I have an idea or suggestion, members of the team are available to listen to me.|X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 4          |The team frequently asks for my feedback, ideas or thoughts.                         |X               |X                   |X    |
-|Stakeholder Feedback|Team Value 1           |I am satisfied with the value that this teams delivers.                              |X               |X                   |X    |
-|Stakeholder Feedback|Team Value 3         |I am happy with the value that this team delivers every iteration.                   |X                |X                    |X    |
-|Stakeholders Context|Stakeholder Type|What best describes your stake in what this team delivers?                           |X               |X                   |X    |
+| Core Factor | Sub Factor                     | Question Name | Question Label                                                                                   |
+|-------------|--------------------------------|---------------|--------------------------------------------------------------------------------------------------|
+| Outcomes    | Stakeholders: Quality          | SHQ1          | What this team delivers is of high quality.                                                      |
+| Outcomes    | Stakeholders: Quality          | SHQ2          | I am satisfied with the quality of what this team delivers.                                      |
+| Outcomes    | Stakeholders: Quality          | SHQ3          | When the team delivers work, it is usually free of serious issues (bugs, errors, mistakes).        |
+| Outcomes    | Stakeholders: Team Value       | SHTV1         | I am satisfied with the value that this teams delivers.                                          |
+| Outcomes    | Stakeholders: Team Value       | SHTV2         | I am happy with the value that this team delivers every iteration.                               |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES1        | I frequently meet or interact with members of this team.                                         |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES2        | I have a good sense of what this team is working on.                                             |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES3        | When I have an idea or suggestion, members of the team are available to listen to me.              |
+| Outcomes    | Stakeholders: Responsiveness   | SHRES4        | The team frequently asks for my feedback, ideas or thoughts.                                     |
+| Outcomes    | Stakeholders: Release Frequency| SHRF1         | The frequency of new releases is good enough for my needs.                                       |
+| Outcomes    | Stakeholders: Release Frequency| SHRF2         | I am satisfied with how often this team delivers outcomes (i.e. releases, versions & other work).  |
+| Outcomes    | Stakeholders: Release Frequency| SHRF3         | The frequency with which this team delivers outcomes (i.e. releases, versions & other work) is good enough for my needs. |
+| You         |                                | Stakeholder Type | What best describes your stake in what this team delivers?                                      |
 
 ### Supporter Questionnaire
 
-|Core Factor            |Question Name / Factor                |Question Label                                                                                               |Scrum |Scrum (Non-software)|Agile/Other|
-|-----------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------|------|--------------------|-----------|
-|Supporting Leadership       |Supporting Leadership 1    |It is important for me to create a sense of community among employees.              |X                |X                   |X          |
-|Supporting Leadership       |Supporting Leadership 2    |I spend time to form quality relationships with this team.                          |X                |X                   |X          |
-|Supporting Leadership       |Supporting Leadership 3    |I frequently interact with this team to learn where they need my support.           |X                |X                   |X          |
-|Support For Team Autonomy   |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.  |X                |X                   |X          |
-|Support For Team Autonomy   |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                      |X                |X                   |X          |
-|Management Support  |Support For Continuous Improvement 1|I encourage this team to improve their processes, technologies and work methods.     |X               |X                   |X    |
-|Management Support  |Support For Continuous Improvement 2|I create an environment for this team where they can learn, experiment and improve.  |X               |X                   |X    |
-|Management Support  |Support For Responsiveness 1|I do what I can to help this team to release more frequently.                        |X               |X                   |X    |
-|Management Support  |Support For Responsiveness 2|I remove obstacles that make it hard for this team to release (more) frequently.     |X               |X                   |X    |
