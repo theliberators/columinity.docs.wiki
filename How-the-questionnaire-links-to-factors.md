@@ -92,7 +92,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Management Support    | Support for Responsiveness       | SUPRES2                          | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
 | Management Support    | Support for Continuous Improvement | SUPCI1                        | People in a management position encourage this team to improve our processes, technologies and work methods. |
 | Management Support    | Support for Continuous Improvement | SUPCI2                        | People in a management position create an environment for this team to learn, experiment and improve. |
-| Outcomes              | Scrum Experience                 | TeamExperienceWithMethodology    | I consider this team to be very experienced with the work method they use (i.e. Scrum, Agile, Kanban). |
+| Outcomes              | Scrum Experience                 | Experience   | I consider this team to be very experienced with the work method they use (i.e. Scrum, Agile, Kanban). |
 | Outcomes              | Team Morale                      | TM1                              | I am proud of the work that I do for this team. |
 | Outcomes              | Team Morale                      | TM2                              | I am enthusiastic about the work that I do for this team. |
 | Outcomes              | Team Morale                      | TM3                              | I find the work that I do for this team full of meaning and purpose. |
