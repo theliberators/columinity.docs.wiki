@@ -106,43 +106,56 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 ### Stakeholder Questionnaire
 
-|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile/Other|
-|--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
-|Stakeholder Feedback|Quality 1            |What this team delivers is of high quality.                                          |X               |X                   |X    |
-|Stakeholder Feedback|Quality 2            |I am satisfied with the quality of what this team delivers.                          |X               |X                   |X    |
-|Stakeholder Feedback|Quality 3            |When the team delivers work, it is usually free of serious issues (bugs, errors, mistakes).            |X               |X                    |X    |
-|Stakeholder Feedback|Responsiveness 1          |I frequently meet or interact with members of this team.                             |X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 2          |I have a good sense of what this team is working on.                                 |X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 3         |When I have an idea or suggestion, members of the team are available to listen to me.|X               |X                   |X    |
-|Stakeholder Feedback|Responsiveness 4          |The team frequently asks for my feedback, ideas or thoughts.                         |X               |X                   |X    |
-|Stakeholder Feedback|Release Frequency 1           |This team frequently delivers new versions.                                          |X               |X                   |X    |
-|Stakeholder Feedback|Release Frequency 2           |I am satisfied with how often new versions are released.                             |X               |X                   |X    |
-|Stakeholder Feedback|Release Frequency 3           |The frequency of new releases is good enough for my needs.                           |X               |X                   |X    |
-|Stakeholder Feedback|Team Value 1           |I am satisfied with the value that this teams delivers.                              |X               |X                   |X    |
-|Stakeholder Feedback|Team Value 3         |I am happy with the value that this team delivers every iteration.                   |X                |X                    |X    |
-|Stakeholders Context|Stakeholder Type|What best describes your stake in what this team delivers?                           |X               |X                   |X    |
+| Core Factor     | Sub Factor                      | Question Name | Question Label                                                                 |
+|-----------------|----------------------------------|---------------|--------------------------------------------------------------------------------|
+| Responsiveness  | Stakeholders: Responsiveness     | SHRES1        | I frequently meet or interact with members of this team.                       |
+| Responsiveness  | Stakeholders: Responsiveness     | SHRES2        | I have a good sense of what this team is working on.                           |
+| Responsiveness  | Stakeholders: Responsiveness     | SHRES3        | When I have an idea or suggestion, members of the team are available to listen to me. |
+| Responsiveness  | Stakeholders: Responsiveness     | SHRES4        | The team frequently asks for my feedback, ideas or thoughts.                   |
+| Responsiveness  | Stakeholders: Release Frequency  | SHRF1         | The frequency of new releases is good enough for my needs.                     |
+| Responsiveness  | Stakeholders: Release Frequency  | SHRF2         | I am satisfied with how often this team delivers outcomes (i.e. releases, versions & other work). |
+| Responsiveness  | Stakeholders: Release Frequency  | SHRF3         | The frequency with which this team delivers outcomes (i.e. releases, versions & other work) is good enough for my needs. |
+| Outcomes        | Stakeholders: Quality            | SHQ1          | What this team delivers is of high quality.                                    |
+| Outcomes        | Stakeholders: Quality            | SHQ2          | I am satisfied with the quality of what this team delivers.                    |
+| Outcomes        | Stakeholders: Quality            | SHQ3          | When the team delivers work, it is usually free of serious issues (bugs, errors, mistakes). |
+| Outcomes        | Stakeholders: Team Value         | SHTV1         | I am satisfied with the value that this team delivers.                         |
+| Outcomes        | Stakeholders: Team Value         | SHTV2         | I am happy with the value that this team delivers every iteration.            |
+| You             |                                  | Stakeholder Type | What best describes your stake in what this team delivers?                     |
 
 ### Supporter Questionnaire
-|Category            |Question Name   |Question Label                                                                       |Scrum (Software)|Scrum (Non-Software)|Agile/Other|
-|--------------------|----------------|-------------------------------------------------------------------------------------|----------------|--------------------|-----|
-|Management Support  |Management Support 1|People in a management position generally understand why this team works with Scrum. |X               |X                   |     |
-|Management Support  |Management Support 2|People in a management position help this team work with Scrum.                      |X               |X                   |     |
-|Management Support  |Management Support 3|People in a management position generally understand why this team uses an Agile approach.|                |                    |X    |
-|Management Support  |Management Support 4|People in a management position help this team work with Agile.                      |                |                    |X    |
-|Management Support  |Support For Continuous Improvement 1|I encourage this team to improve their processes, technologies and work methods.     |X               |X                   |X    |
-|Management Support  |Support For Continuous Improvement 2|I create an environment for this team where they can learn, experiment and improve.  |X               |X                   |X    |
-|Management Support  |Support For Responsiveness 1|I do what I can to help this team to release more frequently.                        |X               |X                   |X    |
-|Management Support  |Support For Responsiveness 2|I remove obstacles that make it hard for this team to release (more) frequently.     |X               |X                   |X    |
-|Management Support  |Support For Stakeholder Concern 1|I actively support this team to work (more) closely with stakeholders.               |X               |X                   |X    |
-|Management Support  |Support For Stakeholder Concern 2|I make sure that this team knows why their work is important.                        |X               |X                   |X    |
-|Management Support  |Support For Team Autonomy 1|I encourage this team to make their own choices rather than being told what to do.   |X               |X                   |X    |
-|Management Support  |Support For Team Autonomy 2|I actively support this team to manage how they do their work.                       |X               |X                   |X    |
-|Management Support  |Benefits of Agile 1|Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies.|X               |X                   |X    |
-|Management Support  |Benefits of Agile 2|Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies.|X               |X                   |X    |
-|Management Support  |Benefits of Agile 3|Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product.|X               |X                   |X    |
-|Management Support  |Supporting Leadership 1|It is important for me to create a sense of community among employees.               |X               |X                   |X    |
-|Management Support  |Supporting Leadership 2|I spend time to form quality relationships with this team.                           |X               |X                   |X    |
-|Management Support  |Supporting Leadership 3|I frequently interact with this team to learn where they need my support.            |X               |X                   |X    |
+
+| Core Factor        | Sub Factor                          | Question Name | Question Label                                                                 |
+|--------------------|--------------------------------------|---------------|--------------------------------------------------------------------------------|
+| Management Support | Management Support                   | BENF1         | Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies. |
+| Management Support | Management Support                   | BENF2         | Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies. |
+| Management Support | Management Support                   | BENF3         | Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product. |
+| Management Support | Management Support                   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
+| Management Support | Management Support                   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
+| Management Support | Management Support                   | SUPL1         | It is important for me to create a sense of community among employees.         |
+| Management Support | Management Support                   | SUPL2         | I spend time to form quality relationships with this team.                     |
+| Management Support | Management Support                   | SUPL3         | I frequently interact with this team to learn where they need my support.      |
+| Management Support | Management Support                   | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
+| Management Support | Management Support                   | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
+| Management Support | Management Support                   | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
+| Management Support | Management Support                   | SUPSC2L       | I make sure that this team knows why their work is important.                  |
+| Management Support | Management Support                   | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
+| Management Support | Management Support                   | SUPTA2L       | I actively support this team to manage how they do their work.                 |
+| Management Support | Supporting Leadership                | SUPL1         | It is important for me to create a sense of community among employees.         |
+| Management Support | Supporting Leadership                | SUPL2         | I spend time to form quality relationships with this team.                     |
+| Management Support | Supporting Leadership                | SUPL3         | I frequently interact with this team to learn where they need my support.      |
+| Management Support | Benefits Of Agile                    | BENF1         | Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies. |
+| Management Support | Benefits Of Agile                    | BENF2         | Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies. |
+| Management Support | Benefits Of Agile                    | BENF3         | Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product. |
+| Management Support | Support for Stakeholder Concern      | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
+| Management Support | Support for Stakeholder Concern      | SUPSC2L       | I make sure that this team knows why their work is important.                  |
+| Management Support | Support for Team Autonomy            | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
+| Management Support | Support for Team Autonomy            | SUPTA2L       | I actively support this team to manage how they do their work.                 |
+| Management Support | Support for Responsiveness           | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
+| Management Support | Support for Responsiveness           | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
+| Management Support | Support for Continuous Improvement   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
+| Management Support | Support for Continuous Improvement   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
+| You                |                                      | SupporterRole | What role best describes your supporting role towards this team?              |
+| You                |                                      | SpanOfControl | How many teams are you supporting?                                            |
 
 ## Teamwork Quality Model
 Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Teamwork-quality-model).
