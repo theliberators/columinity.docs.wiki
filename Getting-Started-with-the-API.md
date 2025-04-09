@@ -135,7 +135,7 @@ This returns a paged list of teams:
                 "Agile"
             ],
             "metaData": [],
-            "teamType": "Agile",
+            "teamTraitKeys": [ "agile" ],
             "archived": false
         },
         {
@@ -146,7 +146,7 @@ This returns a paged list of teams:
                 "Scrum team"
             ],
             "metaData": [],
-            "teamType": "ScrumSoftware",
+            "teamTraitKeys": [ "software", "agile" ],
             "archived": false
         },
     ],
@@ -202,7 +202,7 @@ Authorization: Bearer [access_token]
   "Name": "My Team",
   "NotificationEmail": "team@team.com",
   "Tags": [ "Tag 1", "Tag 2" ],
-  "TeamType": "Agile",
+  "TeamTraitKeys": [ "agile" ],
   "MetaData": [
     {
       "Key": "internal_id",
