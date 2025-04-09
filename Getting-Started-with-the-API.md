@@ -173,7 +173,7 @@ Authorization: Bearer [access_token]
   "Name": "My Team",
   "NotificationEmail": "team@team.com",
   "Tags": [ "Tag 1", "Tag 2" ],
-  "TeamType": "Agile",
+  "TeamTraitKeys": [" agile", "software", "iterations" ],
   "MetaData": [
     {
       "Key": "internal_id",
