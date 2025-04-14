@@ -21,7 +21,7 @@ This export contains the information we show under "Teams" in the Teams Dashboar
 | Column Name | Column Index | Description |
 |-------------|--------------|-------------|
 | Team | 1 | Name of the team |
-| Team Type | 2 | Type of the team (e.g., Scrum team) |
+| Team Type | 2 | Concatenated list of traits applicable this team |
 | Team Tags | 3 | Tags associated with the team (comma-separated) |
 | Snapshot | 4 | Snapshot number or identifier |
 | Snapshot Date | 5 | Date when the snapshot was taken |
