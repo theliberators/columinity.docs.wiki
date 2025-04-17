@@ -8,7 +8,7 @@ How Agile is the mindset in your team(s), and how does it impact team effectiven
 
 We consider a team effective when it has satisfied stakeholders (customers, users, internal stakeholders, etc) and when team morale is high. This definition doesn't cover everything (like ROI), but it works across many teams. It is also [common in team research](https://arxiv.org/pdf/1801.06475.pdf).
 
-In the model visualization, team effectiveness is represented with the blue sphere. Its score is calculated from team morale, stakeholder happiness, and team value measures. The first two are measured from the perspective of team members, and the last is measured from the perspective of stakeholders. This means that we include the evaluation of both team members and stakeholders.
+In the model visualization, team effectiveness is represented with the blue sphere. Its score is calculated from team morale, stakeholder happiness, and team value measures. The first two are measured from the perspective of team members, and the last is measured from the perspective of stakeholders. This means that we include the evaluation of both team members and stakeholders. Team performance is included as another indicator.
 
 ## Agile Mindset
 
