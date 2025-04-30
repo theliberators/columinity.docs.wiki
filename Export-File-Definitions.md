@@ -56,12 +56,12 @@ This export returns the factor scores for the selected set of teams grouped into
 | Team / Organization | 3 | Name of the team or organization |
 | Tags | 4 | Any tags associated with the team or organization |
 | Normalized Average Score (Weighted) | 5 | The weighted average score for the factor, normalized to a scale of 1-100 |
-| Lower Quartile | 6 | The lower quartile value for the factor's score |
-| Upper Quartile | 7 | The upper quartile value for the factor's score |
+| Lower Quartile | 6 | The lower 15% percentile value for the factor's score (name suggests quartile, but it is the 15% percentile) |
+| Upper Quartile | 7 | The upper 85% percentile value for the factor's score (name suggests quartile, but it is the 85% percentile) |
 | Qualification | 8 | Qualitative assessment of the score (e.g., Neutral) |
 | Benchmark | 9 | The benchmark score for comparison |
-| Benchmark Lower Quartile | 10 | The lower quartile of the benchmark score |
-| Benchmark Upper Quartile | 11 | The upper quartile of the benchmark score |
+| Benchmark Lower Quartile | 10 | The lower 15% percentile value of the benchmark score (name suggests quartile, but it is the 15% percentile) |
+| Benchmark Upper Quartile | 11 | The upper 85% percentile value of the benchmark score (name suggests quartile, but it is the 85% percentile) |
 
 Notes on this export:
 - In the Teams Dashboard, each factor score has a breakdown of scores into teams. 
