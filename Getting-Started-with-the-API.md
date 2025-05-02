@@ -228,6 +228,98 @@ Authorization: Bearer [access_token]
 
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
+## Retrieving factor scores for a Teams Dashboard
+To load factor scores for sampling windows, you can q
+
+```
+POST /v1/factorscores/[organizationkey]/organization 
+HTTP/1.1
+Host: localhost:8093
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+
+{
+  "ModelKey": "agilescrumteameffectiveness",
+  "FactorKeys": ["9dca17c0-2155-4666-908f-ae28f29941af"],
+  "PeriodGrouping": "PreviousMonth",
+  "Benchmark": "TopSamplesByEffectiveness"
+}
+```
+
+This returns the factor score for the selected factor ("Responsiveness") for the sampling window from 2025-04-02 to 2025-05-02, which includes 22 participants from five teams. The response includes a breakdown by teams and segments. If teams have "low-trust mode" enabled, they will be listed as "Anonymized".
+
+```
+{
+    "from": "2025-04-02T09:12:17.2939918+02:00",
+    "to": "2025-05-02T09:12:17.2939918+02:00",
+    "items": [
+        {
+            "key": "9dca17c0-2155-4666-908f-ae28f29941af",
+            "name": "Responsiveness",
+            "score": 49,
+            "upperConfidence": 62,
+            "lowerConfidence": 37,
+            "sampleSize": 22,
+            "qualification": "Neutral",
+            "breakdown": [
+                {
+                    "name": "Stakeholder",
+                    "score": 46,
+                    "type": "Segment"
+                },
+                {
+                    "name": "TeamMember",
+                    "score": 51,
+                    "type": "Segment"
+                },
+                {
+                    "name": "Anonymized",
+                    "score": 46,
+                    "type": "Team"
+                },
+                {
+                    "name": "Columinity Fifth Team",
+                    "score": 50,
+                    "type": "Team"
+                },
+                {
+                    "name": "Columinity Fourth Team",
+                    "score": 58,
+                    "type": "Team"
+                },
+                {
+                    "name": "Columinity Second Team",
+                    "score": 49,
+                    "type": "Team"
+                },
+                {
+                    "name": "Demo Team for Columinity",
+                    "score": 37,
+                    "type": "Team"
+                }
+            ],
+            "delta": {
+                "score": 0,
+                "from": "2025-03-02T09:12:17.2939918+01:00",
+                "to": "2025-04-02T09:12:17.2939918+02:00",
+                "sampleSize": 0
+            },
+            "benchmark": {
+                "score": 59,
+                "upperConfidence": 73,
+                "lowerConfidence": 45
+            }
+        }
+    ],
+    "pageSize": 0,
+    "page": 0,
+    "totalItems": 1
+}
+```
+
+The end date of the sampling window can be specified using "ForDate", and the size of the sampling window can be adjusted through "PeriodGrouping". This also influences the delta period, which is always the period of the same duration before the selected period. If no specific factorkeys are provided, all factors for the selected model with response data are returned.
+
 ## Exporting factor scores for a Teams Dashboard
 The API makes it possible to [programmatically export](https://externalapi.columinity.com/docs/index.html#tag/Export) the various .CSV exports available in the Teams Dashboard or Coaching Center. For example, to export the factor scores for a Teams Dashboard, perform a POST operation with the key of the Organization / Teams Dashboard and the key of the Model (see "Get Models"):
 
