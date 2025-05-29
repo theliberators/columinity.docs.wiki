@@ -179,10 +179,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING1                | Teams in our organization generally remain together for a year or more.       |
 | Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING2                | In our organizaton, teams change frequently.                                  |
 | Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING4                | The members of a team mostly remain with that team for a long time.           |
-| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
-| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
-| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
-| Support structures| Psychological Safety               | PSYCHOLOGICALSAFETY9             | Members of this team make an effort to listen to each others' views.          |
 | Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY1         | Team members have a say over who is part of a (new) team.                     |
 | Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY2         | When a new team is formed, the preferences of potential members are considered. |
 | Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY3         | Members are involved in the decision over who is in a team.                   |
@@ -197,8 +193,12 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING1       | The members of this team have a clear understanding of each other's skills and expertise. |
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING2       | Within this team, members know how to effectively combine their skills to achieve team goals. |
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
-| Teamwork | Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
-| Teamwork | Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
+| Support structures| Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
+| Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
+| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
+| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
+| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
+| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY9             | Members of this team make an effort to listen to each others' views.          |
 | Teamwork | Team Conflict                      | RC1                              | The members of this team often experience moments of friction with each other. |
 | Teamwork | Team Conflict                      | RC2                              | Different personalities in this team often clash or disagree with each other. |
 | Teamwork | Team Conflict                      | RC3                              | There are often moments of tension between members of this team.              |
