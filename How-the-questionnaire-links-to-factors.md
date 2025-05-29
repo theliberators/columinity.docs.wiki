@@ -197,11 +197,11 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING1       | The members of this team have a clear understanding of each other's skills and expertise. |
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING2       | Within this team, members know how to effectively combine their skills to achieve team goals. |
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
-| Support structures| Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
-| Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
-| Support structures| Team Conflict                      | RC1                              | The members of this team often experience moments of friction with each other. |
-| Support structures| Team Conflict                      | RC2                              | Different personalities in this team often clash or disagree with each other. |
-| Support structures| Team Conflict                      | RC3                              | There are often moments of tension between members of this team.              |
+| Teamwork | Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
+| Teamwork | Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
+| Teamwork | Team Conflict                      | RC1                              | The members of this team often experience moments of friction with each other. |
+| Teamwork | Team Conflict                      | RC2                              | Different personalities in this team often clash or disagree with each other. |
+| Teamwork | Team Conflict                      | RC3                              | There are often moments of tension between members of this team.              |
 | Teamwork          | Work Focus                         | WORKDISRUPTIONS1                 | I am frequently interrupted in my work for this team by other issues.         |
 | Teamwork          | Work Focus                         | WORKDISRUPTIONS4                 | I struggle to concentrate on tasks for this team due to disruptions (questions, meetings, emails, etc). |
 | Teamwork          | Work Focus                         | WORKDISRUPTIONS5                 | Getting distracted from the work I do for this team is a common occurrence.   |
