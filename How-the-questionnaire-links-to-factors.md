@@ -185,8 +185,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT1         | This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements). |
 | Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT2         | Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration). |
 | Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT4         | This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools). |
-| Support structures| Task Interdependance               | TASKINTERDEPENDENCE2             | The work done by members of this team depends on the progress of other members. |
-| Support structures| Task Interdependance               | TASKINTERDEPENDENCE3             | Other members of my team depend on the work I do to perform their tasks.      |
 | Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL1         | The members of this team have the skills needed to overcome the issues they face in their work. |
 | Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL2         | Everyone on this team has enough training and/or experience for the work they do. |
 | Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL4         | This team has all the skills it needs to achieve its goals.                   |
@@ -195,6 +193,9 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
 | Support structures| Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
 | Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
+| Teamwork| Task Interdependance               | TASKINTERDEPENDENCE2             | The work done by members of this team depends on the progress of other members. |
+| Teamwork| Task Interdependance               | TASKINTERDEPENDENCE3             | Other members of my team depend on the work I do to perform their tasks.      |
+
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
