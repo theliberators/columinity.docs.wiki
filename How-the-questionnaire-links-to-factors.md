@@ -237,7 +237,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | You               | Personal Values: Self-Direction     | SELFDIRECTION2                   | I like to do things in my own way.                                            |
 | You               | Personal Values: Self-Direction     | SELFDIRECTION3                   | It is very important for me to be able to make my own decisions about what I do. |
 | You               | Personal Values: Self-Direction     | SELFDIRECTION4                   | I want to minimize my dependencies on other people.                           |
-| You               | Personal Values: Achievement        | ACHIEVEMENT1                     | It's very important for me to able to show my abilities.                      |
+| You               | Personal Values: Achievement        | ACHIEVEMENT1                     | It's very important for me to be able to show my abilities.                      |
 | You               | Personal Values: Achievement        | ACHIEVEMENT2                     | I like it when people admire what I do.                                       |
 | You               | Personal Values: Achievement        | ACHIEVEMENT4                     | I hope people will recognize my achievements.                                 |
 
