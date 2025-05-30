@@ -195,7 +195,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
 | Teamwork| Task Interdependance               | TASKINTERDEPENDENCE2             | The work done by members of this team depends on the progress of other members. |
 | Teamwork| Task Interdependance               | TASKINTERDEPENDENCE3             | Other members of my team depend on the work I do to perform their tasks.      |
-
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
