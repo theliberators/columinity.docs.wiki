@@ -31,9 +31,9 @@ Additionally, the following can be branded:
 2. Log in with your account.
 3. Click "Branding" in the sidebar.
 4. Update the name of this agency or coaching center.
-5. Update the email address that is shown for inquiries.
-6. Update the email address that is shown for support requests.
-7. Set the URL of your company. This is shown in the footers.
+5. Update the email address displayed for inquiries (from us or Columinity, this is not currently shown).
+6. Update the email address displayed for support requests (currently not in use).
+7. Set the URL of your company. This is shown in the footers of the various environments.
 8. Choose a name for the platform. This defaults to 'Columinity', but can be set to something else. The platform name is used in the Team Report, Teams Dashboard, Questionnaire, and Coaching Center. It is also shown in emails. Facilitation guides are only branded if the paid-on for it is acquired on top of your "Enterprise"-plan (contact us for more information). Some occurrences of Columinity, like in this Wiki, are not replaced.
 9. Choose a custom domain (see below).
 
