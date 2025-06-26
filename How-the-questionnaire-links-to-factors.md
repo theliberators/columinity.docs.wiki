@@ -4,9 +4,13 @@ The tables below show how the questions in our questionnaires for team members, 
 
 **Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivatives, provided you share derivatives under the same BY-NC-SA 4.0 license and correctly attribute the source. Commercial use is not allowed without explicit written permission.**
 
-## ⚠️⚠️ A cautionary note ⚠️⚠️
+## ⚠️ Caution: don't focus too much on individual questions ⚠️
 
-Sometimes, teams want to learn exactly how each question connect with each factor. However, we caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. Its also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations and cultural contexts. Some questions will work really well for some teams, and not so well for others. We work hard to retain those questions that work best for most teams. If you get results for some factors that don't match your shared experience as a team, acknowledge this and move on to another factor. Otherwise you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
+Sometimes, teams want to understand precisely how each question relates to each factor. However, we'd like to caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. It's also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations, and cultural contexts. Some questions will work well for some teams and not so well for others. We work hard to retain those questions that work best for most teams. If you obtain results for some factors that don't align with your shared experience as a team, acknowledge this and proceed to another factor. Otherwise, you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
+
+## ⚠️ Caution: psychometric scales ⚠️
+
+It might be tempting to lift a few questions from this survey and use them in your internal surveys. This is very risky if you lack statistical skills and are unaware of how psychometric scales are developed, used, and validated. The sets of items we use to measure each topic are "Scales", and they are created through a rigorous iterative process of validation [as described here](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf). The essence of scales is that you are measuring underlying concepts with multiple questions, and use statistical techniques to calculate the "score" for that concept as well as test the reliability of your measurements.
 
 ## Models
 
