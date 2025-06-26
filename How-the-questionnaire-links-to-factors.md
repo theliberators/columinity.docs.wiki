@@ -2,7 +2,7 @@ The tables below show how the questions in our questionnaires for team members, 
 
 ## License
 
-**Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivatives, provided you share derivatives under the same BY-NC-SA 4.0 license and correctly attribute us. What is explicitly not allowed by this license is to use the questions for direct or indirect commercial use.**
+**Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivatives, provided you share derivatives under the same BY-NC-SA 4.0 license and correctly attribute the source. Commercial use is not allowed without explicit written permission.**
 
 ## ⚠️⚠️ A cautionary note ⚠️⚠️
 
@@ -157,7 +157,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | You                |                                      | SupporterRole | What role best describes your supporting role towards this team?              |
 | You                |                                      | SpanOfControl | How many teams are you supporting?                                            |
 
-
 ### Attribution
 
 #### Continuous Improvement
@@ -167,6 +166,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 - Scale for "Learning Environment": Revalidated and adapted to Agile teams from selection of "Continuous Learning Opportunities"-scale by Watkins & Marsick (2003). Demonstrating the value of an organization's learning culture: the dimensions of the learning organization questionnaire. Advances in developing human resources 5.2 (2003): 132-151.
 - Scale for "Psychological Safety": Revalidated and adapted to Agile teams from selection of "Inquiry & Dialogue"-scale by Watkins & Marsick (2003). Demonstrating the value of an organization's learning culture: the dimensions of the learning organization questionnaire. Advances in developing human resources 5.2 (2003): 132-151.
 - Scale for "Team Conflict": Revalidated and adapted to Agile teams from selection of items for "Task Conflict" and "Relational Conflict" by Jehn (1995). A multimethod examination of the benefits and detriments of intragroup conflict. Administrative science quarterly (1995): 256-282.
+- Scale for "Shared learning": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Metric Usage": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholders: Quality": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
 
@@ -192,6 +192,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 #### Management Support
 
+- Scale for "Experienced Management Support": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Benefits of Agile": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
@@ -320,6 +321,38 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | You               |                            | SupporterRole | What role best describes your supporting role towards this team?                |
 | You               |                            | SpanOfControl | How many teams are you supporting?                                              |
 
+
+### Attribution
+
+#### Support Structures
+
+- Scale for "Team Composition Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Dynamic Reteaming Support": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Cross-Functionality Skill": Revalidated and adapted two items from "Team Composition"-scale by Edmondson (1999). We improved language and wording based on feedback and validation, and added more questions.
+- Scale for "Cross-Functionality Pooling": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
+
+#### Teamwork Quality
+
+- Scale for "Psychological Safety": Inspired by Schein (1992) and operationalization by Edmondson (1999). Extended and improved based on feedback from teams and our own validation. We included three adapted items of the "Continuous Learning Opportunities"-scale by Watkins & Marsick (2003) to assess convergent validity.
+- Scale for "Task Cohesion": Revalidated and adapted selection of items from "Task Cohesion"-scale by Carless & De Paola (2000), which is based on Widemeyer, Brawley, and Carron (1985). The Measurement of Cohesion in Work Teams. Small Group Research, 31(1), 71-88 doi:10.1177/104649640003100104
+- Scale for "Team Goal Commitment": Revalidated and adapted selection of items from "Team Goal Commitment"-scale by Klein et. al. (2001). The assessment of goal commitment: A measurement model meta-analysis. Organizational behavior and human decision processes 85.1 (2001): 32-55.
+- Scale for "Social Identification": Revalidated and adapted selection of items from "Social Identification"-scale by Doosje, Ellemers & Spears (1995). Perceived intragroup variability as a function of group status and identification. Journal of Experimental Social Psychology, 31, 410-436.
+- Scale for "Task Interdependence": Revalidated and adapted selection of items from "Task Interdependence"-scale by Campion, Medsker & Higgs (1993). Relations Between Work Group Characteristics And Effectiveness: Implications For Designing Effective Work Groups. Personnel Psychology, 46(4), 823-847. doi:10.1111/j.1744-6570.1993.tb01571.x
+- Scale for "Work Focus": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Team Conflict": Revalidated and adapted to Agile teams from selection of items for "Task Conflict" and "Relational Conflict" by Jehn (1995). A multimethod examination of the benefits and detriments of intragroup conflict. Administrative science quarterly (1995): 256-282.
+
+#### Team Effectiveness
+
+- Scale for "Team Performance": Revalidated and adapted from selection of items from "Team Performance"-scale by Aube and Rousseau (1995). Team goal commitment and team effectiveness: the role of task interdependence and supportive behaviors. Group Dynamics: Theory, Research, and Practice 9.3 (2005): 189.
+- Scale for "Team Morale": Revalidated and adapted from selection of items from the "Unit Morale"-scale in Van Boxmeer et al (2007), based on the UWES scale by Schaufeli & Bakker (2006). The measurement of work engagement with a short questionnaire: A cross-national study. Educational and psychological measurement 66.4 (2006): 701-716.
+- Scale for "Stakeholder Satisfaction": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+- Scale for "Stakeholders: Team Value": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "Stakeholders: Release Frequency": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "Stakeholders: Responsiveness": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "Stakeholders: Quality": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+
 ## Agile Mindset Model (Beta)
 Learn more about this model and how to understand it [here](https://github.com/theliberators/columinity.docs/wiki/How-to-understand-the-Agile-Mindset-model).
 
@@ -434,3 +467,42 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Leadership   | Supporting leadership              | SUPL3     | I frequently interact with this team to learn where they need my support. |
 | You          |                                   | SupporterRole  | What role best describes your supporting role towards this team?          |
 | You          |                                   | SpanOfControl  | How many teams are you supporting?                                        |
+
+#### Knowledge Impulses
+
+- Scale for "Shared learning": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+- Scale for "Psychological Safety": Inspired by Schein (1992) and operationalization by Edmondson (1999). Extended and improved based on feedback from teams and our own validation. We included three adapted items of the "Continuous Learning Opportunities"-scale by Watkins & Marsick (2003) to assess convergent validity.
+- Scale for "Learning Opportunities": Eilers & Verwijs (2025). Not yet published in a peer-reviewed study.
+
+#### Work Design
+
+- Scale for "Cross-Functionality Skill": Revalidated and adapted two items from "Team Composition"-scale by Edmondson (1999). We improved language and wording based on feedback and validation, and added more questions.
+- Scale for "Self-Management": Revalidated and adapted to Agile teams from Langfred (2005). Autonomy and performance in teams: The multilevel moderating effect of task interdependence. Journal of management 31.4 (2005): 513-529.
+- Scale for "Shared Goals": Revalidated and adapted to Agile teams from Van der Hoek, Groeneveld & Kuipers (2016). Goal setting in teams: Goal clarity and team performance in the public sector. Review of public personnel administration 38.4 (2018): 472-493.
+- Scale for "Value Focus": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+
+### Leadership
+
+- Scale for "Experienced Management Support": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+- Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Stakeholder Concern": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Continuous Improvement": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Responsiveness": Verwijs (2024). Not yet published in a peer-reviewed study.
+
+#### Agile Mindset
+
+- Scale for "Customer Co-Creation": Eilers, K., Peters, C., & Leimeister, J. M. (2022), adapted by Eilers & Verwijs (2025)
+- Scale for "Collaborative Exchange": Eilers, K., Peters, C., & Leimeister, J. M. (2022), adapted by Eilers & Verwijs (2025)
+- Scale for "Learning Spirit": Eilers, K., Peters, C., & Leimeister, J. M. (2022), adapted by Eilers & Verwijs (2025)
+- Scale for "Empowered Self-Guidance": Eilers, K., Peters, C., & Leimeister, J. M. (2022), adapted by Eilers & Verwijs (2025)
+-
+#### Team Effectiveness
+
+- Scale for "Team Performance": Revalidated and adapted from selection of items from "Team Performance"-scale by Aube and Rousseau (1995). Team goal commitment and team effectiveness: the role of task interdependence and supportive behaviors. Group Dynamics: Theory, Research, and Practice 9.3 (2005): 189.
+- Scale for "Team Morale": Revalidated and adapted from selection of items from the "Unit Morale"-scale in Van Boxmeer et al (2007), based on the UWES scale by Schaufeli & Bakker (2006). The measurement of work engagement with a short questionnaire: A cross-national study. Educational and psychological measurement 66.4 (2006): 701-716.
+- Scale for "Stakeholder Satisfaction": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+- Scale for "Stakeholders: Team Value": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "Stakeholders: Release Frequency": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "Stakeholders: Responsiveness": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "Stakeholders: Quality": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
