@@ -159,6 +159,17 @@ Now that you have completed the scan, analyzed the results, and identified impro
 
 ℹ️ Tip: _If you repeat the scan later and measure the same topics, Columinity will show the changes for each factor. If you measure only a subset of factors again, Columinity will only show the changes for the re-scanned factors. You can also merge snapshots from the past 12 months and use the most recent data for each factor under "Settings" ("Combine snapshots")._
 
+## 10. Analyze trends
+Once you start accumulating more scans for your team, Columinity allows you to analyze the trends for teams.
+
+1. Click "Trends".
+2. Select the factors you wish to analyze trends for under "Select Factors"
+3. Choose a summarization period. The default is 3 months. This means that all snapshots for this team from the past three months are aggregated into 1 point, and then all snapshots for each of the three months before that. You can shorten the period, but this also means you need very frequent scans (like monthly).
+4. Under "Action count", choose what type of action count summary you'd like to include. Completed actions should go along with improvements over time.
+5. Select a date range to limit to.
+
+![image](https://github.com/user-attachments/assets/74b3af74-b09c-4174-98b9-ad247665208c)
+
 ## Next steps
 
 - [Setting up a repeat survey for an existing team](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
