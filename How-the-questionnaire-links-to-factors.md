@@ -164,20 +164,20 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 - Scale for "Concern for Quality": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Retrospective Quality": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
-- Scale for "Learning Environment": Adapted to Agile teams from selection of "Continuous Learning Opportunities"-scale by Watkins & Marsick (2003). Demonstrating the value of an organization's learning culture: the dimensions of the learning organization questionnaire. Advances in developing human resources 5.2 (2003): 132-151.
-- Scale for "Psychological Safety": Adapted to Agile teams from selection of "Inquiry & Dialogue"-scale by Watkins & Marsick (2003). Demonstrating the value of an organization's learning culture: the dimensions of the learning organization questionnaire. Advances in developing human resources 5.2 (2003): 132-151.
-- Scale for "Team Conflict": Adapted to Agile teams from selection of items for "Task Conflict" and "Relational Conflict" by Jehn (1995). A multimethod examination of the benefits and detriments of intragroup conflict. Administrative science quarterly (1995): 256-282.
+- Scale for "Learning Environment": Revalidated and adapted to Agile teams from selection of "Continuous Learning Opportunities"-scale by Watkins & Marsick (2003). Demonstrating the value of an organization's learning culture: the dimensions of the learning organization questionnaire. Advances in developing human resources 5.2 (2003): 132-151.
+- Scale for "Psychological Safety": Revalidated and adapted to Agile teams from selection of "Inquiry & Dialogue"-scale by Watkins & Marsick (2003). Demonstrating the value of an organization's learning culture: the dimensions of the learning organization questionnaire. Advances in developing human resources 5.2 (2003): 132-151.
+- Scale for "Team Conflict": Revalidated and adapted to Agile teams from selection of items for "Task Conflict" and "Relational Conflict" by Jehn (1995). A multimethod examination of the benefits and detriments of intragroup conflict. Administrative science quarterly (1995): 256-282.
 - Scale for "Metric Usage": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholders: Quality": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
 
 #### Team Autonomy
 
-- Scale for "Self-Management": Adapted to Scrum teams from Langfred (2005). Autonomy and performance in teams: The multilevel moderating effect of task interdependence. Journal of management 31.4 (2005): 513-529.
+- Scale for "Self-Management": Revalidated and adapted to Agile teams from Langfred (2005). Autonomy and performance in teams: The multilevel moderating effect of task interdependence. Journal of management 31.4 (2005): 513-529.
 - Scale for "Cross-functionality" (CF1-2): Extended and adapted from Edmondson (1999) Psychological safety and learning behavior in work teams. Administrative science quarterly 44.2 (1999): 350-383.
 
 #### Stakeholder Concern
 
-- Scale for "Shared Team Goals": Adapted to Agile/Scrum teams from Van der Hoek, Groeneveld & Kuipers (2016). Goal setting in teams: Goal clarity and team performance in the public sector. Review of public personnel administration 38.4 (2018): 472-493.
+- Scale for "Shared Team Goals": Revalidated and adapted to Agile teams from Van der Hoek, Groeneveld & Kuipers (2016). Goal setting in teams: Goal clarity and team performance in the public sector. Review of public personnel administration 38.4 (2018): 472-493.
 - Scale for "Feedback Gathering Quality": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholder Collaboration": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Value Focus": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
@@ -201,11 +201,9 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 #### Team Effectiveness
 
-- Scale for "Team Morale": Selection of adapted items from the "Unit Morale"-scale in Van Boxmeer et al (2007), based on the UWES scale by Schaufeli & Bakker (2006). The measurement of work engagement with a short questionnaire: A cross-national study. Educational and psychological measurement 66.4 (2006): 701-716.
+- Scale for "Team Morale": Revalidated and adapted from selection of items from the "Unit Morale"-scale in Van Boxmeer et al (2007), based on the UWES scale by Schaufeli & Bakker (2006). The measurement of work engagement with a short questionnaire: A cross-national study. Educational and psychological measurement 66.4 (2006): 701-716.
 - Scale for "Stakeholder Satisfaction": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholders: Team Value": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
-
-
 
 ## Teamwork Quality Model
 Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Teamwork-quality-model).
