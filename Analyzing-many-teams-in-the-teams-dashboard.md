@@ -138,6 +138,19 @@ Columinity offers several exports of data. Exports are always comma-separated fi
 
 ![image](https://github.com/user-attachments/assets/e4971427-a4a6-49b3-bab0-dde5afcf120b)
 
+## 10. Analyzing trends
+
+Once you start accumulating scans for your teams, Columinity allows you to analyze the trends across teams or a selection of teams.
+
+1. Click "Trends".
+2. Choose the teams you want to include in the analysis.
+3. Select the factors you wish to analyze trends for under "Select Factors".
+4. Choose a summarization period. The default is 3 months. This means that all snapshots for teams from the past three months are aggregated into 1 point, and then all snapshots for each of the three months before that. This creates a consistent rhythm. You can shorten the period, but this also means you need very frequent scans (like monthly).
+5. Under "Action count", choose what type of action count summary you'd like to include. If your improvement actions are working, you should see improvements along with an increasing number of completed actions.
+6. Select a date range to limit to.
+
+![image](https://github.com/user-attachments/assets/ae7bf7af-93ea-4830-a1ff-ef4fd01a75ac)
+
 ## Next steps
 
 - [Managing users in the Teams Dashboard](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard)
