@@ -35,6 +35,7 @@ This page shows the following:
   - The name of the account
   - A crown icon is shown when the user is an administrator.
   - A shield icon is shown when the user has enabled Multi-Factor Authentication (MFA).
+  - A key icon to indicate that a user must log in through Single Sign On (SSO). A filled key icon indicates that the user was successfully enrolled for SSO. An un-filled key icon means that the user has yet to enroll with SSO before they can access Columinity.
   - On the right of each account, we show the Teams Dashboards the user can access and management options (the three dots).
 
 ## 2. Adding a coach
