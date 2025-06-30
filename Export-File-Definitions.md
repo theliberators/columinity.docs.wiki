@@ -37,7 +37,7 @@ This export contains the information we show under "Teams" in the Teams Dashboar
 | Actions (Canceled) | 15 | Number of canceled actions |
 | Improvement Goal | 16 | Goal for improvement, if set |
 | Metadata 1 Key | 17 | If set, key for the first metadata item |
-| Metadata 1 Value | 18 | If set, kalue for the first metadata item |
+| Metadata 1 Value | 18 | If set, value for the first metadata item |
 | Metadata 2 Key | 19 | If set, key for the second metadata item |
 | Metadata 2 Value | 20 | If set, value for the second metadata item |
 | Metadata 3 Key | 21 | If set, key for the third metadata item |
