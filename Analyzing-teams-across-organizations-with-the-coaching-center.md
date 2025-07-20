@@ -15,7 +15,7 @@ Columinity provides powerful insights into patterns across many teams in organiz
 
 ## 1. Go to your Coaching Center
 
-1. Go to https://coachingcenter.columininity.com.
+1. Go to https://coachingcenter.columinity.com.
 2. Log in with your credentials.
 3. If you can access multiple Coaching Centers, choose the relevant one.
 
