@@ -14,7 +14,7 @@ It might be tempting to lift a few questions from this survey and use them in yo
 
 ## Models
 
-- [Agile Team Effectiveness Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#https://columinity.com/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
+- [Agile Team Effectiveness Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
 - [Teamwork Quality Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#teamwork-quality-model)
 - [Agile Mindset](https://github.com/theliberators/columinity.docs/wiki/How-the-questionnaire-links-to-factors#agile-mindset-model-beta)
 
