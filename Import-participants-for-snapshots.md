@@ -8,6 +8,8 @@ Now, provide a list of email addresses and roles ("TeamMember", "Stakeholder" or
 
 [participantinvites.csv](https://github.com/user-attachments/files/17255745/participantinvites.csv)
 
+⚠️ Note that invites are sent as part of the import process. So do not yet upload a file with email addresses if you don't want to invite people yet.
+
 Before you upload the .csv file, ensure that:
 
 - Remove the three examples in participantinvites.csv;
