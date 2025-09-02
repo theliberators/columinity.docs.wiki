@@ -230,7 +230,7 @@ Authorization: Bearer [access_token]
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
 ## Retrieving factor scores for a Teams Dashboard
-To load factor scores for sampling windows, you can q
+To load factor scores for sampling windows, you can query:
 
 ```
 POST /v1/factorscores/[organizationkey]/organization 
@@ -267,37 +267,44 @@ This returns the factor score for the selected factor ("Responsiveness") for the
                 {
                     "name": "Stakeholder",
                     "score": 46,
-                    "type": "Segment"
+                    "type": "Segment",
+                    "sampleSize": 10
                 },
                 {
                     "name": "TeamMember",
                     "score": 51,
-                    "type": "Segment"
+                    "type": "Segment",
+                    "sampleSize": 12
                 },
                 {
                     "name": "Anonymized",
                     "score": 46,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Columinity Fifth Team",
                     "score": 50,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Columinity Fourth Team",
                     "score": 58,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Columinity Second Team",
                     "score": 49,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Demo Team for Columinity",
                     "score": 37,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 }
             ],
             "delta": {
