@@ -46,7 +46,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Continuous Improvement| Retrospective Quality            | SRPQ2                            | During retrospectives, this team openly talks about improvements. |
 | Continuous Improvement| Retrospective Quality            | SRPQ3                            | This team uses retrospectives to explore solutions for persistent challenges. |
 | Continuous Improvement| Learning Environment             | LE1                              | In and around this team, people are given time to support learning. |
-| Continuous Improvement| Learning Environment             | LE2                              | In and around this team, people are rewarded (i.e. compliments, appreciation, bonuses) for learning. |
+| Continuous Improvement| Learning Environment             | LE2                              | In and around this team, people are encouraged to learn (i.e. through compliments, appreciation and other encouragements). |
 | Continuous Improvement| Learning Environment             | LE3                              | In and around this team, people are encouraged to learn new skills, techniques or practices. |
 | Continuous Improvement| Learning Environment             | LE4                              | In and around this team, people see learning as a part of their work. |
 | Continuous Improvement| Psychological Safety             | PS1                              | In and around this team, people give open and honest feedback to each other. |
