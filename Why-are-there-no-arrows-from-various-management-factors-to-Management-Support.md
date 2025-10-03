@@ -1,5 +1,7 @@
 The core factor **Management Support** is measured differently from the other core factors in the [Agile Team Effectiveness Model](https://github.com/theliberators/columinity.docs/wiki/How-to-understand-the-Team-Effectiveness-model). This is a consequence of our commitment to evidence-based models and historical comparison (more on this below).
 
+<img width="914" height="594" alt="image" src="https://github.com/user-attachments/assets/e23405f4-5679-4a9b-bae7-2253d3b9fe67" />
+
 ## How core factors are typically measured
 The core factors **Responsiveness**, **Stakeholder Concern**, **Team Autonomy**, **Continuous Improvement** and **Team Effectiveness** are measured as the combination of their indicators/sub-factors. For example, for **Team Autonomy**, these are **Self-Management** and **Cross-Functionality**. Indicators load on core factors based on robust, empirical evidence. So what you see in the model is not a theory, but based on empirical data from thousands of teams. Simply put, we know that the indicators of Team Autonomy correlate more strongly with each other than with other indicators. These clusterings are what we call core factors, or latent factors in statistical terminology.
 
