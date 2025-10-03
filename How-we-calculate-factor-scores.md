@@ -16,7 +16,7 @@ Columinity allows you to visualize how your teams are doing. We use a lot of dat
 
 ## Example model
 
-Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see further down).
+Below is a screenshot of one core factor (**Team Effectiveness**) and three of its lower-order factors. Although we use this area of the model as an example, the same principle applies to all factors and core factors. Only **Management Support** is calculated slightly differently (see [here for details](https://github.com/theliberators/columinity.docs/wiki/Why-are-there-no-arrows-from-various-management-factors-to-Management-Support)).
 
 <img src="https://user-images.githubusercontent.com/39433533/189679123-3a4cea99-d4e8-48c5-88ff-4a0bc33c17ff.png" alt="drawing" width="100%"/>
 
