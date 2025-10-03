@@ -18,16 +18,3 @@ Once we have sufficient data and have analyzed this with scientific methods, we 
 
 ## What does this mean in practice?
 You can interpret "Management Support" best as the experienced support from management by teams.  The indicastors are best interpreted separately. While there are likely clear patterns, there may be deviations.
-
-
-
-
-
-The simple answer is that "Management Support" is measured a little differently from the other "core" (the round) factors in the model.
-
-Now, why is this?
-
-We use evidence-based models in Columinity. This means that if you see a line (in a non-beta model), that effect exists in data from thousands of teams. For example, for "Team Autonomy", we know from the data that "Self-Management" and "Cross-functionality" correlate enough together and not enough with other factors in the model to be represented as their own empirical group in the model ("Team Autonomy"). The same applies to the other core factors, including "Team Effectiveness." For "Management Support", we started out with only a few questions to measure it. Given the evidence-based relevance of "Management Support", I wanted to expand on it with sub-measures that provide more detailed information. This is when the sub-factors you see under "Management Support" were introduced. At the moment, it is still a hypothesis that they capture "Management Support" equally or better than the original measure I use. Until this is proven by a robust sample (1000+ teams), I don't want to replace the existing direct measure for "Management Support" yet. In fact, your example shows that at least some of those sub-factors might not correlate well enough in practice. But eventually, I want to measure "Management Support" also like the other core factors.
-
-In practice, this means that you can interpret "Management Support" best as the experienced support from management by teams. 
-The sub-factors are best interpreted separately. While they are likely clear patterns, there probably will be deviations.
