@@ -73,7 +73,7 @@ Even so, teams do not always receive enough organizational support in this area.
 
 ## Models are always incomplete simplifications
 
-Our model covers the areas that we found to be most relevant to the effectiveness of most teams. This is a great starting point to diagnose and improve teams. However, every model is inherently a simplification of a complex reality. Models are also a generalization. So don't limit your diagnosis to just our model. your team may be influenced strongly by factors that we didn't include in our model. So interpret the results and identify improvements together. And let us know at [info@scrumteamsurvey.org](mailto:info@columinity.com) what you think is missing.
+Our model covers the areas that we found to be most relevant to the effectiveness of most teams. This is a great starting point to diagnose and improve teams. However, every model is inherently a simplification of a complex reality. Models are also a generalization. So don't limit your diagnosis to just our model. your team may be influenced strongly by factors that we didn't include in our model. So interpret the results and identify improvements together. And let us know at [info@columinity.com](mailto:info@columinity.com) what you think is missing.
 
 ## How do we measure this model?
 
