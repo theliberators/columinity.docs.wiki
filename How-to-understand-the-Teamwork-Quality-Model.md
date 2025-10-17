@@ -73,10 +73,10 @@ Even so, teams do not always receive enough organizational support in this area.
 
 ## Models are always incomplete simplifications
 
-Our model covers the areas that we found to be most relevant to the effectiveness of most teams. This is a great starting point to diagnose and improve teams. However, every model is inherently a simplification of a complex reality. Models are also a generalization. So don't limit your diagnosis to just our model. your team may be influenced strongly by factors that we didn't include in our model. So interpret the results and identify improvements together. And let us know at [info@scrumteamsurvey.org](mailto:info@scrumteamsurvey.org) what you think is missing.
+Our model covers the areas that we found to be most relevant to the effectiveness of most teams. This is a great starting point to diagnose and improve teams. However, every model is inherently a simplification of a complex reality. Models are also a generalization. So don't limit your diagnosis to just our model. your team may be influenced strongly by factors that we didn't include in our model. So interpret the results and identify improvements together. And let us know at [info@scrumteamsurvey.org](mailto:info@columinity.com) what you think is missing.
 
 ## How do we measure this model?
 
-We calculate the score for each factor through psychometric scales. Each factor is measured by one or more questions that are designed to measure the same factor, but from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions through [our research](https://arxiv.org/pdf/1801.06475.pdf).
+We calculate the score for each factor through psychometric scales. Each factor is assessed by one or more questions designed to measure the same factor from a *slightly* different angle. This reduces bias due to different interpretations and provides more statistical variance to work with. We carefully developed the scales and their questions through [our research](https://arxiv.org/pdf/1801.06475.pdf).
 
 Learn more about how we calculate the results [here](https://columinity.com/wiki/How-we-calculate-factor-scores).
