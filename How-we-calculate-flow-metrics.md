@@ -41,7 +41,7 @@ Cycle Time = WIP ÷ Throughput
 Throughput = WIP ÷ Cycle Time
 ```
 
+Little's Law applies when the system is in a steady state, meaning that all items started and completed in the sampling window. Moreover, the Cycle Time should be calculated as the mean average of item cycle time's, and not the SLA 85. We validated our calculations in Columinity by ensuring that, under the aforementioned conditions, the law applies to the returned cycle time (mean average), WIP and throughput.
 
-
-
-
+## See issues?
+We worked hard to ensure that the calculations above are as correct and reliable as we can make them. If you see areas of improvement, please contact us at info@columinity.com
