@@ -18,6 +18,7 @@
 - [Analyzing teams](https://columinity.com/wiki/Analyzing-many-teams-in-the-teams-dashboard)
 - [Managing users](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://columinity.com/wiki/Import-participants-for-snapshots)
+- [Integrate with other platforms](https://columinity.com/wiki/Integrate-with-other-platforms)
 
 **For Coaching Center**
 - [Managing organizations](https://columinity.com/wiki/Managing-organizations-in-the-coaching-center) 
