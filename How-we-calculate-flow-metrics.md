@@ -1,6 +1,6 @@
 _This feature is currently in our alpha phase. This means we are testing it with a few select customers. The user experience may also not be ideal yet. If you are using this feature and run into issues, please let us know at support@columinity.com_
 
-On this page, we explain how flow metrics are calculated in Columinity.
+On this page, we explain how flow metrics like cycle time, throughput and work-in-progress are calculated in Columinity.
 
 ## Cycle Time
 Cycle Time is "the average time it takes to complete one item, from start to finish". It indicates how long it typically takes to complete a work item, and can be used for forecasting. We calculate this metrics according to the Kanban definition:
