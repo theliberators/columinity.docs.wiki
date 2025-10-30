@@ -52,3 +52,7 @@ Once you're done mapping teams, you can check if metrics are received for each t
 
 - Metrics don't have a breakdown by team in the Teams Dashboard or Coaching Center. Many teams and customers have expressed concerns that this could be abused by management to single out with lower results, even when the causes are outside their control. Breakdowns will only be made available when we can find an ethical, safe way to present such data.
 - Personal Access Tokens (PAT) are valid for up to a year. You have to renew the PAT manually and update it in Columinity to ensure that the integration continues working.
+
+## Related resources
+- [How we calculate flow metrics](https://columinity.com/wiki/How-we-calculate-flow-metrics)
+- [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
