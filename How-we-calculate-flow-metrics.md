@@ -46,6 +46,6 @@ Little's Law applies when the system is in a steady state, meaning that all item
 ## See issues?
 We worked hard to ensure that the calculations above are as correct and reliable as we can make them. If you see areas of improvement, please contact us at info@columinity.com
 
-Next steps
-[How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
-[How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+## Related resources
+- [How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
+- [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
