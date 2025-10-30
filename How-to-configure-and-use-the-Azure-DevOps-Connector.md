@@ -7,8 +7,8 @@ Columinity allows teams to collect flow metrics from Azure DevOps through, speci
 ## Requirements
 
 - A "Professional"- or "Enterprise"-plan.
-- Cloud-based Azure DevOps, with an API endpoint accessible for Columinity to query.
-- 
+- A cloud-based instance of Azure DevOps, with an API endpoint accessible for Columinity to query.
+- A user account with administrative permissions in at least 1 Teams Dashboard.
 
 ## How to configure
 
