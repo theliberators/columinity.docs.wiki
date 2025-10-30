@@ -35,13 +35,11 @@ Throughput is "The average rate of completed work items per unit of time". It in
 ## Little's Law
 Cycle Time, Throughput and Work-in-Progress are connected through **Little's Law**. This means that one can always be calculated from the other two under a few conditions:
 
-`
+```
 WIP = Throughput × Cycle Time
-
 Cycle Time = WIP ÷ Throughput
-
 Throughput = WIP ÷ Cycle Time
-`
+```
 
 
 
