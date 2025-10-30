@@ -12,5 +12,12 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
 
+### Limitations
+
+- Metrics don't have a breakdown by team in the Teams Dashboard or Coaching Center. Many teams and customers have expressed concerns that this could be abused by management to single out with lower results, even when the causes are outside their control. Breakdowns will only be made available when we can find an ethical, safe way to present such data.
+- Personal Access Tokens (PAT) are valid for up to a year. You have to renew the PAT manually and update it in Columinity to ensure that the integration continues working.
+- Columinity measures flow metrics from work items at the team-level. It is recommended to measure flow metrics at higher levels too, for example in value chains, departments or product portfolios, but this is beyond the scope of Columinity.
+
+
 _ℹ️ Flow metrics are used in Columinity as a source for reflection and learning. Flow metrics are ideally used for forecasting and flow improvement. As such application are beyond the scope of Columinity, please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
 
