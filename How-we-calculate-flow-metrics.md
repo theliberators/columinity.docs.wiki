@@ -37,7 +37,9 @@ Cycle Time, Throughput and Work-in-Progress are connected through **Little's Law
 
 `
 WIP = Throughput × Cycle Time
+
 Cycle Time = WIP ÷ Throughput
+
 Throughput = WIP ÷ Cycle Time
 `
 
