@@ -22,6 +22,24 @@ Columinity allows teams to collect flow metrics from Azure DevOps through, speci
 7. For "Platform secret", enter the Personal Access Token (PAT) you [created for Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=Windows). For best security, please select only the "Read" scope for "Project and Team" and "Work Items".
 8. For "Enabled", choose "Enabled", unless you wish to create an inactive integration first.
 
+<img width="900" height="653" alt="addintegration" src="https://github.com/user-attachments/assets/94f48eff-237b-45b1-942c-8a5093ca5380" />
+
+Once the integration is created, it will pull metrics from all teams in your Azure DevOps every few hours. To actually map the metrics to the proper teams, you have to first create mappings.
+
+## Mapping teams from Azure DevOps to Columinity
+_The process below will be optimized after our alpha phase, as we learn more about the best way to support mapping. We also add support for a heartbeat to indicate that an integration is actively collecting metrics_
+
+Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team:
+
+1. In the Teams Dashboard, locate a team you wish to map to a team in Azure Devops.
+2. Click the bullets and then "Edit".
+3. Scroll down and expand the "Advanced options".
+4. Add a new meta data property called "ad_teamname". Its value should be the team name in Azure DevOps, but "slugified". You can use [this free online tool](https://slugify.online/) for this.
+5. Click "Save" to persist the changes.
+6. Repeat for all other teams from Azure DevOps you wish to map. Any measures from unmapped teams will be ignored.
+
+Once you're done mapping teams, you can check if metrics are received for each team by viewing a recent Team Report for that team (within the past month). A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
+
 ## Data privacy
 
 
