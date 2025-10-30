@@ -12,5 +12,5 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
 
-_ℹ️ Flow metrics are presented in Columinity as a source for reflection. Proper use of flow metrics unlocks many additional benefits, like forecasting and flow control. However, this is beyond the scope of Columinity. Please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
+_ℹ️ Flow metrics are used in Columinity as a source for reflection and learning. Flow metrics are ideally used for forecasting and flow improvement. As such application are beyond the scope of Columinity, please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
 
