@@ -2,7 +2,7 @@ _This feature is currently in our alpha phase. This means we are testing it with
 
 Columinity allows teams to collect flow metrics from Azure DevOps through, specifically **cycle time**, **work-in-progress** and **throughput**. This provides a useful additional source of data to include when analyzing overall team effectiveness. Process metrics are available under "Insights" in the Team Report, Teams Dashboard and Coaching Center:
 
-<img width="1569" height="308" alt="image" src="https://github.com/user-attachments/assets/71698d9f-6c5b-41df-874f-38f1e1a7d105" />
+<img width="900" height="181" alt="metrics" src="https://github.com/user-attachments/assets/aa5db237-4306-4f24-a1aa-5dab82b8b6cf" />
 
 ## Requirements
 
