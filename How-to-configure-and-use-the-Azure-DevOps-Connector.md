@@ -40,15 +40,18 @@ Although this integration pulls metrics from all teams in an Azure DevOps instan
 
 Once you're done mapping teams, you can check if metrics are received for each team by viewing a recent Team Report for that team (within the past month). A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
 
-## Data privacy
+## Data privacy and security
 
-
+- The Personal Access Token (PAT) is stored in an encrypted form (with row-level salt) in a separate, isolated service. The token is removed when the integration is removed.
+- Our integration queries work items from the past 28 days, and only uses their ID, start date and completion date. We calculate process metrics from this metadata, and only store the metrics themselves.
+- No personal information is queried by our integration (i.e. creator, email addresses, etc).
 
 ## How to analyze
 
 
 ## Limitations
 
-- We do not show breakdowns by teams in the Teams Dashboard or Coaching Center. Many teams and customers have expressed concerns about potential abuse.
+- Metrics don't have a breakdown by team in the Teams Dashboard or Coaching Center. Many teams and customers have expressed concerns that this could be abused by management to single out with lower results, even when the causes are outside their control. Breakdowns will only be made available when we can find an ethical, safe way to present such data.
+- Personal Access Tokens (PAT) are valid for up to a year. You have to renew the PAT manually and update it in Columinity to ensure that the integration continues working.
 
 ## How to interpret
