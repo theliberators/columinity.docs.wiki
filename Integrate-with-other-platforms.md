@@ -14,8 +14,8 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 
 ### Limitations
 
-- Metrics don't have a breakdown by team in the Teams Dashboard or Coaching Center. Many teams and customers have expressed concerns that this could be abused by management to single out with lower results, even when the causes are outside their control. Breakdowns will only be made available when we can find an ethical, safe way to present such data.
-- Columinity measures flow metrics from work items at the team-level. It is recommended to measure flow metrics at higher levels too, for example in value chains, departments or product portfolios, but this is beyond the scope of Columinity.
+- We don't show breakdowns by teams for flow metrics. Many teams and customers have expressed concerns that this could be abused to single out teams with lower results, even when the causes are outside their control.
+- Columinity measures flow metrics from work items at the team-level. While the Teams Dashboard and Coaching Center show aggregated results from many teams, and can be used to identify trends, such results should be interpreted carefully. Different groups of teams may work with different constraints, like architecture, infrastructure, management and different degrees of legacy software, which all impact flow. 
 
 _ℹ️ Flow metrics are used in Columinity as a source for reflection and learning. For more advanced applications, such as forecasting and flow improvement, please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
 
