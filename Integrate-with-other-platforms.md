@@ -8,7 +8,6 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 
 <img width="900" height="181" alt="metrics" src="https://github.com/user-attachments/assets/89b7dd4a-eab8-4960-b1f7-98d778360766" />
 
-## Related resources
 - [How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-AzureDevOps-Connector)
