@@ -50,9 +50,7 @@ Once you're done mapping teams, you can check if metrics are received for each t
 
 ## Limitations
 
-- Metrics don't have a breakdown by team in the Teams Dashboard or Coaching Center. Many teams and customers have expressed concerns that this could be abused by management to single out with lower results, even when the causes are outside their control. Breakdowns will only be made available when we can find an ethical, safe way to present such data.
 - Personal Access Tokens (PAT) are valid for up to a year. You have to renew the PAT manually and update it in Columinity to ensure that the integration continues working.
-- Columinity measures flow metrics from work items at the team-level. It is recommended to measure flow metrics at higher levels too, for example in value chains, departments or product portfolios, but this is beyond the scope of Columinity.
 
 ## Related resources
 - [How we calculate flow metrics](https://columinity.com/wiki/How-we-calculate-flow-metrics)
