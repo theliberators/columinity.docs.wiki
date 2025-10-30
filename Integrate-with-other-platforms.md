@@ -4,10 +4,13 @@ Columinity primarily uses scientifically validated surveys to collect and analyz
 
 ## Flow metrics
 Columinity allows teams to integrate with platforms like [JIRA](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
- or [Azure DevOps](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector) to calculate metrics based on how their work flows through their team. These metrics are typically used by Kanban teams to improve their collaboration, responsiveness and refinement. These metrics provide a useful source of data for teams to analyze and reflect upon. On this page, we explain how these metrics are calculated.
+ or [Azure DevOps](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector) to calculate metrics based on how their work flows through their team. These metrics are typically used by Kanban teams to improve their collaboration, responsiveness and refinement.
 
 <img width="900" height="181" alt="metrics" src="https://github.com/user-attachments/assets/89b7dd4a-eab8-4960-b1f7-98d778360766" />
 
 - [How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
+
+_ℹ️ Flow metrics are presented in Columinity as a source for reflection. Proper use of flow metrics unlocks many additional benefits, like forecasting and flow control. However, this is beyond the scope of Columinity. Please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
+
