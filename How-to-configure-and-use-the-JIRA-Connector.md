@@ -12,6 +12,7 @@ Columinity allows teams to collect flow metrics from Atlassian JIRA through, spe
 
 ## How to configure
 
+### 1. Creating the JIRA integration in Columinity
 1. Go to a Teams Dashboard. If you have multiple Teams Dashboard, you can repeat this process if you wish to import metrics from the same or another Azure DevOps instance into other Teams Dashboards.
 2. Click "My account".
 3. Click "Integrations".
@@ -28,7 +29,7 @@ Once the integration is created for Columinity, two more steps are needed:
 1. The Columinity app needs to installed on your JIRA instance from JIRA's marketplace. You need the Webhook Key you copied. This allows data to actually be sent to the integration in Columinity from JIRA.
 2. The boards from JIRA need to be mapped to teams in Columinity.
 
-## Installing the Columinity app in JIRA
+### 2. Installing the Columinity app in JIRA
 The Columinity app can be installed from JIRA's marketplace.
 
 _ℹ️ At this time, this app is only available to select customers and isn't published on the public marketplace yet. However, we can invite you to install an alpha version with a secure link through JIRA's ecosystem. Contact us at support@columinity.com_
@@ -44,7 +45,7 @@ Once the app is installed, you need to set the webhook key:
 
 ![addjira](https://github.com/user-attachments/assets/7f0b5289-ffcc-4991-a216-4e5f73f2c91c)
 
-## Mapping teams from Azure DevOps to Columinity
+### 3. Mapping teams from Azure DevOps to Columinity
 _The process below will be optimized after our alpha phase, as we learn more about the best way to support mapping. We also add support for a heartbeat to indicate that an integration is actively collecting metrics_
 
 Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team:
