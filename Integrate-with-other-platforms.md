@@ -12,10 +12,11 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
 
-### Limitations
+### Limitations and assumptions
 
-- We don't show breakdowns by teams for flow metrics. Many teams and customers have expressed concerns that this could be abused to single out teams with lower results, even when the causes are outside their control.
+- We don't (yet?) show breakdowns by teams for flow metrics. Many teams and customers have expressed concerns that this could be abused to single out teams with lower results, even when the causes are outside their control.
 - Columinity measures flow metrics from work items at the team-level. While the Teams Dashboard and Coaching Center show aggregated results from many teams, and can be used to identify trends, such results should be interpreted carefully. Different groups of teams may work with different constraints, like architecture, infrastructure, management and different degrees of legacy software, which all impact flow. We recommend to augment any team-level metrics with higher-level flow metrics, for example for value streams, product portfolios or epics.
+- For boards in JIRA and Azure DevOps, we assume work items in the "To Do" column are not yet started. We also assume that work items in the "Done" column are considered done. Any other column is considered "In progress". The labels of columns can be different, as long as they match the columns originally created by JIRA and Azure DevOps for "To Do" and "Done".
 
 _ℹ️ Flow metrics are used in Columinity as a source for reflection and learning. For more advanced applications, such as forecasting and flow improvement, please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
 
