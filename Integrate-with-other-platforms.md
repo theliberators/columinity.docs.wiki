@@ -12,6 +12,8 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
 
+_ℹ️ Flow metrics are used in Columinity as a source for reflection and learning. For more advanced applications, such as forecasting and flow improvement, please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
+
 ### Limitations and assumptions
 The following limitations and assumptions apply, at least during the testing stage.
 
@@ -20,6 +22,3 @@ The following limitations and assumptions apply, at least during the testing sta
 - For boards in JIRA and Azure DevOps, we assume work items in the "To Do" column are not yet started. We also assume that work items in the "Done" column are considered done. Any other column is considered "In progress". The labels of columns can be different, as long as they match the columns originally created by JIRA and Azure DevOps for "To Do" and "Done". If you have a different board setup, please share your example with us.
 - Process metrics are only shown for teams with at least 1 snapshot. Although metrics are collected daily, a team report shows metrics as they were up to 1 month before the start of the snapshot. This gives a good "snapshot" of how the process was at the time. The Teams Dashboard and Coaching Center do draw on the most recent data in the selected period.
 - While Columinity collects metrics daily, it only stores the most recent result for each metric per week (starting at Sunday). This fits with the focus of Columinity on broad patterns over time for the purpose of learning, and not daily flow optimization.
-
-_ℹ️ Flow metrics are used in Columinity as a source for reflection and learning. For more advanced applications, such as forecasting and flow improvement, please consult specialized tools like [Actionable Agile](https://actionableagile.com/) for such analyses_
-
