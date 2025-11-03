@@ -407,26 +407,27 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Leadership            | Support for responsiveness          | SUPRES2                      | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
 | Leadership            | Support for stakeholder collaboration | SUPSC1                    | People in a management position actively support this team to work (more) closely with stakeholders. |
 | Leadership            | Support for stakeholder collaboration | SUPSC2                    | People in a management position help this team to understand why our work is important.         |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION1          | It is important to our team that we involve customers from the start.                           |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION2          | Our team strives to understand what customers need by interacting with them directly.           |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION3          | Members in my team find it essential to interact with customers frequently.                     |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION4          | It is important for our team to evaluate our work with customers.                               |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION5          | It is essential for our team to get frequent feedback from customers.                           |
-| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE1       | Our team prefers to address work problems openly.                                                |
-| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE2       | When our team encounters difficulties, we find it important to discuss solutions together.      |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION1          | It is important to our team that we involve internal or external customers from the start.                           |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION2          | Our team strives to understand what internal or external customers need by interacting with them directly.           |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION3          | Members in my team find it essential to interact with internal or external customers frequently.                     |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION4          | It is important for our team to evaluate our work with internal or external customers.                               |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION6          | In this team, we see feedback from internal / external customers as essential to be successful.                           |
 | Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE3       | Our team members like to share their thoughts when someone in the team seeks advice.            |
 | Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE4       | Members in our team find it valuable to ask each other for advice on work problems.             |
 | Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE5       | As a team, we like to seek input from each other when tackling complex issues.                  |
-| Mindset               | Learning Spirit                     | LEARNINGSPIRIT1              | Members of this team like to come up with new ideas to better complete our tasks.               |
-| Mindset               | Learning Spirit                     | LEARNINGSPIRIT2              | Our team sees the value in trying new approaches to learn from them.                            |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE6       | Our team actively build on each other’s suggestions when solving problems.                                                |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE7       | Our team encourages open dialogue rather than keeping ideas to ourselves.      |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE8       | In this team, we like to encourage each other to bring up work-related issues      |
 | Mindset               | Learning Spirit                     | LEARNINGSPIRIT3              | It is important to our team to learn lessons from new problems we face at work.                 |
 | Mindset               | Learning Spirit                     | LEARNINGSPIRIT4              | Members of this team like to explore new ways to better complete our work.                      |
 | Mindset               | Learning Spirit                     | LEARNINGSPIRIT5              | When our team runs into difficulties at work, we like to search for different ways to overcome them. |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT6              | Our team wants to reflect on past work to improve how we approach future tasks.               |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT7              | Members of this team are open to insights from other areas (e.g. disciplines, domains, departments) to enhance our teamwork.                            |
 | Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE1       | We want to be accountable for the work we do as a team.                                          |
-| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE2       | Our team prefers to have the autonomy to contribute to decisions on how to proceed.             |
-| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE3       | Our team prefers to decide together how best to approach our work.                              |
 | Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE4       | It is important for our team to contribute to setting goals for the work we do.                 |
 | Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE5       | Our team likes to take initiative in organizing tasks and responsibilities.                     |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE6       | Members of our team want to take responsibility for maintaining high quality in our work.             |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE7       | Members of this team like to take initiative to solve problems without waiting to be told what to do.                              |
 | Outcomes              | Team Performance                    | TEAMPERFORMANCE1             | This team achieves its assigned performance goals.                                               |
 | Outcomes              | Team Performance                    | TEAMPERFORMANCE2             | This team produces quality work.                                                                |
 | Outcomes              | Team Performance                    | TEAMPERFORMANCE3             | This team is productive.                                                                        |
