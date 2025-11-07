@@ -130,20 +130,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 | Core Factor        | Sub Factor                          | Question Name | Question Label                                                                 |
 |--------------------|--------------------------------------|---------------|--------------------------------------------------------------------------------|
-| Management Support | Management Support                   | BENF1         | Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies. |
-| Management Support | Management Support                   | BENF2         | Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies. |
-| Management Support | Management Support                   | BENF3         | Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product. |
-| Management Support | Management Support                   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
-| Management Support | Management Support                   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
-| Management Support | Management Support                   | SUPL1         | It is important for me to create a sense of community among employees.         |
-| Management Support | Management Support                   | SUPL2         | I spend time to form quality relationships with this team.                     |
-| Management Support | Management Support                   | SUPL3         | I frequently interact with this team to learn where they need my support.      |
-| Management Support | Management Support                   | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
-| Management Support | Management Support                   | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
-| Management Support | Management Support                   | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
-| Management Support | Management Support                   | SUPSC2L       | I make sure that this team knows why their work is important.                  |
-| Management Support | Management Support                   | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
-| Management Support | Management Support                   | SUPTA2L       | I actively support this team to manage how they do their work.                 |
 | Management Support | Supporting Leadership                | SUPL1         | It is important for me to create a sense of community among employees.         |
 | Management Support | Supporting Leadership                | SUPL2         | I spend time to form quality relationships with this team.                     |
 | Management Support | Supporting Leadership                | SUPL3         | I frequently interact with this team to learn where they need my support.      |
