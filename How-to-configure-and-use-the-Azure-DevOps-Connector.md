@@ -2,7 +2,7 @@ _ℹ️ This feature is currently in our alpha phase. This means we are testing 
 
 Columinity allows teams to collect flow metrics from Azure DevOps through, specifically **cycle time**, **work-in-progress** and **throughput**. This provides a useful additional source of data to include when analyzing overall team effectiveness. Process metrics are available under "Insights" in the Team Report, Teams Dashboard and Coaching Center:
 
-<img width="900" height="181" alt="metrics" src="https://github.com/user-attachments/assets/aa5db237-4306-4f24-a1aa-5dab82b8b6cf" />
+![integrations](https://github.com/user-attachments/assets/be02f676-a803-453a-9a36-c7f0b5f14681)
 
 ## Requirements
 
@@ -32,7 +32,7 @@ Once the integration is created, it will pull metrics from all teams in your Azu
 ## Mapping teams from Azure DevOps to Columinity
 Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team.
 
-<img width="1480" height="1132" alt="image" src="https://github.com/user-attachments/assets/c5c2ab95-b7c4-4b35-a6ca-265878b0f115" />
+![Uploading mappings.jpg…]()
 
 To do so:
 1. In the "Integrations" page (see above), click the bullets behind the Azure DevOps integration you wish to map teams for.
