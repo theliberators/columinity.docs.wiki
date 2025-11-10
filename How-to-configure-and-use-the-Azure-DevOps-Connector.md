@@ -32,7 +32,7 @@ Once the integration is created, it will pull metrics from all teams in your Azu
 ## Mapping teams from Azure DevOps to Columinity
 Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team.
 
-![Uploading mappings.jpg…]()
+![mappings](https://github.com/user-attachments/assets/1fe63fbb-71f0-49a4-a10c-4702a37db637)
 
 To do so:
 1. In the "Integrations" page (see above), click the bullets behind the Azure DevOps integration you wish to map teams for.
@@ -41,8 +41,6 @@ To do so:
 4. Under "Team to map to", select the team in Columinity to map the remote team or board to. If there is no list, all teams in Columinity are already assigned. It is not possible to assign multiple teams from Azure DevOps to the same team in Columinity. However, you can remove an existing mapping for that team to make it available again.
 
 Once you're done mapping teams, it can now take up to 24 hours for Columinity to retrieve flow metrics from Azure DevOps. A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
-
-<img width="900" height="863" alt="mapadteams" src="https://github.com/user-attachments/assets/dbe06722-26e1-4c02-85dd-2b696c2737f9" />
 
 ## Data privacy and security
 
