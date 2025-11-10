@@ -45,7 +45,7 @@ Once the app is installed, you need to set the webhook key:
 5. Enter the Webhook Key provided by Columinity for your integration with JIRA.
 6. Click "Save".
 
-<img width="900" height="653" alt="addintegration" src="https://github.com/user-attachments/assets/94f48eff-237b-45b1-942c-8a5093ca5380" />
+![jira](https://github.com/user-attachments/assets/85e23860-744f-4ae0-862a-b7fed9252697)
 
 Once the plugin is active, it will push metadata about work issues to Columinity every 24 hours. A green checkmark will appear in front of the integration in Columinity (see above) to indicate successful communication. If communication has not yet happened, or there was a failure, a yellow warning sign will appear. However, one final step is required to see flow metrics though, which is to map teams from Azure DevOps to teams in Columinity.
 
