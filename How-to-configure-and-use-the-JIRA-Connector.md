@@ -2,7 +2,7 @@ _ℹ️ This feature is currently in our alpha phase. This means we are testing 
 
 Columinity allows teams to collect flow metrics from Atlassian JIRA through, specifically **cycle time**, **work-in-progress** and **throughput**. This provides a useful additional source of data to include when analyzing overall team effectiveness. Process metrics are available under "Insights" in the Team Report, Teams Dashboard and Coaching Center:
 
-<img width="900" height="181" alt="metrics" src="https://github.com/user-attachments/assets/aa5db237-4306-4f24-a1aa-5dab82b8b6cf" />
+![integrations](https://github.com/user-attachments/assets/9e9f58bc-a06f-4a2c-ba88-99d6704220b5)
 
 ## Requirements
 
@@ -45,7 +45,7 @@ Once the app is installed, you need to set the webhook key:
 5. Enter the Webhook Key provided by Columinity for your integration with JIRA.
 6. Click "Save".
 
-![addjira](https://github.com/user-attachments/assets/7f0b5289-ffcc-4991-a216-4e5f73f2c91c)
+![jira](https://github.com/user-attachments/assets/6a388248-9a5b-4f98-8968-8550110e2a6c)
 
 The plugin will now send metadata about work issues from all boards in JIRA to Columinity every 24 hours.
 
