@@ -13,9 +13,7 @@ Columinity allows teams to collect flow metrics from Azure DevOps through, speci
 
 ## How to configure
 
-<img width="1480" height="1132" alt="image" src="https://github.com/user-attachments/assets/d6643e0e-0219-4730-a177-06d6dd293f41" />
-
-![integrations](https://github.com/user-attachments/assets/cb6ac349-7e21-44d4-9cd4-717e26fc9b3c)
+![mappings](https://github.com/user-attachments/assets/0ec3c386-5f05-4adc-97cb-98220d6dcdcb)
 
 1. Go to a Teams Dashboard. If you have multiple Teams Dashboard, you can repeat this process if you wish to import metrics from the same or another Azure DevOps instance into other Teams Dashboards.
 2. Click "My account".
