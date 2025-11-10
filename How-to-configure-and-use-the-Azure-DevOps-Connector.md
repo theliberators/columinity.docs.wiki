@@ -32,7 +32,6 @@ Although this integration pulls metrics from all teams in an Azure DevOps instan
 
 ![mappings](https://github.com/user-attachments/assets/1fe63fbb-71f0-49a4-a10c-4702a37db637)
 
-To do so:
 1. In the "Integrations" page (see above), click the bullets behind the Azure DevOps integration you wish to map teams for.
 2. Click "Team Mappings"
 3. Under "Add mapping", select the remote team or board from the remote source. If there is no list, all teams are either already assigned, or Columinity has not yet interacted with Azure DevOps to retrieve the list. Return at a later time, and once a green checkbox shows for the Azure DevOps integration (see above), to see available teams in Azure DevOps.
