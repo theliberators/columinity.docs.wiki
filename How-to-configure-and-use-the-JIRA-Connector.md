@@ -45,25 +45,21 @@ Once the app is installed, you need to set the webhook key:
 5. Enter the Webhook Key provided by Columinity for your integration with JIRA.
 6. Click "Save".
 
-![jira](https://github.com/user-attachments/assets/6a388248-9a5b-4f98-8968-8550110e2a6c)
+<img width="900" height="653" alt="addintegration" src="https://github.com/user-attachments/assets/94f48eff-237b-45b1-942c-8a5093ca5380" />
 
-The plugin will now send metadata about work issues from all boards in JIRA to Columinity every 24 hours.
+Once the plugin is active, it will push metadata about work issues to Columinity every 24 hours. A green checkmark will appear in front of the integration in Columinity (see above) to indicate successful communication. If communication has not yet happened, or there was a failure, a yellow warning sign will appear. However, one final step is required to see flow metrics though, which is to map teams from Azure DevOps to teams in Columinity.
 
 ### 3. Mapping teams from Azure DevOps to Columinity
-_The process below will be optimized after our alpha phase, as we learn more about the best way to support mapping. We also add support for a heartbeat to indicate that an integration is actively collecting metrics_
+Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team.
 
-Although this integration receives data from all boards in your JIRA instance, it only calculates metrics for boards that have been mapped to teams in Columinity. This mapping has to be created manually for each team:
+![teammappings-jira](https://github.com/user-attachments/assets/ade446e9-18f2-4379-ad34-da02d1246cd4)
 
-1. In the Teams Dashboard, locate a team you wish to map to a team in Azure Devops.
-2. Click the bullets and then "Edit".
-3. Scroll down and expand the "Advanced options".
-4. Add a new meta data property called "jira_boardid". Its value should be the ID of the board in JIRA. You can determine the board ID by opening the board in JIRA and looking at the URL. For example, the board ID is 45 in 'https://yourcompany.atlassian.net/jira/software/c/projects/PROJ/boards/45', or 36 in 'https://christiaanverwijs.atlassian.net/jira/software/projects/TP/boards/36'.
-5. Click "Save" to persist the changes.
-6. Repeat for all other teams from Azure DevOps you wish to map. Any measures from unmapped teams will be ignored.
+1. In the "Integrations" page (see previous step), click the bullets behind the Azure DevOps integration you wish to map teams for.
+2. Click "Team mappings"
+3. Under "Add mapping", select the remote board from the remote source based on its ID in JIRA. You can determine the board ID by opening the board in JIRA and looking at the URL. For example, the board ID is 45 in 'https://yourcompany.atlassian.net/jira/software/c/projects/PROJ/boards/45', or 36 in 'https://christiaanverwijs.atlassian.net/jira/software/projects/TP/boards/36'. If there is no list, all boards are either already assigned, or Columinity has not yet interacted with JIRA to retrieve the list. Return at a later time, and once a green checkbox shows for the JIRA integration (see above), to see available boards in JIRA. 
+4. Under "Team to map to", select the team in Columinity to map the remote team or board to. If there is no list, all teams in Columinity are already assigned. It is not possible to assign multiple teams from JIRA to the same team in Columinity. However, you can remove an existing mapping for that team to make it available again.
 
-Once you're done mapping teams, you can check if metrics are received for each team by viewing a recent Team Report for that team (within the past month). A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
-
-<img width="900" height="863" alt="mapadteams" src="https://github.com/user-attachments/assets/dbe06722-26e1-4c02-85dd-2b696c2737f9" />
+Once you're done mapping teams, it can now take up to 24 hours for Columinity to retrieve flow metrics from Azure DevOps. A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
 
 ## Data privacy and security
 
