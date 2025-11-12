@@ -63,7 +63,7 @@ Although this integration pulls metrics from all teams in an Azure DevOps instan
 7. Under "Workflow state indicating 'Done'", enter the name of the state, column or swim lane that indicates work items that are completed by this team. This can also be states like 'Completed' or 'Finished', as long as a work item entering this state indicates that this team has finished all work on it.
 8. Under "Workflow states to exclude", enter the names of states, columns or swim lanes from which to exclude all work items in them from flow calculations. This is useful for columns that don't indicate a true workflow state, or happen before a team starts work on an item or after it completes work on an item.
 
-Once you're done mapping teams, it can now take up to 24 hours for Columinity to retrieve flow metrics from Azure DevOps. A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
+Once you're done mapping teams, it can now take up to 24 hours for Columinity to retrieve flow metrics from JIRA. A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
 
 ## Data privacy and security
 
