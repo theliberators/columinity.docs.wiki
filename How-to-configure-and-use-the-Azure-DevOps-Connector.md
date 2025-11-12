@@ -35,7 +35,7 @@ Although this integration pulls metrics from all teams in an Azure DevOps instan
 1. In the "Integrations" page (see previous step), click the bullets behind the Azure DevOps integration you wish to map teams for.
 2. Click "Team mappings"
 3. If there are teams available that can be mapped, you have the option to add a new one. Otherwise you either have to create more teams in Columinity, or wait up to 24 hours for new teams from Azure DevOps to be imported into Columinity.
-4. Under "Add mapping", select the remote team from Azure DevOps.
+4. Under "Remote source", select the remote team from Azure DevOps.
 5. Under "Team to map to", select the team in Columinity to map the remote team or board to.
 6. Under "Workflow state indicating 'To Do'", enter the name of the state, column or swim lane that indicates work items that are planned, but not yet started. This can also be states like 'Ready' or 'Backlog', as long as a work item leaving this state for any of the other states except 'Done' and excluded states indicates that this team starts actively working on it.
 7. Under "Workflow state indicating 'Done'", enter the name of the state, column or swim lane that indicates work items that are completed by this team. This can also be states like 'Completed' or 'Finished', as long as a work item entering this state indicates that this team has finished all work on it.
