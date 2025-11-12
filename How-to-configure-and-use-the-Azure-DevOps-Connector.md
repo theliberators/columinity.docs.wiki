@@ -30,12 +30,16 @@ Once the integration is created, it will pull metrics from all teams in your Azu
 ## Mapping teams from Azure DevOps to Columinity
 Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team.
 
-![mappings](https://github.com/user-attachments/assets/1fe63fbb-71f0-49a4-a10c-4702a37db637)
+![mappings](https://github.com/user-attachments/assets/fd8a8df5-155f-45b6-b8ff-9edb65e9e5d7)
 
 1. In the "Integrations" page (see previous step), click the bullets behind the Azure DevOps integration you wish to map teams for.
 2. Click "Team mappings"
-3. Under "Add mapping", select the remote team or board from the remote source. If there is no list, all teams are either already assigned, or Columinity has not yet interacted with Azure DevOps to retrieve the list. Return at a later time, and once a green checkbox shows for the Azure DevOps integration (see above), to see available teams in Azure DevOps.
-4. Under "Team to map to", select the team in Columinity to map the remote team or board to. If there is no list, all teams in Columinity are already assigned. It is not possible to assign multiple teams from Azure DevOps to the same team in Columinity. However, you can remove an existing mapping for that team to make it available again.
+3. If there are teams available that can be mapped, you have the option to add a new one. Otherwise you either have to create more teams in Columinity, or wait up to 24 hours for new teams from Azure DevOps to be imported into Columinity.
+4. Under "Add mapping", select the remote team from Azure DevOps.
+5. Under "Team to map to", select the team in Columinity to map the remote team or board to.
+6. Under "Workflow state indicating 'To Do'", enter the name of the state, column or swim lane that indicates work items that are planned, but not yet started. This can also be states like 'Ready' or 'Backlog', as long as a work item leaving this state for any of the other states except 'Done' and excluded states indicates that this team starts actively working on it.
+7. Under "Workflow state indicating 'Done'", enter the name of the state, column or swim lane that indicates work items that are completed by this team. This can also be states like 'Completed' or 'Finished', as long as a work item entering this state indicates that this team has finished all work on it.
+8. Under "Workflow states to exclude", enter the names of states, columns or swim lanes from which to exclude all work items in them from flow calculations. This is useful for columns that don't indicate a true workflow state, or happen before a team starts work on an item or after it completes work on an item.
 
 Once you're done mapping teams, it can now take up to 24 hours for Columinity to retrieve flow metrics from Azure DevOps. A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
 
