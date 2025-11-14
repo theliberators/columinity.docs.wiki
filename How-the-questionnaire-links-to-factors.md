@@ -6,13 +6,9 @@ The tables below show how the questions in our questionnaires for team members, 
 
 **The foundation encourages academics to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license. Commercial use is not allowed without written permission by The Lucid Institute for Organizational Science.**
 
-## ⚠️ Caution: don't focus on individual questions ⚠️
-
-Sometimes, teams want to understand precisely how each question relates to each factor. However, we'd like to caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. It's also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations, and cultural contexts. Some questions will work well for some teams and not so well for others. We work hard to retain those questions that work best for most teams. If you obtain results for some factors that don't align with your shared experience as a team, acknowledge this and proceed to another factor. Otherwise, you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
-
 ## ⚠️ Caution: psychometric scales ⚠️
 
-It might be tempting to lift a few questions from this survey and use them in your internal surveys. This is very risky if you lack statistical skills and are unaware of how psychometric scales are developed, used, and validated. The sets of items we use to measure each topic are "Scales", and they are created through a rigorous iterative process of validation [as described here](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf). The essence of scales is that you are measuring underlying concepts with multiple questions, and use statistical techniques to calculate the "score" for that concept as well as test the reliability of your measurements.
+It may be tempting to take a few questions from this survey and use them in your own internal surveys. However, this is risky if you don’t have statistical expertise or an understanding of how psychometric scales are built and validated. Each group of questions we use to measure a topic is a scale, created through a careful, iterative validation process (as explained in [this article](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf). Scales work by measuring an underlying concept through multiple questions, then using statistical methods to calculate a score for that concept and check whether the measurement is reliable.
 
 ## Models
 
