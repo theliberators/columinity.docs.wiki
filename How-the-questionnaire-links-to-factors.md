@@ -6,6 +6,8 @@ The tables below show how the questions in our questionnaires for team members, 
 
 **The foundation encourages academics to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license. Commercial use is not allowed without written permission by The Lucid Institute for Organizational Science.**
 
+**The Agile Mindset Model and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by Dr. Karen Eilers and Christiaan Verwijs. They permit us to use the model and scales in Columinity, a commercial product, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research.**
+
 ## ⚠️ Caution: psychometric scales ⚠️
 
 It may be tempting to take a few questions from this survey and use them in your own internal surveys. However, this is risky if you don’t have statistical expertise or an understanding of how psychometric scales are built and validated. Each group of questions we use to measure a topic is a scale, created through a careful, iterative validation process (as explained in [this article](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf). Scales work by measuring an underlying concept through multiple questions, then using statistical methods to calculate a score for that concept and check whether the measurement is reliable.
