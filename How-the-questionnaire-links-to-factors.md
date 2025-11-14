@@ -6,7 +6,7 @@ The tables below show how the questions in our questionnaires for team members, 
 
 **The Agile Mindset Model and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by Dr. Karen Eilers and Christiaan Verwijs. They permit us to use the model and scales in Columinity, a commercial product, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research.**
 
-**Academics are encouraged to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license. Commercial use is not allowed without written permission by The Lucid Institute for Organizational Science.**
+**Academics are encouraged to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license. Commercial use is not allowed.**
 
 ## ⚠️ Caution: psychometric scales ⚠️
 
