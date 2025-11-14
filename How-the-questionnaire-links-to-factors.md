@@ -2,11 +2,11 @@ The tables below show how the questions in our questionnaires for team members, 
 
 ## License
 
-**The Agile Team Effectiveness and Teamwork Quality models and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by The Lucid Institute for Organizational Science (LIOS, CoC# 98537350), a non-profit that aims to advance the use of scientific insights in organizational change. The foundation permits us to use the models and scales in Columinity, a commercial product, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research.**
+**The Agile Team Effectiveness and Teamwork Quality models and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by The Lucid Institute for Organizational Science (LIOS, CoC# 98537350), a non-profit that aims to advance the use of scientific insights in organizational change. The foundation permits us to use the models and scales in Columinity, provided they are attributed properly and we make anonymized and aggregated data available to the foundation for continued scientific research. Commercial use by others is not allowed without permission from the foundation.**
 
-**The Agile Mindset Model and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by Dr. Karen Eilers and Christiaan Verwijs. They permit us to use the model and scales in Columinity, a commercial product, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research.**
+**The Agile Mindset Model and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by Dr. Karen Eilers and Christiaan Verwijs. They permit us to use the model and scales in Columinity, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research. Commercial use by others is not allowed without permission from the foundation.**
 
-**Academics are encouraged to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license. Commercial use is not allowed.**
+**Academics are encouraged to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license. Commercial use is not allowed without permission.**
 
 ## ⚠️ Caution: psychometric scales ⚠️
 
