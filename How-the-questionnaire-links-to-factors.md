@@ -2,7 +2,7 @@ The tables below show how the questions in our questionnaires for team members, 
 
 ## License
 
-**Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by The Lucid Institute for Organizational Science (LIOS, CoC# 98537350), a non-profit. The foundation permits us to use the models and scales in Columinity, a commercial product, provided they are attributed properly and we make anonymized and aggregated data available to them for continue scientific research. You can learn from them or develop and share derivatives, provided you share derivatives under the same BY-NC-SA 4.0 license and correctly attribute the full source. Commercial use is not allowed without explicit written permission by The Lucid Institute for Organizational Science.**
+**Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by The Lucid Institute for Organizational Science (LIOS, CoC# 98537350), a non-profit. The foundation permits us to use the models and scales in Columinity, a commercial product, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research. The foundation encourages academics to use the scales (with proper attribution) for non-commercial settings. Commercial use is not allowed without explicit written permission by The Lucid Institute for Organizational Science.**
 
 ## ⚠️ Caution: don't focus on individual questions ⚠️
 
