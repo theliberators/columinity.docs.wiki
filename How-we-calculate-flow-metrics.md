@@ -1,4 +1,4 @@
-_This feature is currently in our alpha phase. This means we are testing it with a few select customers. The user experience may also not be ideal yet. If you are using this feature and run into issues, please let us know at support@columinity.com_
+_ℹ️ This feature is currently in our beta phase. This means we are testing it with our customers. The user experience may also not be ideal yet. If you are running into issues, please let us know at support@columinity.com_
 
 On this page, we explain how flow metrics like cycle time, throughput and work-in-progress are calculated in Columinity.
 
