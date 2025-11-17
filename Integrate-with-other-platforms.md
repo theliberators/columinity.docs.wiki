@@ -1,4 +1,4 @@
-_ℹ️ This feature is currently in our beta phase. This means we are testing it with our customers. The user experience may also not be ideal yet. If you are using this feature and run into issues, please let us know at support@columinity.com_
+_ℹ️ This feature is currently in our beta phase. This means we are testing it with our customers. The user experience may also not be ideal yet. If you are running into issues, please let us know at support@columinity.com_
 
 Columinity primarily uses scientifically validated surveys to collect and analyze data about teams. Such data tells us most directly how people experience their work. However, other sources of data are useful as for triangulation and verification. Columinity allows integration with a number of external platforms to include other sources of data to paint a richer picture.
 
