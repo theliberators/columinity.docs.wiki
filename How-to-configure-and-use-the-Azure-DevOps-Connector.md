@@ -30,7 +30,7 @@ Once the integration is created, it will pull metrics from all teams in your Azu
 ## Mapping teams from Azure DevOps to Columinity
 Although this integration pulls metrics from all teams in an Azure DevOps instance, it only stores those that have been mapped to teams in Columinity. This mapping has to be created manually for each team.
 
-![mappings](https://github.com/user-attachments/assets/fd8a8df5-155f-45b6-b8ff-9edb65e9e5d7)
+![teammappings](https://github.com/user-attachments/assets/c3535c1b-2eb9-4578-aab3-2b0d3cf1f255)
 
 1. In the "Integrations" page (see previous step), click the bullets behind the Azure DevOps integration you wish to map teams for.
 2. Click "Team mappings"
