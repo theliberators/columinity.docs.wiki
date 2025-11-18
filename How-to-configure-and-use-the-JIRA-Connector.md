@@ -32,11 +32,7 @@ Configuring the integration with JIRA requires three steps:
 Once the integration is created, you can configure the Columinity app in JIRA to start sending data to Columinity for metric calculation.
 
 ### 2. Installing the Columinity app in JIRA
-The Columinity app can be installed from JIRA's marketplace.
-
-_ℹ️ At this time, this app is only available to select customers and isn't published on the public marketplace yet. However, we can invite you to install an alpha version with a secure link through JIRA's ecosystem. Contact us at support@columinity.com_
-
-Once the app is installed, you need to set the webhook key:
+The Columinity app can be installed from [JIRA's marketplace](https://marketplace.atlassian.com/apps/3202314282). Once the app is installed, you need to set the webhook key:
 
 1. Log in to JIRA.
 2. In the sidebar, click "Apps".
