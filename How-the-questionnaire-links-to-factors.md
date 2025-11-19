@@ -187,6 +187,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 - Scale for "Refinement": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Release Frequency": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholders: Release Frequency": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "AI Usage": Verwijs, C., & Russo, D. (2025).
 
 #### Management Support
 
@@ -220,6 +221,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Your team         |                                     | Team Work Type                   | What kind of work best describes what your team does most of the time?        |
 | Your team         |                                     | Team Change                      | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
 | Your team         |                                     | Metateam Size                    | How large is the metateam from which teams are drawn in your organization?    |
+| Your Team             |                                  | AI Usage Frequency (beta)        | How often does your team typically use artificial intelligence (AI) as part of their work? |
 | Your organization |                                     | Organisation Sector              | Which sector is this organisation mostly active in?                           |
 | Your organization |                                     | Organisation Size                | What is the size of this organisation?                                        |
 | Your organization |                                     | Organizational Change            | In the past 2 months, what changes in your organisation have impacted your team's ability to work together effectively? |
@@ -240,6 +242,11 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
 | Support structures| Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
 | Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
+| Support structures| AI Usage (beta)                | AI1                              | Our team uses artificial intelligence (AI) to deliver, deploy or release work more quickly |
+| Support structures| AI Usage (beta)                | AI2                              | Our team uses artificial intelligence (AI) to identify areas of improvement for our team. |
+| Support structures| AI Usage (beta)                | AI3                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
+| Support structures| AI Usage (beta)                | AI4                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
+| Support structures| AI Usage (beta)                | AI5                              | Management in my organization encourages the use of 
 | Teamwork| Task Interdependance               | TASKINTERDEPENDENCE2             | The work done by members of this team depends on the progress of other members. |
 | Teamwork| Task Interdependance               | TASKINTERDEPENDENCE3             | Other members of my team depend on the work I do to perform their tasks.      |
 | Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
@@ -330,6 +337,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 - Scale for "Cross-Functionality Pooling": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "AI Usage": Verwijs, C., & Russo, D. (2025).
 
 #### Teamwork Quality
 
@@ -365,6 +373,7 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Your team             |                                     | Team Stability               | In a normal situation, how often do new members join, or existing members leave, your current team? |
 | Your team             |                                     | Team Work Type               | What kind of work best describes what your team does most of the time?                          |
 | Your team             |                                     | Team Change                  | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
+| Your Team             |                                  | AI Usage Frequency (beta)        | How often does your team typically use artificial intelligence (AI) as part of their work? |
 | Your team             |                                     | Location                     | Where is this team based?                                                                        |
 | Your organization     |                                     | Organisation Sector          | Which sector is this organisation mostly active in?                                              |
 | Your organization     |                                     | Organisation Size            | What is the size of this organisation?                                                           |
@@ -393,6 +402,11 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Work design           | Value Focus                         | VF2                          | The work backlog for this team is prioritized with a longer-term strategy in mind.              |
 | Work design           | Value Focus                         | VF3                          | Our team's decisions about which work to prioritize are guided by a clear strategy or vision.   |
 | Work design           | Value Focus                         | VF4                          | This team has a clear strategy or vision for determining the value of potential work.           |
+| Work design | AI Usage (beta)                | AI1                              | Our team uses artificial intelligence (AI) to deliver, deploy or release work more quickly |
+| Work design| AI Usage (beta)                | AI2                              | Our team uses artificial intelligence (AI) to identify areas of improvement for our team. |
+| Work design| AI Usage (beta)                | AI3                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
+| Work design| AI Usage (beta)                | AI4                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
+| Work design| AI Usage (beta)                | AI5                              | Management in my organization encourages the use of 
 | Leadership            | Experienced management support      | MS1                          | People in a management position generally understand why this team uses an Agile approach (i.e. Scrum, XP, LeSS). |
 | Leadership            | Experienced management support      | MS2                          | People in a management position help this team work with Agile (i.e. Scrum, XP, LeSS).          |
 | Leadership            | Support for continuous improvement  | SUPCI1                       | People in a management position encourage this team to improve our processes, technologies and work methods. |
@@ -480,6 +494,7 @@ Learn more about this model and how to understand it [here](https://github.com/t
 - Scale for "Self-Management": Revalidated and adapted to Agile teams from Langfred (2005). Autonomy and performance in teams: The multilevel moderating effect of task interdependence. Journal of management 31.4 (2005): 513-529.
 - Scale for "Shared Goals": Revalidated and adapted to Agile teams from Van der Hoek, Groeneveld & Kuipers (2016). Goal setting in teams: Goal clarity and team performance in the public sector. Review of public personnel administration 38.4 (2018): 472-493.
 - Scale for "Value Focus": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+- Scale for "AI Usage": Verwijs, C., & Russo, D. (2025).
 
 ### Leadership
 
