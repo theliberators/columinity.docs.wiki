@@ -72,8 +72,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Responsiveness        | AI Usage (beta)                | AI3                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
 | Responsiveness        | AI Usage (beta)                | AI4                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
 | Responsiveness        | AI Usage (beta)                | AI5                              | Management in my organization encourages the use of artificial intelligence (AI) in our daily work. |
-
-
 | Team Autonomy         | Self-Management                  | SM1                              | This team has control over the scheduling of teamwork. |
 | Team Autonomy         | Self-Management                  | SM2                              | This team is free to choose the method(s) to use in carrying out work. |
 | Team Autonomy         | Self-Management                  | SM3                              | This team is able to choose the way to go about its work. |
