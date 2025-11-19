@@ -67,10 +67,13 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Responsiveness        | Release Frequency                | RF1                              | For this team, most iterations result in something (i.e. increment, feature, deliverable) that can be released to users. |
 | Responsiveness        | Release Frequency                | RF2                              | The majority of iterations of this team result in something (i.e. increment, feature, deliverable) that can be delivered to stakeholders. |
 | Responsiveness        | Release Frequency                | RF3                              | For most of its iterations, this team is able to deliver something new (i.e. increment, feature, deliverable) to stakeholders. |
-| Responsiveness        | AI Usage (beta)                | AI1                              | Our team uses artificial intelligence (AI) to identify areas of improvement for our team. |
-| Responsiveness        | AI Usage (beta)                | AI2                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
-| Responsiveness        | AI Usage (beta)                | AI3                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
-| Responsiveness        | AI Usage (beta)                | AI4                              | Management in my organization encourages the use of artificial intelligence (AI) in our daily work. |
+| Responsiveness        | AI Usage (beta)                | AI1                              | Our team uses artificial intelligence (AI) to deliver, deploy or release work more quickly |
+| Responsiveness        | AI Usage (beta)                | AI2                              | Our team uses artificial intelligence (AI) to identify areas of improvement for our team. |
+| Responsiveness        | AI Usage (beta)                | AI3                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
+| Responsiveness        | AI Usage (beta)                | AI4                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
+| Responsiveness        | AI Usage (beta)                | AI5                              | Management in my organization encourages the use of artificial intelligence (AI) in our daily work. |
+
+
 | Team Autonomy         | Self-Management                  | SM1                              | This team has control over the scheduling of teamwork. |
 | Team Autonomy         | Self-Management                  | SM2                              | This team is free to choose the method(s) to use in carrying out work. |
 | Team Autonomy         | Self-Management                  | SM3                              | This team is able to choose the way to go about its work. |
