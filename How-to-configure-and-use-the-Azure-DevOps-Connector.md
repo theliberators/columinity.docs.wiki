@@ -19,7 +19,7 @@ Columinity allows teams to collect flow metrics from Azure DevOps through, speci
 4. Click "New".
 5. For "Platform", choose "Azure DevOps".
 6. For "Platform URL", enter the URL of the Azure Dev Ops instance. This is typically https://dev.azure.com/[yourcompany], but it can be a custom domain. A url with https:// is required.
-7. For "Platform secret", enter the Personal Access Token (PAT) you [created for Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=Windows). For best security, please select only the "Read" scope for "Project and Team" and "Work Items".
+7. For "Platform secret", enter the Personal Access Token (PAT) you [created for Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=Windows). For best security, please select only the **"Read" scope for "Project and Team" and "Work Items"**. If you can't see "Project and Team", click "Show all scopes" at the bottom of the screen or ask someone with more permissions.
 8. For "Enabled", choose "Enabled", unless you wish to create an inactive integration first.
 9. Click "Save" to create the integration.
 
