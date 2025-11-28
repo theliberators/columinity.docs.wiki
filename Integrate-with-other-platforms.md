@@ -10,7 +10,7 @@ Columinity allows teams to integrate with platforms like [JIRA](https://www.colu
 
 - [How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
-- [How to configure and use Customer Stars](https://www.columinity.com/wiki/How-to-configure-and-use-customer-stars)
+- [How to configure and use Star Rating](https://www.columinity.com/wiki/How-to-configure-and-use-stars-rating)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
 
 ![integrations](https://github.com/user-attachments/assets/5c584ac9-9554-495d-82b5-40fb61f80910)
