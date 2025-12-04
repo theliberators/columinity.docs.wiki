@@ -4,6 +4,13 @@ Columinity allows teams to collect user reviews from users, customers and other 
 
 <img width="900" height="152" alt="metrics" src="https://github.com/user-attachments/assets/06dd33d3-9541-4eb9-8e3c-545e950fdd53" />
 
-The review form is optimized for continuous use. Its permanent link can be embedded in e-mail footers, wikis, support portals, newsletters and other communication with customers.
+The Star Ratings review form is optimized for continuous use. Its permanent link can be embedded in e-mail footers, wikis, support portals, newsletters and other communication with customers.
 
 <img width="900" height="681" alt="feedbackform" src="https://github.com/user-attachments/assets/88240a7a-49d9-4145-8725-c062e865a249" />
+
+## Overlap with Stakeholder Survey
+
+This feature overlaps with the [Stakeholder Survey](https://github.com/theliberators/columinity.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) that teams can send to their direct stakeholders. However, there are a few key distinctions:
+
+- The stakeholder survey allows a detail diagnostic of stakeholder satisfaction, whereas the Star Ratings are high-level.
+- 
