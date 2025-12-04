@@ -8,9 +8,9 @@ Columinity primarily uses scientifically validated surveys to collect and analyz
 Columinity allows teams to integrate with platforms like [JIRA](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
  or [Azure DevOps](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector) to calculate metrics based on how their work flows through their team. These metrics are typically used by Kanban teams to improve their collaboration, responsiveness and refinement.
 
-- [How to configure and use the Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
-- [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
-- [How to configure and use Star Rating](https://www.columinity.com/wiki/How-to-configure-and-use-star-ratings)
+- [How to receive flow metrics from Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
+- [How to receive flow metrics from JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to receive reviews from users with Star Ratings](https://www.columinity.com/wiki/How-to-configure-and-use-star-ratings)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
 
 ![integrations](https://github.com/user-attachments/assets/5c584ac9-9554-495d-82b5-40fb61f80910)
