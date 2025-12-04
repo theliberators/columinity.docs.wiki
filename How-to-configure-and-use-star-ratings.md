@@ -2,7 +2,7 @@ _ℹ️ This feature is currently in our beta phase. This means we are testing i
 
 Columinity allows teams to collect user reviews from users, customers and other stakeholders to evaluate the quality of their work and their responsiveness. Reviews are based on two 1-5 star ratings for "Quality" and "Responsiveness", bundled into a single number that is presented in Team Reports, the Teams Dashboard and Coaching Center:
 
-<img width="1000" height="229" alt="metrics" src="https://github.com/user-attachments/assets/48131c23-c0a2-4298-8c9e-f4cb430ebb5c" />
+<img alt="metrics" src="https://github.com/user-attachments/assets/48131c23-c0a2-4298-8c9e-f4cb430ebb5c" />
 
 The Star Ratings review form is optimized for continuous use. Its permanent link can be embedded in e-mail footers, wikis, support portals, newsletters and other communication with customers.
 
