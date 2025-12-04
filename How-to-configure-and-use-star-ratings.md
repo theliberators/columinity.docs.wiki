@@ -52,10 +52,9 @@ The sharing link can be embedded in the a number of ways:
 - It can be emailed periodically to all users of a team (by the team).
 - Embedded in an IFrame
 
-
 ## Data privacy and security
 
-- No personal information is collected from users (no IP, name, email address, whatsoever).
+- No personal information is collected from reviewers (no IP, name, email address, whatsoever).
 - While aggregated Star Ratings remain available, individual Star Ratings are removed after a few months.
 - There are no analytics or other tracking mechanisms in the review forms.
 
