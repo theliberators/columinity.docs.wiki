@@ -64,6 +64,5 @@ The sharing link can be embedded in the a number of ways:
 - It isn't possible for users to provide textual clarification. This is to prevent company-sensitive and privacy-sensitive data from being accidentally exposed.
 
 ## Related resources
-- [How we calculate flow metrics](https://columinity.com/wiki/How-we-calculate-flow-metrics)
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
 - [How to configure and use the Azure Dev Ops Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
