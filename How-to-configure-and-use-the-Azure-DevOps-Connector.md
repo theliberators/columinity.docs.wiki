@@ -54,5 +54,6 @@ Once you're done mapping teams, it can now take up to 24 hours for Columinity to
 - Personal Access Tokens (PAT) are valid for up to a year. You have to renew the PAT manually and update it in Columinity to ensure that the integration continues working.
 
 ## Related resources
-- [How we calculate flow metrics](https://columinity.com/wiki/How-we-calculate-flow-metrics)
-- [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to receive flow metrics from JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to receive feedback from users with Star Ratings](https://www.columinity.com/wiki/How-to-configure-and-use-star-ratings)
+- [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
