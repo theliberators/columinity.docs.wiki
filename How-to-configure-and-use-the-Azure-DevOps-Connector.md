@@ -23,7 +23,7 @@ Columinity allows teams to collect flow metrics from Azure DevOps through, speci
 8. For "Enabled", choose "Enabled", unless you wish to create an inactive integration first.
 9. Click "Save" to create the integration.
 
-<img width="900" height="653" alt="addintegration" src="https://github.com/user-attachments/assets/94f48eff-237b-45b1-942c-8a5093ca5380" />
+<img alt="addintegration" src="https://github.com/user-attachments/assets/94f48eff-237b-45b1-942c-8a5093ca5380" />
 
 Once the integration is created, it will pull metrics from all teams in your Azure DevOps every few hours. A green checkmark will appear in front of the integration (see above) to indicate successful communication. If communication has not yet happened, or there was a failure, a yellow warning sign will appear. However, one final step is required to see flow metrics though, which is to map teams from Azure DevOps to teams in Columinity.
 
