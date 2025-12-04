@@ -42,7 +42,7 @@ Teams can follow these simple steps to distribute their review form:
 4. Click "How to collect".
 5. This opens a dialogue with a permanent sharing link to the review form for *this* team. This sharing link is always the same for this team, regardless of the report they view.
 
-<img width="900" height="665" alt="starratingsdialogue" src="https://github.com/user-attachments/assets/fb543325-d3a2-4713-a4dd-17d305866eef" />
+<img alt="starratingsdialogue" src="https://github.com/user-attachments/assets/fb543325-d3a2-4713-a4dd-17d305866eef" />
 
 The sharing link can be embedded in the a number of ways:
 
