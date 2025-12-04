@@ -9,8 +9,61 @@ The Star Ratings review form is optimized for continuous use. Its permanent link
 <img width="900" height="681" alt="feedbackform" src="https://github.com/user-attachments/assets/88240a7a-49d9-4145-8725-c062e865a249" />
 
 ## Augmenting the stakeholder survey
-Columinity already provides teams with a detailed [Stakeholder Survey](https://github.com/theliberators/columinity.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) they can send to direct stakeholders. While there is some overlap, both serve adjacent goals:
+Columinity already provides teams with a detailed [Stakeholder Survey](https://github.com/theliberators/columinity.docs/wiki/Setting-up-a-survey-for-a-new-team#7-invite-team-members-stakeholders-and-supporters) they can send to direct stakeholders. While there is some overlap, they serve adjacent goals:
 
 - The stakeholder survey allows a detail diagnostic of stakeholder satisfaction with a 20+-question survey, whereas the Star Ratings are high-level with only 2 questions.
 - The stakeholder survey is more suited for stakeholders that teams interact with frequently, whereas the Star Ratings feature can easily be used with more distant users and customers.
-- Stakeholder surveys are part of snapshots for teams. Their results reflect a moment in time. Star Ratings can be collected continuously and with the same form. 
+- Stakeholder surveys are part of snapshots for teams. Their results reflect a moment in time. Star Ratings can be collected continuously with the same form. It is more suited for embedding in emails, footers, portals, wikis, and so on.
+
+
+## Requirements
+
+- A "Professional"- or "Enterprise"-plan.
+- A user account in Columinity with administrative permissions in at least 1 Teams Dashboard.
+
+## How to configure
+
+1. Go to a Teams Dashboard. If you have multiple Teams Dashboard, you can repeat this process if you wish to import metrics from the same or another Azure DevOps instance into other Teams Dashboards.
+2. Click "My account".
+3. Click "Integrations".
+4. Click "New".
+5. For "Platform", choose "Star Ratings".
+6. For "Enabled", choose "Enabled", unless you wish to create an inactive integration first.
+7. Click "Save" to create the integration.
+
+The integration is now enabled for all teams in the Teams Dashboard. The next step is for teams to make share the permanent link to their review forms available to users in whatever form suits them. We leave this decision to teams to maximize their autonomy and responsibility.
+
+## How teams can share the Star Ratings review form
+Teams can follow these simple steps to distribute their review form:
+
+1. Go to a recent Team Report, or visit it through the Teams Dashboard.
+2. Click "Insights".
+3. Under "Process Metrics", locate "Star Ratings". If this isn't available, the integration isn't enabled or configured (see above).
+4. Click "How to collect".
+5. This opens a dialogue with a permanent sharing link to the review form for *this* team. This sharing link is always the same for this team, regardless of the report they view.
+
+<img width="900" height="665" alt="starratingsdialogue" src="https://github.com/user-attachments/assets/fb543325-d3a2-4713-a4dd-17d305866eef" />
+
+The sharing link can be embedded in the a number of ways:
+
+- On a team portal or intranet
+- In the footer of emails that teams send to users
+- In project management tools also accessed by users, customers and other stakeholders
+- It can be emailed periodically to all users of a team (by the team).
+- Embedded in an IFrame
+
+
+## Data privacy and security
+
+- No personal information is collected from users (no IP, name, email address, whatsoever).
+- While aggregated Star Ratings remain available, individual Star Ratings are removed after a few months.
+- There are no analytics or other tracking mechanisms in the review forms.
+
+## Limitations
+
+- It isn't possible for users to provide textual clarification. This is to prevent company-sensitive and privacy-sensitive data from being accidentally exposed.
+
+## Related resources
+- [How we calculate flow metrics](https://columinity.com/wiki/How-we-calculate-flow-metrics)
+- [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to configure and use the Azure Dev Ops Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
