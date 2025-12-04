@@ -61,7 +61,7 @@ The sharing link can be embedded in the a number of ways:
 
 ## Limitations
 
-- It isn't possible for users to provide textual clarification. This is to prevent company-sensitive and privacy-sensitive data from being accidentally exposed.
+- Users can't provide textual clarification. This is to prevent company-sensitive and privacy-sensitive data from being accidentally exposed.
 
 ## Related resources
 - [How to configure and use the JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
