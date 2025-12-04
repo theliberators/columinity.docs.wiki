@@ -3,7 +3,7 @@ _ℹ️ This feature is currently in our beta phase. This means we are testing i
 Columinity primarily uses scientifically validated surveys to collect and analyze data about teams. Such data tells us most directly how people experience their work. However, other sources of data are useful as for triangulation and verification. Columinity allows integration with a number of external platforms to include other sources of data to paint a richer picture.
 
 ## Flow metrics
-<img width="1200" height="270" alt="metrics" src="https://github.com/user-attachments/assets/55a794e7-59ab-4332-8795-83053f35e642" />
+<img width="900" height="203" alt="metrics" src="https://github.com/user-attachments/assets/b3ef33b8-b872-4021-b06e-6d188bc32dfb" />
 
 Columinity allows teams to integrate with platforms like [JIRA](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
  or [Azure DevOps](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector) to calculate metrics based on how their work flows through their team. These metrics are typically used by Kanban teams to improve their collaboration, responsiveness and refinement.
