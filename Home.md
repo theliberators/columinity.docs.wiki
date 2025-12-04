@@ -18,7 +18,7 @@ For the Teams Dashboard ("Professional"-plan):
 - [Analyzing teams with the Teams Dashboard](https://columinity.com/wiki/Analyzing-many-teams-in-the-teams-dashboard)
 - [Managing users in the Teams Dashboard](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://columinity.com/wiki/Import-participants-for-snapshots)
-- [Integrate with other platforms](https://columinity.com/wiki/Integrate-with-other-platforms) (Beta)
+- [Retrieve flow metrics and star ratings through integrations](https://columinity.com/wiki/Integrate-with-other-platforms) (Beta)
 
 For the Coaching Center ("Enterprise"-plan):
 - [Managing teams across organizations in the Coaching Center](https://columinity.com/wiki/Managing-organizations-in-the-coaching-center)
