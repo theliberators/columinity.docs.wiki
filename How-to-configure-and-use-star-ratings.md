@@ -30,6 +30,7 @@ Columinity already provides teams with a detailed [Stakeholder Survey](https://g
 5. For "Platform", choose "Star Ratings".
 6. For "Enabled", choose "Enabled", unless you wish to create an inactive integration first.
 7. Click "Save" to create the integration.
+8. The review form honors custom branding for "Enterprise" customers. So if you uploaded a company logo and set custom colors, they will be applied to the review form.
 
 The integration is now enabled for all teams in the Teams Dashboard. The next step is for teams to make share the permanent link to their review forms available to users in whatever form suits them. We leave this decision to teams to maximize their autonomy and responsibility.
 
