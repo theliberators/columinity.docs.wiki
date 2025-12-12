@@ -15,7 +15,9 @@ Prepare by answering the following questions, preferably together:
 - Emphasize the **anonymity** of the results. Learn more about how we [protect anonymity here](https://columinity.com/wiki/Privacy-&-anonymity-protections "‌").
 - When will the results be **interpreted and discussed** together?
 
-[This canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) is useful to fill in together to prepare.
+[This canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) is useful to fill in together to prepare:
+
+![Kickoff-(Without-Logo)](https://github.com/user-attachments/assets/501d68cf-93da-4f86-bd94-8720b5244770)
 
 ## 1. Start the wizard
 
