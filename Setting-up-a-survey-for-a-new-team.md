@@ -5,7 +5,7 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 - New teams who have not run surveys before with Columinity
 - Teams on our "Free"-plan. Teams are typically created directly from the Teams Dashboard on our paid plans.
 
-## Avoid disaster: prepare your team
+## ⚠️ Avoid disaster: prepare your team ⚠️
 
 Prepare your team before you invite anyone. This ensures that you get the most accurate results. In your invitation, clarify the following:
 
