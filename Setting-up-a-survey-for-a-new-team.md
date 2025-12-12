@@ -5,6 +5,17 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 - New teams who have not run surveys before with Columinity
 - Teams on our "Free"-plan. Teams are typically created directly from the Teams Dashboard on our paid plans.
 
+## Avoid disaster: prepare your team
+
+Prepare your team before you invite anyone. This ensures that you get the most accurate results. In your invitation, clarify the following:
+
+- How will this **help the team**? Why is it worth spending time on?
+- When the survey mentions “**stakeholders**” or “**management**”, what roles or groups should people keep in mind? Don’t use person names, as we’re not evaluating individuals.
+- Emphasize the **anonymity** of the results. Learn more about how we [protect anonymity here](https://columinity.com/wiki/Privacy-&-anonymity-protections "‌").
+- When will the results be **interpreted and discussed** together?
+
+[This canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) is useful to fill in together to prepare.
+
 ## 1. Start the wizard
 
 ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
