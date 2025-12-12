@@ -6,9 +6,9 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 - Teams on our "Free"-plan. Teams are typically created directly from the Teams Dashboard on our paid plans.
 
 ## Avoid disaster: prepare your team
-_⚠️Good preparation is vital to get the best possible results, avoid resistance and pushback and make sure that teams understand how it helps them. The best way to sabotage your own success is to invite teams without proper preparation.⚠️_
+_⚠️Good preparation is vital to get the best possible results, avoid resistance and pushback and make sure that teams understand how it helps them. The best way to sabotage your own success is to invite teams to surveys without proper preparation.⚠️_
 
-Prepare your team before you invite anyone. This ensures that you get the most accurate results. In your invitation, clarify the following:
+Prepare by answering the following questions, preferably together:
 
 - How will filling in this survey **help the team**? Why is it worth spending time on?
 - The survey references “**stakeholders**” or “**management**” in multiple questions. To avoid confusion, clarify what roles or groups people should keep in mind when answering these questions. Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. Management are the people who manage this team and what it works on. Don’t use person names, as we’re not evaluating individuals.
