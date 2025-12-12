@@ -11,7 +11,7 @@ _⚠️Good preparation is vital to get the best possible results, avoid resista
 Prepare your team before you invite anyone. This ensures that you get the most accurate results. In your invitation, clarify the following:
 
 - How will filling in this survey **help the team**? Why is it worth spending time on?
-- The survey references “**stakeholders**” or “**management**” in multiple questions. To avoid confusion later, clarify what roles or groups people should keep in mind when answering these questions. Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. Management are the people who manage this team and what it works on. Don’t use person names, as we’re not evaluating individuals.
+- The survey references “**stakeholders**” or “**management**” in multiple questions. To avoid confusion, clarify what roles or groups people should keep in mind when answering these questions. Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. Management are the people who manage this team and what it works on. Don’t use person names, as we’re not evaluating individuals.
 - Emphasize the **anonymity** of the results. Learn more about how we [protect anonymity here](https://columinity.com/wiki/Privacy-&-anonymity-protections "‌").
 - When will the results be **interpreted and discussed** together?
 
