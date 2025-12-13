@@ -11,7 +11,9 @@ _⚠️Inviting teams to surveys without a proper heads up will be counterproduc
 Prepare by answering the following questions, ideally with the team:
 
 - How will filling in this survey and the feedback **help the team**? Why is it worth spending time on?
-- The survey references “**stakeholders**” or “**management**” in multiple questions. To avoid confusion, clarify what roles or groups people should keep in mind when answering these questions. Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. Management are the people who manage this team and what it works on. Don’t use person names, as we’re not evaluating individuals.
+- Some of the questions use terms that may need to clarified to avoid confusion, particularly:
+  - “**Stakeholders**”: Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
+  - “**Management**”: Management are the people who manage this team and what it works on. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
 - Emphasize the **anonymity** of the results. Learn more about how we [protect anonymity here](https://columinity.com/wiki/Privacy-&-anonymity-protections "‌").
 - When will the results be **interpreted and discussed** together?
 
