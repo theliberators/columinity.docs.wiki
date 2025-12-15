@@ -8,7 +8,7 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 ## Avoid disaster: prepare your team
 _⚠️Inviting teams to surveys without a proper heads up will be counterproductive, create resistance and lead to less reliable results. The steps below help you avoid disaster.⚠️_
 
-Prepare by answering the following questions, ideally with the team:
+Prepare by answering the following questions, ideally with your team:
 
 - How will filling in this survey and the feedback **help the team**? Why is it worth spending time on?
 - Some of the questions use terms that may need to clarified to avoid confusion, particularly:
