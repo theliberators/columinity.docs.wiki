@@ -11,12 +11,12 @@ _ℹ️ Inviting teams to surveys without a proper heads up will be counterprodu
 Prepare by answering the following questions, ideally with your team:
 
 - How will filling in this survey and the feedback **help the team**? Why is it worth spending time on?
+- Emphasize the **anonymity** of the results. Learn more about how we [protect anonymity here](https://columinity.com/wiki/Privacy-&-anonymity-protections "‌").
+- When will the results be **interpreted and discussed** together? Teams understandably resent surveys because they rarely see any results or feedback at all. Columinity is very different because it shares results and feedback with teams directly. Its good to emphasize this.
 - Some of the questions use terms that may need to clarified to avoid confusion, particularly:
   - “**Stakeholders**”: Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
   - “**Management**”: Management are the people who manage this team and what it works on. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
   - To catch terms that might be too unclear, you could consider doing a test run first.
-- Emphasize the **anonymity** of the results. Learn more about how we [protect anonymity here](https://columinity.com/wiki/Privacy-&-anonymity-protections "‌").
-- When will the results be **interpreted and discussed** together? Teams understandably resent surveys because they rarely see any results or feedback at all. Columinity is very different because it shares results and feedback with teams directly. Its good to emphasize this.
 
 [This canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) is useful to fill in together to prepare:
 
