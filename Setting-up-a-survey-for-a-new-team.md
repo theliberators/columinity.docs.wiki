@@ -6,7 +6,9 @@ This step-by-step guide explains how to set up a survey for a new team in Columi
 - Teams on our "Free"-plan. Teams are typically created directly from the Teams Dashboard on our paid plans.
 
 ## Avoid disaster: prepare your team
-_⚠️Inviting teams to surveys without a proper heads up will be counterproductive, create resistance and lead to less reliable results. The steps below help you avoid disaster.⚠️_
+_ℹ️ Inviting teams to surveys without a proper heads up will be counterproductive, create resistance and lead to less reliable results. The steps below help you avoid disaster. ℹ️_
+
+
 
 Prepare by answering the following questions, ideally with your team:
 
