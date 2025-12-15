@@ -18,7 +18,7 @@ Prepare by answering the following questions, ideally with your team:
   - “**Management**”: Management are the people who manage this team and what it works on. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
   - To catch terms that might be too unclear, you could consider doing a test run first.
 
-[This canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) is useful to fill in together to prepare:
+Before sending any invitations to surveys, we recommend to fill in [the canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) below together:
 
 ![Kickoff-(Without-Logo)](https://github.com/user-attachments/assets/501d68cf-93da-4f86-bd94-8720b5244770)
 
