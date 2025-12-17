@@ -374,7 +374,7 @@ Accept: application/json
 Authorization: Bearer [access_token]
 
 {
-  "State": "Open"
+   "State": "Open"
 }
 ```
 
@@ -382,43 +382,43 @@ This returns a 200/OK with the relevant actions as JSON, for example:
 
 ```
 {
-    "items": [
-        {
-            "publicKey": "k5Lpfvn5DDis9IUFJ5cBEYsJBz",
-            "description": "Call 3 stakeholders that youd expect to join every Sprint Review, but are never there. Ask them for 2 changes you can make to make it more useful to them.",
-            "url": "https://google.com",
-            "teamName": "Demo Team for Columinity",
-            "teamKey": "5e78b53a-7eca-49b7-8a11-41b16ad04839",
-            "due": "2025-04-13T00:00:00",
-            "created": "2024-01-25T16:22:12.802987",
-            "changed": "2025-06-06T08:35:11.120603",
-            "type": "InvolveOthers",
-            "owner": "Management",
-            "state": "Open",
-            "factorKeys": [
-                "87b104d2-b4c4-400b-a435-e37ba989ba19"
-            ]
-        },
-        {
-            "publicKey": "Kaj8455L3wTYXIrCCJmHdIA5oA",
-            "description": "Schedule your next Sprint Review to be at a place and time that suits your most important stakeholder, and go there with the whole team (or do it remotely).",
-            "url": "jira",
-            "teamName": "Demo Team for Columinity",
-            "teamKey": "5e78b53a-7eca-49b7-8a11-41b16ad04839",
-            "due": "2025-03-21T23:00:00",
-            "created": "2024-01-25T16:21:39.501304",
-            "changed": "2025-11-20T13:09:06.923095",
-            "type": "RunExperiment",
-            "owner": "ProductPerson",
-            "state": "Impeded",
-            "factorKeys": [
-                "87b104d2-b4c4-400b-a435-e37ba989ba19"
-            ]
-        }
-    ],
-    "pageSize": 25,
-    "page": 0,
-    "totalItems": 2
+  "items": [
+    {
+      "publicKey": "k5Lpfvn5DDis9IUFJ5cBEYsJBz",
+      "description": "Call 3 stakeholders that youd expect to join every Sprint Review, but are never there. Ask them for 2 changes you can make to make it more useful to them.",
+      "url": "https://google.com",
+      "teamName": "Demo Team for Columinity",
+      "teamKey": "5e78b53a-7eca-49b7-8a11-41b16ad04839",
+      "due": "2025-04-13T00:00:00",
+      "created": "2024-01-25T16:22:12.802987",
+      "changed": "2025-06-06T08:35:11.120603",
+      "type": "InvolveOthers",
+      "owner": "Management",
+      "state": "Open",
+      "factorKeys": [
+        "87b104d2-b4c4-400b-a435-e37ba989ba19"
+      ]
+    },
+    {
+      "publicKey": "Kaj8455L3wTYXIrCCJmHdIA5oA",
+      "description": "Schedule your next Sprint Review to be at a place and time that suits your most important stakeholder, and go there with the whole team (or do it remotely).",
+      "url": "jira",
+      "teamName": "Demo Team for Columinity",
+      "teamKey": "5e78b53a-7eca-49b7-8a11-41b16ad04839",
+      "due": "2025-03-21T23:00:00",
+      "created": "2024-01-25T16:21:39.501304",
+      "changed": "2025-11-20T13:09:06.923095",
+      "type": "RunExperiment",
+      "owner": "ProductPerson",
+      "state": "Impeded",
+      "factorKeys": [
+        "87b104d2-b4c4-400b-a435-e37ba989ba19"
+      ]
+    }
+  ],
+  "pageSize": 25,
+  "page": 0,
+  "totalItems": 2
 }
 ```
 
