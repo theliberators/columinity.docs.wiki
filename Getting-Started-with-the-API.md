@@ -8,6 +8,7 @@ The Columinity API offers [endpoints](https://externalapi.columinity.com/docs/) 
 - Add, update, delete and archive teams
 - Add, update, and delete coaches to/from Coaching Centers
 - Add, update, and delete users to/from Teams Dashboards
+- Retrieve actions / interventions created by teams in your organization(s)
 - Retrieve scores for factors from our various models for teams in your organization(s)
 - Export (.csv) reports also available in the app
 
