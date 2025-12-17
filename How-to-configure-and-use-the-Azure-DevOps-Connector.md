@@ -43,6 +43,10 @@ Although this integration pulls metrics from all teams in an Azure DevOps instan
 
 Once you're done mapping teams, it can now take up to 24 hours for Columinity to retrieve flow metrics from Azure DevOps. A team report will show the most recent process metrics from at most 1 month back from the start date of the snapshot. This allows you to see changes over time in process metrics.
 
+## How is the score calculated?
+
+The score is sampled from 28-day leading averages of process metrics. Consult [this page](https://columinity.com/wiki/How-we-calculate-flow-metrics) for more details.
+
 ## Data privacy and security
 
 - The Personal Access Token (PAT) is stored in an encrypted form (with row-level salt) in a separate, isolated service. The token is removed when the integration is removed.
