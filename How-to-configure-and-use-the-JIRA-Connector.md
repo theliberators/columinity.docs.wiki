@@ -1,8 +1,13 @@
 _ℹ️ This feature is currently in our beta phase. This means we are testing it with our customers. The user experience may also not be ideal yet. If you are running into issues, please let us know at support@columinity.com_
 
-Columinity allows teams to collect flow metrics from Atlassian JIRA through, specifically **cycle time**, **work-in-progress** and **throughput**. This provides a useful additional source of data to include when analyzing overall team effectiveness. Process metrics are available under "Insights" in the Team Report, Teams Dashboard and Coaching Center:
+Columinity allows teams to collect flow metrics from Atlassian JIRA, specifically **cycle time**, **work-in-progress** and **throughput**. This provides a useful additional source of data to include when analyzing overall team effectiveness. Process metrics are available under "Insights" in the Team Report, Teams Dashboard and Coaching Center.
 
 ![integrations](https://github.com/user-attachments/assets/9e9f58bc-a06f-4a2c-ba88-99d6704220b5)
+
+## Two options for integrations
+
+- This Marketplace integration, which relies on a JIRA Marketplace App. This is the most secure option, but requires a Cloud Instance.
+- The [API Integration](https://columinity.com/wiki/How-to-configure-and-use-the-JIRA-Pull-Connector), which connects directly to JIRA's API. We need a valid API token to access your instance, so its a little less secure than the Marketplace App.
 
 ## Requirements
 
