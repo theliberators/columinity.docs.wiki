@@ -4,6 +4,11 @@ Columinity allows teams to collect flow metrics from Atlassian JIRA, specificall
 
 ![integrations](https://github.com/user-attachments/assets/9e9f58bc-a06f-4a2c-ba88-99d6704220b5)
 
+## Two options for integrations
+
+- This API Integration, which connects directly to JIRA's API. We need an API token to access your instance's API. This integration can work with self-hosted instances, provided their API is accessible.
+- The [Marketplace integration](https://columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector), which relies on a JIRA Marketplace App. This is the most secure option because it runs entirely in Atlassian's ecosystem, but it requires a cloud instance.
+
 ## Requirements
 
 - A "Professional"- or "Enterprise"-plan.
