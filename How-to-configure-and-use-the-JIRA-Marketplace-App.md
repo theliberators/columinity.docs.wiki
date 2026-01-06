@@ -7,7 +7,7 @@ Columinity allows teams to collect flow metrics from Atlassian JIRA, specificall
 ## Two options for integrations
 
 - This Marketplace integration, which relies on a JIRA Marketplace App. This is the most secure option because it runs entirely in Atlassian's ecosystem, but it requires a cloud instance.
-- The [API Integration](https://columinity.com/wiki/How-to-configure-and-use-the-JIRA-Pull-Connector), which connects directly to JIRA's API. We need an API token to access your instance's API. This integration can work with self-hosted instances, provided their API is accessible.
+- The [API Integration](https://columinity.com/wiki/How-to-configure-and-use-the-JIRA-API-Connector), which connects directly to JIRA's API. We need an API token to access your instance's API. This integration can work with self-hosted instances, provided their API is accessible.
 
 ## Requirements
 
@@ -77,6 +77,6 @@ The score is sampled from 28-day leading averages of process metrics. Consult [t
 - This integration runs on JIRAs ecosystem. No credentials or security tokens are needed. The app only posts metadata from work issues (ID, start- and end date) to Columinity. This meta data is only used to calculate process metrics and is then discarded.
 
 ## Related resources
-- [How to receive flow metrics from JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to receive flow metrics from JIRA API Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-API-Connector)
 - [How to receive feedback from users with Star Ratings](https://www.columinity.com/wiki/How-to-configure-and-use-star-ratings)
 - [How we calculate flow metrics](https://github.com/theliberators/columinity.docs/wiki/How-we-calculate-flow-metrics)
