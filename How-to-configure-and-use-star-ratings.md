@@ -68,5 +68,6 @@ The score is sampled from 28-day leading median averages.
 - Users can't provide textual clarification. This is to prevent company-sensitive and privacy-sensitive data from being accidentally exposed.
 
 ## Related resources
-- [How to receive flow metrics from JIRA Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to receive flow metrics from JIRA Marketplace App](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Connector)
+- [How to receive flow metrics from JIRA API Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-JIRA-Pull-Connector)
 - [How to receive flow metrics from Azure DevOps Connector](https://www.columinity.com/wiki/How-to-configure-and-use-the-Azure-DevOps-Connector)
