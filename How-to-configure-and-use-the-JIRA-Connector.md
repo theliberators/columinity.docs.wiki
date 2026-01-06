@@ -27,7 +27,7 @@ Configuring the integration with JIRA requires three steps:
 2. Click "My account".
 3. Click "Integrations".
 4. Click "New".
-5. For "Platform", choose "JIRA".
+5. For "Platform", choose "JIRA (Marketplace App)".
 6. For "Enabled", choose "Enabled", unless you wish to create an inactive integration first.
 7. Click "Save" to create the integration
 8. Once the integration is created, copy the "Webhook Key" that is shown. You will need this to configure the Columinity app in JIRA.
