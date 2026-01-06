@@ -12,7 +12,7 @@ Columinity allows teams to collect flow metrics from Atlassian JIRA, specificall
 ## Requirements
 
 - A "Professional"- or "Enterprise"-plan.
-- A cloud-based instance of JIRA, with the ability to install apps from JIRA's marketplace
+- An instance of JIRA of which the API is accessible with a valid API token
 - A user account in Columinity with administrative permissions in at least 1 Teams Dashboard.
 
 ## How to configure
