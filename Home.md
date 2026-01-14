@@ -7,14 +7,14 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 # Step-by-step guides
 
 For teams:
-- [Setting up a new survey for a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team)
+- [Setting up a new scan for a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team)
 - [Analyzing results with your team](https://columinity.com/wiki/Analyzing-the-results-with-your-team)
-- [Setting up a survey for your team (repeat scan)](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Setting up a scan for your team (repeat scan)](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
 - [Subscribing to Columinity and managing your subscription](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
 - [Enabling stronger anonymity protections](https://columinity.com/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
 
 For the Teams Dashboard ("Professional"-plan):
-- [Managing teams and snapshots with the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)
+- [Managing teams and scans with the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)
 - [Analyzing teams with the Teams Dashboard](https://columinity.com/wiki/Analyzing-many-teams-in-the-teams-dashboard)
 - [Managing users in the Teams Dashboard](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard)
 - [Invite participants for snapshots](https://columinity.com/wiki/Import-participants-for-snapshots)
