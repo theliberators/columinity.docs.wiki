@@ -85,15 +85,15 @@ Teams often try Columinity on our "Free"-plan before a subscription is acquired.
 
 ℹ️ **Tip**: _You can safely delete teams from a Teams Dashboard (click "Remove" for a team). This does not throw away any of their data but only unlinks them from your Teams Dashboard. Paid features will also be disabled. This way, teams can be reverted to the "Free" plan_.
 
-## 7. Starting a snapshot for a team
+## 7. Starting a scan for a team
 
-Once you've created the new team, you can start the first survey snapshot to establish a baseline.
+Once you've created the new team, you can start the first team scan to establish a baseline.
 
 ℹ️ **Tip**: _Create buy-in with the team before you start with Columinity. People are often understandably wary of surveys, so getting them on board first improves the chances of success considerably. Review [how we protect anonymity and privacy](https://columinity.com/wiki/Privacy-&-anonymity-protections) if your teams have questions about this._
 
 1. Click "Teams" in the sidebar to see the teams.
-2. Locate the team for which you want to start a snapshot.
-3. Click "Take new survey".
+2. Locate the team for which you want to start a scan.
+3. Click "New team scan".
 4. Choose a predefined questionnaire. The "Focus" questionnaires are short and focused on specific areas. Choose "Let me choose" to select topics yourself. If you don't know or this is your first survey, we recommend "Full diagnostic" or "Baseline" to set a good baseline measure against which to compare.
 5. Click "Advanced view" to customize the selected topics further. Some topics are only asked of team members, stakeholders, or supporters.
 6. Based on your selection, Columinity estimates the time it will take team members, stakeholders, and supporters to complete their surveys. The accuracy is also calculated and depends on the number of questions (fewer is less accurate).
@@ -103,27 +103,27 @@ Once you've created the new team, you can start the first survey snapshot to est
 
 ℹ️ **Tip**: _When selecting topics, we recommend balancing completeness and accuracy on the one hand with survey duration on the other end. While more questions make the survey more accurate and comprehensive, it can also tire participants. If the survey is too long, consider splitting it into separate scans. You can always measure some topics now and the others next month. Columinity will intelligently combine them in the reporting._
 
-![image](https://github.com/user-attachments/assets/9ef7d40c-0e4e-412c-b6ab-2c552604c663)
+![teamscan](https://github.com/user-attachments/assets/80371583-c39a-42e0-8af0-67e3f0f5a968)
 
-### Encouraging teams to self-manage additional snapshots
+### Encouraging teams to self-manage additional scans
 
-Columinity is designed to let teams self-manage their snapshots. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants, and set a reminder for the snapshot after that:
+Columinity is designed to let teams self-manage their scans. They can do so whenever they want and don't need access to the Teams Dashboard. The only thing they need is a link to a recent Team Report. In the Team Report, they can click "Repeat" at any time to start the wizard to set up a new survey, invite participants, and set a reminder for the scans after that:
 
 ![image](https://github.com/user-attachments/assets/e1632e63-d60e-474f-8282-3a9313f79d34)
 
-## 8. Managing the snapshot and inviting participants
-Once the snapshot is created, you are redirected to the snapshot management page. You can also reach it by locating the team under "Teams", locate the new snapshot underneath it and clicking "![image](https://github.com/user-attachments/assets/11912aa2-e345-4549-89c5-6bf363a92922)" followed by "Edit". Here, you have several options:
+## 8. Managing the team scans and inviting participants
+Once the team scan is created, you are redirected to the scan management page. You can also reach it by locating the team under "Teams", locate the new team scan underneath it and clicking "![image](https://github.com/user-attachments/assets/11912aa2-e345-4549-89c5-6bf363a92922)" followed by "Edit". Here, you have several options:
 
 1. There are two complementary ways to invite team members, stakeholders, and supporters to fill in surveys for your team:
    - The most straightforward approach is to let Columinity send invites by email to team members, stakeholders, and supporters. Columinity will track who has participated, so you can send reminders to those who haven't. To do so, enter their email address and role in the header, click "Add, " or use "Import" to upload a CSV with invitees. To learn how importing works, consult [this short guide](https://columinity.com/wiki/Import-participants-for-snapshots).
    - You can also use the "sharing links" we provide once the survey is created and make them available on your team's Discord, Slack, or workspace. These links are advantageous because you don't need to provide members' email addresses, but Columinity won't be able to track participation. You can also mix both approaches by inviting some directly (like your team members) and sharing a link with your stakeholders.
-2. Click "Edit" to edit the snapshot properties you entered in the previous steps. However, you can only change the questionnaire type and selected topics if no one has participated.
-3. You can close the snapshot by clicking "Close". This effectively prevents more participants from joining and is helpful in "freezing" the results.
-4. Click "Remove" to delete the snapshot and all associated data (this action cannot be reversed).
+2. Click "Edit" to edit the scan you created. However, you can only change the questionnaire type and selected topics if no one has participated.
+3. You can close the scan by clicking "Close". This effectively prevents more participants from joining and is helpful in "freezing" the results.
+4. Click "Remove" to delete the scan and all associated data (this action cannot be reversed).
  
 ![image](https://github.com/user-attachments/assets/15aacea4-dca2-45c6-ab16-d40fa493a008)
 
-Once participants start joining the snapshot, the page updates to reflect this:
+Once participants start joining the scan, the page updates to reflect this:
 
 ![image](https://github.com/user-attachments/assets/c97b7b16-d306-4296-a006-17d9ff04daa1)
 
@@ -142,7 +142,7 @@ Each row in the table shows a participant:
 You can remove or archive teams that are no longer relevant to your Teams Dashboard. To do so, locate the team, click the three dots, and choose between "Remove" or "Archive":
 
 - **Removal**: This unlinks the team from this Teams Dashboard and reverts it to the free plan. This removes the team from your license and creates space for a new team. No data about this team is lost with this operation, and the team can always be readded to the Teams Dashboard (see "Adding existing teams" earlier in this guide). These teams can continue to use Columinity, but their data is no longer accessible to you, and any paid features will be disabled.
-- **Archive**: Archive a team to retain its data in your Teams Dashboard but remove it from your license. Archival makes the team and its snapshots entirely read-only, meaning no new snapshots can be added, and existing snapshots can't be modified. This process is one-way and cannot be reversed. Archival is useful when the team has disbanded or stopped, and you don't want to lose the data for benchmarking purposes. Archived teams are hidden from the default view of teams. Toggle the view mode above the team list to see archived teams.
+- **Archive**: Archive a team to retain its data in your Teams Dashboard but remove it from your license. Archival makes the team and its scans entirely read-only, meaning no new scans can be added, and existing scans can't be modified. This process is one-way and cannot be reversed. Archival is useful when the team has disbanded or stopped, and you don't want to lose the data for benchmarking purposes. Archived teams are hidden from the default view of teams. Toggle the view mode above the team list to see archived teams.
 
 ℹ️ **Tip**: _Removal or archival of a team does not automatically reduce your subscription volume. If you wish to change your volume, do so after you remove or archive a team_.
 
