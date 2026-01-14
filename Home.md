@@ -9,7 +9,7 @@ Welcome to the Columinity Wiki. [Columinity](https://columinity.com) is a pionee
 For teams:
 - [Setting up a new scan for a new team](https://columinity.com/wiki/Setting-up-a-scan-for-a-new-team)
 - [Analyzing results with your team](https://columinity.com/wiki/Analyzing-the-results-with-your-team)
-- [Setting up a scan for your team (repeat scan)](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Setting up a repeat scan for your team](https://columinity.com/wiki/Setting-up-a-repeat-scan-for-an-existing-team)
 - [Subscribing to Columinity and managing your subscription](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
 - [Enabling stronger anonymity protections](https://columinity.com/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
 
