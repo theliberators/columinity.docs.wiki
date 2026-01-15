@@ -27,7 +27,7 @@ This export contains the information we show under "Teams" in the Teams Dashboar
 | Snapshot Date | 5 | Date when the snapshot was taken |
 | Factor | 6 | Name of the factor being measured |
 | Factor Type | 7 | Type of the factor (e.g., Core Factor, Lower-Order Factor) |
-| Normalized Average Score | 8 | Average score for the factor, normalized to a scale from 1-100 (Confidence intervals returned further separately further down |
+| Normalized Average Score | 8 | Average score for the factor, normalized to a scale from 1-100 (Confidence intervals returned further separately further down) |
 | Delta (Previous Snapshot) | 9 | Change in score compared to the team's previous snapshot |
 | Participants | 10 | Number of participants in the snapshot |
 | Participant Rate (%) | 11 | Participation rate, if applicable |
