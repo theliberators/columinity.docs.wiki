@@ -57,5 +57,5 @@
 # Miscellaneous
 
 - [API Endpoint Documentation](https://externalapi.columinity.com/docs/)
-- [Definitions for exports (.csv)](wiki/Export-File-Definitions)
+- [Definitions for exports (.csv)](https://columinity.com/wiki/Export-File-Definitions)
 <br>
