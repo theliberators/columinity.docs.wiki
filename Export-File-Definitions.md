@@ -27,7 +27,7 @@ This export contains the information we show under "Teams" in the Teams Dashboar
 | Snapshot Date | 5 | Date when the snapshot was taken |
 | Factor | 6 | Name of the factor being measured |
 | Factor Type | 7 | Type of the factor (e.g., Core Factor, Lower-Order Factor) |
-| Normalized Average Score | 8 | Average score for the factor, normalized to a scale from 1-100 |
+| Normalized Average Score | 8 | Average score for the factor, normalized to a scale from 1-100 (Confidence intervals returned further separately further down |
 | Delta (Previous Snapshot) | 9 | Change in score compared to the team's previous snapshot |
 | Participants | 10 | Number of participants in the snapshot |
 | Participant Rate (%) | 11 | Participation rate, if applicable |
@@ -42,6 +42,8 @@ This export contains the information we show under "Teams" in the Teams Dashboar
 | Metadata 2 Value | 20 | If set, value for the second metadata item |
 | Metadata 3 Key | 21 | If set, key for the third metadata item |
 | Metadata 3 Value | 22 | If set, value for the third metadata item |
+| Normalized Average Score (Lower Confidence) | 8 | 15% CI of the normalized average score |
+| Normalized Average Score (Upper Confidence) | 8 | 85% CI of the normalized average score |
 
 Notes on this export:
 - The metadata properties can be set manually when changing or adding a team or through the API. Columinity does not use these metadata properties, except that it returns them in exports and through the API. They help store some team-related properties useful for your integration (e.g., an internal team ID).
