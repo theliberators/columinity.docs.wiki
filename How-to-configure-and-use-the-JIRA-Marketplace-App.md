@@ -44,7 +44,7 @@ Once the app is installed, proceed with the following steps:
 1. Log in to JIRA.
 2. In the sidebar, click "Apps".
 3. Click the bullets and choose "Manage apps".
-4. Click the Columinity app in the sidebar.
+4. Click the Columinity app in the sidebar, OR click "Configure" next to the Columinity app (under the "...").
 5. Enter the Webhook Key provided by Columinity for your integration with JIRA.
 6. Click "Save".
 
