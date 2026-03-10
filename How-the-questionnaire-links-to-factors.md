@@ -90,7 +90,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Stakeholder Concern   | Stakeholder Collaboration        | SC1                              | Members of this team frequently meet with users or customers of what this team creates. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC2                              | People from this team often invite or visit people that use what this team works on. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC3                              | People in this team closely collaborate with users, customers and other stakeholders. |
-| Stakeholder Concern   | Stakeholder Collaboration        | SC4                              | This team frequently runs experiments or workshops to discover how people (want to) use the product. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC5                              | This team frequently runs experiments or workshops to discover what stakeholders need. |
 | Management Support    | Management Support               | MS1                              | People in a management position generally understand why this team uses an Agile approach (i.e. Scrum, XP, LeSS). |
 | Management Support    | Management Support               | MS2                              | People in a management position help this team work with Agile (i.e. Scrum, XP, LeSS). |
