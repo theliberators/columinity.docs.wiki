@@ -91,14 +91,11 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Stakeholder Concern   | Stakeholder Collaboration        | SC2                              | People from this team often invite or visit people that use what this team works on. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC3                              | People in this team closely collaborate with users, customers and other stakeholders. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC5                              | This team frequently runs experiments or workshops to discover what stakeholders need. |
-| Management Support    | Management Support               | MS1                              | People in a management position generally understand why this team uses an Agile approach (i.e. Scrum, XP, LeSS). |
-| Management Support    | Management Support               | MS2                              | People in a management position help this team work with Agile (i.e. Scrum, XP, LeSS). |
-| Management Support    | Support for Stakeholder Concern  | SUPSC1                           | People in a management position actively support this team to work (more) closely with stakeholders. |
-| Management Support    | Support for Stakeholder Concern  | SUPSC2                           | People in a management position help this team to understand why our work is important. |
+| Management Support    | Support for Agility  | SUPSC1                           | People in a management position actively support this team to work (more) closely with stakeholders. |
+| Management Support    | Support for Agility  | SUPSC2                           | People in a management position help this team to understand why our work is important. |
+| Management Support    | Support for Agility       | SUPRES1                          | People in a management position do what they can to help this team to release more frequently. |
+| Management Support    | Support for Agility       | SUPRES2                          | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
 | Management Support    | Support for Team Autonomy        | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
-| Management Support    | Support for Team Autonomy        | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
-| Management Support    | Support for Responsiveness       | SUPRES1                          | People in a management position do what they can to help this team to release more frequently. |
-| Management Support    | Support for Responsiveness       | SUPRES2                          | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
 | Management Support    | Support for Continuous Improvement | SUPCI1                        | People in a management position encourage this team to improve our processes, technologies and work methods. |
 | Management Support    | Support for Continuous Improvement | SUPCI2                        | People in a management position create an environment for this team to learn, experiment and improve. |
 | Outcomes              | Scrum Experience                 | Experience   | I consider this team to be very experienced with the work method they use (i.e. Scrum, Agile, Kanban). |
@@ -136,17 +133,12 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Core Factor        | Sub Factor                          | Question Name | Question Label                                                                 |
 |--------------------|--------------------------------------|---------------|--------------------------------------------------------------------------------|
 | Management Support | Supporting Leadership                | SUPL1         | It is important for me to create a sense of community among employees.         |
-| Management Support | Supporting Leadership                | SUPL2         | I spend time to form quality relationships with this team.                     |
 | Management Support | Supporting Leadership                | SUPL3         | I frequently interact with this team to learn where they need my support.      |
-| Management Support | Benefits Of Agile                    | BENF1         | Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies. |
-| Management Support | Benefits Of Agile                    | BENF2         | Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies. |
-| Management Support | Benefits Of Agile                    | BENF3         | Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product. |
-| Management Support | Support for Stakeholder Concern      | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
-| Management Support | Support for Stakeholder Concern      | SUPSC2L       | I make sure that this team knows why their work is important.                  |
+| Management Support | Support for Agility      | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
+| Management Support | Support for Agility            | SUPSC2L       | I make sure that this team knows why their work is important.                  |
+| Management Support | Support for Agility            | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
+| Management Support | Support for Agility            | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
 | Management Support | Support for Team Autonomy            | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
-| Management Support | Support for Team Autonomy            | SUPTA2L       | I actively support this team to manage how they do their work.                 |
-| Management Support | Support for Responsiveness           | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
-| Management Support | Support for Responsiveness           | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
 | Management Support | Support for Continuous Improvement   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
 | Management Support | Support for Continuous Improvement   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
 | You                |                                      | SupporterRole | What role best describes your supporting role towards this team?              |
