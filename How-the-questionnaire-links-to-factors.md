@@ -298,7 +298,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Core Factor       | Sub Factor                 | Question Name | Question Label                                                                  |
 |-------------------|----------------------------|---------------|----------------------------------------------------------------------------------|
 | Support structures| Supporting Leadership      | SUPL1         | It is important for me to create a sense of community among employees.          |
-| Support structures| Supporting Leadership      | SUPL2         | I spend time to form quality relationships with this team.                      |
 | Support structures| Supporting Leadership      | SUPL3         | I frequently interact with this team to learn where they need my support.       |
 | Support structures| Support for Team Autonomy  | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
 | Support structures| Support for Team Autonomy  | SUPTA2L       | I actively support this team to manage how they do their work.                  |
@@ -456,7 +455,6 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Leadership   | Support for stakeholder collaboration | SUPSC1L  | I actively support this team to work (more) closely with stakeholders.    |
 | Leadership   | Support for stakeholder collaboration | SUPSC2L  | I make sure that this team knows why their work is important.             |
 | Leadership   | Supporting leadership              | SUPL1     | It is important for me to create a sense of community among employees.    |
-| Leadership   | Supporting leadership              | SUPL2     | I spend time to form quality relationships with this team.                |
 | Leadership   | Supporting leadership              | SUPL3     | I frequently interact with this team to learn where they need my support. |
 | You          |                                   | SupporterRole  | What role best describes your supporting role towards this team?          |
 | You          |                                   | SpanOfControl  | How many teams are you supporting?                                        |
