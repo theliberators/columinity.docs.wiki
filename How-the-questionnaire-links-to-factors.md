@@ -95,7 +95,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Management Support    | Support for Agility  | SUPSC2                           | People in a management position help this team to understand why our work is important. |
 | Management Support    | Support for Agility       | SUPRES1                          | People in a management position do what they can to help this team to release more frequently. |
 | Management Support    | Support for Agility       | SUPRES2                          | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
-| Management Support    | Support for Team Autonomy        | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
+| Management Support    | Support for Continuous Improvement        | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
 | Management Support    | Support for Continuous Improvement | SUPCI1                        | People in a management position encourage this team to improve our processes, technologies and work methods. |
 | Management Support    | Support for Continuous Improvement | SUPCI2                        | People in a management position create an environment for this team to learn, experiment and improve. |
 | Outcomes              | Scrum Experience                 | Experience   | I consider this team to be very experienced with the work method they use (i.e. Scrum, Agile, Kanban). |
@@ -138,7 +138,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Management Support | Support for Agility            | SUPSC2L       | I make sure that this team knows why their work is important.                  |
 | Management Support | Support for Agility            | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
 | Management Support | Support for Agility            | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
-| Management Support | Support for Team Autonomy            | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
+| Management Support | Support for Continuous Improvement   | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
 | Management Support | Support for Continuous Improvement   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
 | Management Support | Support for Continuous Improvement   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
 | You                |                                      | SupporterRole | What role best describes your supporting role towards this team?              |
@@ -182,11 +182,8 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 - Scale for "Experienced Management Support": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Benefits of Agile": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Stakeholder Concern": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Agility": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Support for Continuous Improvement": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Responsiveness": Verwijs (2024). Not yet published in a peer-reviewed study.
 
 #### Team Effectiveness
 
