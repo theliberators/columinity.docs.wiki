@@ -34,7 +34,7 @@ To start enduring change initiatives with Columinity:
 # About our models
 
 - [Agile Team Effectiveness](https://columinity.com/wiki/How-to-understand-the-Team-Effectiveness-model)
-- [Teaming Success](https://columinity.com/wiki/How-to-understand-the-Teaming-Sucess-model)
+- [Teaming Success](https://columinity.com/wiki/How-to-understand-the-Teaming-Success-model)
 - [Agile Mindset](https://columinity.com/wiki/How-to-understand-the-Agile-mindset-model)
 - [How to choose between models](https://columinity.com/wiki/How-to-choose-between-models)
 
