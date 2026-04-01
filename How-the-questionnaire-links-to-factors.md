@@ -15,7 +15,7 @@ It might be tempting to lift a few questions from this survey and use them in yo
 ## Models
 
 - [Agile Team Effectiveness Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#https://columinity.com/wiki/How-the-questionnaire-links-to-factors#team-member-questionnaire-1)
-- [Teamwork Quality Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#teamwork-quality-model)
+- [Teaming Success Model](https://columinity.com/wiki/How-the-questionnaire-links-to-factors#teaming-success-model)
 - [Agile Mindset](https://github.com/theliberators/columinity.docs/wiki/How-the-questionnaire-links-to-factors#agile-mindset-model-beta)
 
 ## Agile Team Effectiveness Model
@@ -210,70 +210,63 @@ Learn more about this model and how to understand it [here](https://columinity.c
 - Scale for "Stakeholder Satisfaction": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholders: Team Value": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
 
-## Teamwork Quality Model
-Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Teamwork-quality-model).
+## Teaming Success Model
+Learn more about this model and how to understand it [here](https://columinity.com/wiki/How-to-understand-the-Teaming-Success-model).
 
 ### Team Member Questionnaire
 
 | Core Factor       | Sub Factor                         | Question Name                   | Question Label                                                                 |
 |------------------|-------------------------------------|----------------------------------|--------------------------------------------------------------------------------|
-| Your team         |                                     | Colocation                       | Are the members of this team generally in the same room?                       |
-| Your team         |                                     | Location                         | Where is this team based?                                                     |
-| Your team         |                                     | Team Size Finegrained            | How many members are in this team?                                            |
-| Your team         |                                     | Team Focus                       | In a typical week, how many teams do you perform work for (i.e. you join their meetings or perform tasks for them)? |
-| Your team         |                                     | Team Longevity                   | How long have the members of this team worked together as a team?             |
-| Your team         |                                     | Team Stability                   | In a normal situation, how often do new members join, or existing members leave, your current team? |
-| Your team         |                                     | Team Work Type                   | What kind of work best describes what your team does most of the time?        |
-| Your team         |                                     | Team Change                      | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
-| Your team         |                                     | Metateam Size                    | How large is the metateam from which teams are drawn in your organization?    |
-| Your organization |                                     | Organisation Sector              | Which sector is this organisation mostly active in?                           |
-| Your organization |                                     | Organisation Size                | What is the size of this organisation?                                        |
-| Your organization |                                     | Organizational Change            | In the past 2 months, what changes in your organisation have impacted your team's ability to work together effectively? |
-| Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING1                | Teams in our organization generally remain together for a year or more.       |
-| Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING2                | In our organizaton, teams change frequently.                                  |
-| Support structures| Dynamic Reteaming                  | DYNAMICRETEAMING4                | The members of a team mostly remain with that team for a long time.           |
-| Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY1         | Team members have a say over who is part of a (new) team.                     |
-| Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY2         | When a new team is formed, the preferences of potential members are considered. |
-| Support structures| Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY3         | Members are involved in the decision over who is in a team.                   |
-| Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT1         | This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements). |
-| Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT2         | Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration). |
-| Support structures| Dynamic Reteaming Support          | DYNAMICRETEAMINGSUPPORT4         | This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools). |
-| Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL1         | The members of this team have the skills needed to overcome the issues they face in their work. |
-| Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL2         | Everyone on this team has enough training and/or experience for the work they do. |
-| Support structures| Cross-Functionality / Skill        | CROSSFUNCTIONALITYSKILL4         | This team has all the skills it needs to achieve its goals.                   |
-| Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING1       | The members of this team have a clear understanding of each other's skills and expertise. |
-| Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING2       | Within this team, members know how to effectively combine their skills to achieve team goals. |
-| Support structures| Cross-Functionality / Pooling      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
-| Support structures| Support for Team Autonomy          | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
-| Support structures| Support for Team Autonomy          | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
-| Teamwork| Task Interdependance               | TASKINTERDEPENDENCE2             | The work done by members of this team depends on the progress of other members. |
-| Teamwork| Task Interdependance               | TASKINTERDEPENDENCE3             | Other members of my team depend on the work I do to perform their tasks.      |
-| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
-| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
-| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
-| Teamwork | Psychological Safety               | PSYCHOLOGICALSAFETY9             | Members of this team make an effort to listen to each others' views.          |
-| Teamwork | Team Conflict                      | RC1                              | The members of this team often experience moments of friction with each other. |
-| Teamwork | Team Conflict                      | RC2                              | Different personalities in this team often clash or disagree with each other. |
-| Teamwork | Team Conflict                      | RC3                              | There are often moments of tension between members of this team.              |
-| Teamwork          | Work Focus                         | WORKDISRUPTIONS1                 | I am frequently interrupted in my work for this team by other issues.         |
-| Teamwork          | Work Focus                         | WORKDISRUPTIONS4                 | I struggle to concentrate on tasks for this team due to disruptions (questions, meetings, emails, etc). |
-| Teamwork          | Work Focus                         | WORKDISRUPTIONS5                 | Getting distracted from the work I do for this team is a common occurrence.   |
-| Teamwork          | Work Focus                         | WORKFOCUS1                       | I am able to focus on high-priority tasks.                                    |
-| Teamwork          | Work Focus                         | WORKFOCUS2                       | On most workdays, I can maintain focus on my tasks.                           |
-| Teamwork          | Work Focus                         | WORKFOCUS5                       | On most workdays, I am able to sustain attention on my tasks without difficulty. |
-| Teamwork          | Task Cohesion                      | TASKCOHESION1                    | Our team is united in trying to reach its performance goals.                  |
-| Teamwork          | Task Cohesion                      | TASKCOHESION2                    | I’m happy with my team’s level of commitment to the task.                     |
-| Teamwork          | Task Cohesion                      | TASKCOHESION3                    | Our team members have similar ambitions for the performance of our team.      |
-| Teamwork          | Team Goal Commitment               | TEAMGOALCOMMITMENT1              | I am committed to pursuing the team’s goal.                                   |
-| Teamwork          | Team Goal Commitment               | TEAMGOALCOMMITMENT2              | I think it is important to reach the team’s goal.                             |
-| Teamwork          | Team Goal Commitment               | TEAMGOALCOMMITMENT3              | I really care about achieving the team’s goal.                                |
-| Teamwork          | Social Identification              | SOCIALIDENTIFICATION1            | I feel committed to my team.                                                  |
-| Teamwork          | Social Identification              | SOCIALIDENTIFICATION2            | I am glad to be on this team.                                                 |
-| Teamwork          | Social Identification              | SOCIALIDENTIFICATION3            | I identify with this team.                                                    |
-| Teamwork          | Social Cohesion                    | SOCIALCOHESION1                  | Our team celebrates personal milestones (e.g. birthdays, child birth, weddings, etc). |
-| Teamwork          | Social Cohesion                    | SOCIALCOHESION2                  | This team often engages in social activities (e.g. teambuilding, social outings, games). |
-| Teamwork          | Social Cohesion                    | SOCIALCOHESION3                  | Our team celebrates individual and collective achievements together.          |
-| Teamwork          | Social Cohesion                    | SOCIALCOHESION4                  | Team members frequently undertake social activities together (e.g. getting coffee, lunch, friday drinks). |
+| Your team         |                                    | Colocation                       | Are the members of this team generally in the same room?                       |
+| Your team         |                                    | Location                         | Where is this team based?                                                     |
+| Your team         |                                    | Team Size Finegrained            | How many members are in this team?                                            |
+| Your team         |                                    | Team Focus                       | In a typical week, how many teams do you perform work for (i.e. you join their meetings or perform tasks for them)? |
+| Your team         |                                    | Team Longevity                   | How long have the members of this team worked together as a team?             |
+| Your team         |                                    | Team Stability                   | In a normal situation, how often do new members join, or existing members leave, your current team? |
+| Your team         |                                    | Team Work Type                   | What kind of work best describes what your team does most of the time?        |
+| Your team         |                                    | Team Change                      | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
+| Your team         |                                    | Metateam Size                    | How large is the metateam from which teams are drawn in your organization?    |
+| Your organization |                                    | Organisation Sector              | Which sector is this organisation mostly active in?                           |
+| Your organization |                                    | Organisation Size                | What is the size of this organisation?                                        |
+| Your organization |                                    | Organizational Change            | In the past 2 months, what changes in your organisation have impacted your team's ability to work together effectively? |
+| Teaming Support   | Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY1         | Team members have a say over who is part of a (new) team.                     |
+| Teaming Support   | Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY2         | When a new team is formed, the preferences of potential members are considered. |
+| Teaming Support   | Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY3         | Members are involved in the decision over who is in a team.                   |
+| Teaming Support   | Reteaming Support                  | DYNAMICRETEAMINGSUPPORT1         | This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements). |
+| Teaming Support   | Reteaming Support                  | DYNAMICRETEAMINGSUPPORT2         | Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration). |
+| Teaming Support   | Reteaming Support                  | DYNAMICRETEAMINGSUPPORT4         | This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools). |
+| Teaming Support   | Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY1         | Team members have a say over who is part of a (new) team.                     |
+| Teaming Support   | Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY2         | When a new team is formed, the preferences of potential members are considered. |
+| Teaming Support   | Team Composition Autonomy          | TEAMCOMPOSITIONAUTONOMY3         | Members are involved in the decision over who is in a team.                   |
+| Crossfunctionality| Required Skills                    | CROSSFUNCTIONALITYSKILL1         | The members of this team have the skills needed to overcome the issues they face in their work. |
+| Crossfunctionality| Required Skills                    | CROSSFUNCTIONALITYSKILL2         | Everyone on this team has enough training and/or experience for the work they do. |
+| Crossfunctionality| Required Skills                    | CROSSFUNCTIONALITYSKILL4         | This team has all the skills it needs to achieve its goals.                   |
+| Crossfunctionality| Skill Pooling                      | CROSSFUNCTIONALITYPOOLING1       | The members of this team have a clear understanding of each other's skills and expertise. |
+| Crossfunctionality| Skill Pooling                      | CROSSFUNCTIONALITYPOOLING2       | Within this team, members know how to effectively combine their skills to achieve team goals. |
+| Crossfunctionality| Skill Pooling                      | CROSSFUNCTIONALITYPOOLING3       | There is a high level of coordination and integration of skills within the team. |
+| Teaming           | Psychological Safety               | PSYCHOLOGICALSAFETY4             | In this team, it is easy for members to bring up concerns.                    |
+| Teaming           | Psychological Safety               | PSYCHOLOGICALSAFETY6             | Members of this team are understanding when someone makes a mistake.          |
+| Teaming           | Psychological Safety               | PSYCHOLOGICALSAFETY8             | In this team, it is easy to give open and honest feedback to each other.      |
+| Teaming           | Psychological Safety               | PSYCHOLOGICALSAFETY9             | Members of this team make an effort to listen to each others' views.          |
+| Teaming           | Team Conflict                      | RC1                              | The members of this team often experience moments of friction with each other. |
+| Teaming           | Team Conflict                      | RC2                              | Different personalities in this team often clash or disagree with each other. |
+| Teaming           | Team Conflict                      | RC3                              | There are often moments of tension between members of this team.              |
+| Focus Climate     | Work Focus                         | WORKFOCUS1                       | I am able to focus on high-priority tasks.                                    |
+| Focus Climate     | Work Focus                         | WORKFOCUS2                       | On most workdays, I can maintain focus on my tasks.                           |
+| Focus Climate     | Work Focus                         | WORKFOCUS5                       | On most workdays, I am able to sustain attention on my tasks without difficulty. |
+| Teaming           | Task Cohesion                      | TASKCOHESION1                    | Our team is united in trying to reach its performance goals.                  |
+| Teaming           | Task Cohesion                      | TASKCOHESION2                    | I’m happy with my team’s level of commitment to the task.                     |
+| Teaming           | Task Cohesion                      | TASKCOHESION3                    | Our team members have similar ambitions for the performance of our team.      |
+| Teaming           | Team Goal Commitment               | TEAMGOALCOMMITMENT1              | I am committed to pursuing the team’s goal.                                   |
+| Teaming           | Team Goal Commitment               | TEAMGOALCOMMITMENT2              | I think it is important to reach the team’s goal.                             |
+| Teaming           | Team Goal Commitment               | TEAMGOALCOMMITMENT3              | I really care about achieving the team’s goal.                                |
+| Teaming           | Social Identification              | SOCIALIDENTIFICATION1            | I feel committed to my team.                                                  |
+| Teaming           | Social Identification              | SOCIALIDENTIFICATION2            | I am glad to be on this team.                                                 |
+| Teaming           | Social Identification              | SOCIALIDENTIFICATION3            | I identify with this team.                                                    |
+| Teaming           | Social Cohesion                    | SOCIALCOHESION1                  | Our team celebrates personal milestones (e.g. birthdays, child birth, weddings, etc). |
+| Teaming           | Social Cohesion                    | SOCIALCOHESION2                  | This team often engages in social activities (e.g. teambuilding, social outings, games). |
+| Teaming           | Social Cohesion                    | SOCIALCOHESION3                  | Our team celebrates individual and collective achievements together.          |
+| Teaming           | Social Cohesion                    | SOCIALCOHESION4                  | Team members frequently undertake social activities together (e.g. getting coffee, lunch, friday drinks). |
 | Outcomes          | Team Performance                   | TEAMPERFORMANCE1                 | This team achieves its assigned performance goals.                            |
 | Outcomes          | Team Performance                   | TEAMPERFORMANCE2                 | This team produces quality work.                                              |
 | Outcomes          | Team Performance                   | TEAMPERFORMANCE3                 | This team is productive.                                                      |
@@ -283,16 +276,12 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Outcomes          | Stakeholder Satisfaction           | SH1                              | Stakeholders are generally happy with what this team delivers.                |
 | Outcomes          | Stakeholder Satisfaction           | SH2                              | Stakeholders are generally happy with how fast this team responds to their needs. |
 | Outcomes          | Stakeholder Satisfaction           | SH3                              | Our stakeholders compliment us with the value that we deliver to them.        |
-| You               |                                     | Seniority                        | How long is your experience in your current role (or one similar to it)?      |
-| You               |                                     | Age Group                        | What is your age? (why we ask this)                                           |
-| You               |                                     | Role                             | What role best describes what you do in this team? (why we ask this)          |
-| You               | Personal Values: Self-Direction     | SELFDIRECTION1                   | It is important for me to think up new ideas.                                 |
-| You               | Personal Values: Self-Direction     | SELFDIRECTION2                   | I like to do things in my own way.                                            |
-| You               | Personal Values: Self-Direction     | SELFDIRECTION3                   | It is very important for me to be able to make my own decisions about what I do. |
-| You               | Personal Values: Self-Direction     | SELFDIRECTION4                   | I want to minimize my dependencies on other people.                           |
-| You               | Personal Values: Achievement        | ACHIEVEMENT1                     | It's very important for me to be able to show my abilities.                      |
-| You               | Personal Values: Achievement        | ACHIEVEMENT2                     | I like it when people admire what I do.                                       |
-| You               | Personal Values: Achievement        | ACHIEVEMENT4                     | I hope people will recognize my achievements.                                 |
+| You               |                                    | Seniority                        | How long is your experience in your current role (or one similar to it)?      |
+| You               |                                    | Age Group                        | What is your age? (why we ask this)                                           |
+| You               |                                    | Role                             | What role best describes what you do in this team? (why we ask this)          |
+| Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING1                | Teams in our organization generally remain together for a year or more.       |
+| Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING2                | In our organizaton, teams change frequently.                                  |
+| Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING4                | The members of a team mostly remain with that team for a long time.           |
 
 ### Stakeholder Questionnaire
 
@@ -320,33 +309,44 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Support structures| Supporting Leadership      | SUPL1         | It is important for me to create a sense of community among employees.          |
 | Support structures| Supporting Leadership      | SUPL2         | I spend time to form quality relationships with this team.                      |
 | Support structures| Supporting Leadership      | SUPL3         | I frequently interact with this team to learn where they need my support.       |
-| Support structures| Support for Team Autonomy  | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
-| Support structures| Support for Team Autonomy  | SUPTA2L       | I actively support this team to manage how they do their work.                  |
+| Teaming Support   | Reteaming Support          | DYNAMICRETEAMINGSUPPORT1         | This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements). |
+| Teaming Support   | Reteaming Support          | DYNAMICRETEAMINGSUPPORT2         | Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration). |
+| Teaming Support   | Reteaming Support          | DYNAMICRETEAMINGSUPPORT4         | This organization provides support structures for teams to work more effectively (e.g. coaching, teamwork tools). |
+| Teaming Support   | Team Composition Autonomy  | TEAMCOMPOSITIONAUTONOMY1         | Team members have a say over who is part of a (new) team.                     |
+| Teaming Support   | Team Composition Autonomy  | TEAMCOMPOSITIONAUTONOMY2         | When a new team is formed, the preferences of potential members are considered. |
+| Teaming Support   | Team Composition Autonomy  | TEAMCOMPOSITIONAUTONOMY3         | Members are involved in the decision over who is in a team.                   |
+| Focus Climate     | Support for Focus          | SUPPORTFORFOCUS1                 | I actively protect this team from interruptions so they can focus on what matters most.|
+| Focus Climate     | Support for Focus          | SUPPORTFORFOCUS2                 | I help create the conditions for this team to focus on their work on most workdays.   |
+| Focus Climate     | Support for Focus          | SUPPORTFORFOCUS3                 | I minimise distractions for this team so they can sustain attention on their work. |
 | You               |                            | SupporterRole | What role best describes your supporting role towards this team?                |
 | You               |                            | SpanOfControl | How many teams are you supporting?                                              |
 
-
 ### Attribution
 
-#### Support Structures
-
-- Scale for "Team Composition Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Dynamic Reteaming Support": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Cross-Functionality Skill": Revalidated and adapted two items from "Team Composition"-scale by Edmondson (1999). We improved language and wording based on feedback and validation, and added more questions.
-- Scale for "Cross-Functionality Pooling": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
-
-#### Teamwork Quality
+####  Support
 
 - Scale for "Psychological Safety": Inspired by Schein (1992) and operationalization by Edmondson (1999). Extended and improved based on feedback from teams and our own validation. We included three adapted items of the "Continuous Learning Opportunities"-scale by Watkins & Marsick (2003) to assess convergent validity.
 - Scale for "Task Cohesion": Revalidated and adapted selection of items from "Task Cohesion"-scale by Carless & De Paola (2000), which is based on Widemeyer, Brawley, and Carron (1985). The Measurement of Cohesion in Work Teams. Small Group Research, 31(1), 71-88 doi:10.1177/104649640003100104
 - Scale for "Social Cohesion": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Team Goal Commitment": Revalidated and adapted selection of items from "Team Goal Commitment"-scale by Klein et. al. (2001). The assessment of goal commitment: A measurement model meta-analysis. Organizational behavior and human decision processes 85.1 (2001): 32-55.
 - Scale for "Social Identification": Revalidated and adapted selection of items from "Social Identification"-scale by Doosje, Ellemers & Spears (1995). Perceived intragroup variability as a function of group status and identification. Journal of Experimental Social Psychology, 31, 410-436.
-- Scale for "Task Interdependence": Revalidated and adapted selection of items from "Task Interdependence"-scale by Campion, Medsker & Higgs (1993). Relations Between Work Group Characteristics And Effectiveness: Implications For Designing Effective Work Groups. Personnel Psychology, 46(4), 823-847. doi:10.1111/j.1744-6570.1993.tb01571.x
-- Scale for "Work Focus": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Team Conflict": Revalidated and adapted to Agile teams from selection of items for "Task Conflict" and "Relational Conflict" by Jehn (1995). A multimethod examination of the benefits and detriments of intragroup conflict. Administrative science quarterly (1995): 256-282.
+
+#### Cross-Functionality
+
+- Scale for "Cross-Functionality Skill": Revalidated and adapted two items from "Team Composition"-scale by Edmondson (1999). We improved language and wording based on feedback and validation, and added more questions.
+- Scale for "Cross-Functionality Pooling": Verwijs (2024). Not yet published in a peer-reviewed study.
+
+#### Teaming Support
+
+- Scale for "Team Composition Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Reteaming Support": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
+
+#### Focus Climate
+
+- Scale for "Work Focus": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Focus": Verwijs (2026). Not yet published in a peer-reviewed study.
 
 #### Team Effectiveness
 

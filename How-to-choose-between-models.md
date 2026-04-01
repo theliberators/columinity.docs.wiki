@@ -4,7 +4,7 @@ However, each model has its focus:
 
 - The Agile Team Effectiveness model is ideal for Agile teams. It focuses on five core factors that shape effective Agile teams.
 - The Agile Mindset model focuses on the mindset of teams, how Agile it is, and to what extent the organization provides an environment in which such a mindset can grow
-- The Teamwork Quality model focuses on whether or not a team is actually a team, or just a group of individuals called a "team", and improving teamwork.
+- The Teaming Success model focuses on the ability of a group of individuals (i.e. a team) to collaborative effectively, as well as to what extent this is supported by the environment.
 
 All models are available to all teams. Licenses are not tied to specific models. Models overlap to some extent. For example, all models have "Team Effectiveness" as their outcome. Some factors also overlap. If you measure a factor as part of one model, its data will also be available as part of other models that use it.
 

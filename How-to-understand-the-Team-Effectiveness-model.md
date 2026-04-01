@@ -2,6 +2,10 @@ The model behind the Columinity offers guidance on what to improve. We developed
 
 ![image](https://user-images.githubusercontent.com/39433533/189829902-6cc42234-ad15-4302-a2f3-71201b7461e6.png)
 
+## Validation status
+
+**Stable**. The measurement model for this model has passed three iterations of validation to improve psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is excellent (N=1.978, CHI2=2757.805, DF=710, CFI=.959, TLI=.95, RMSEA=.038, SRMR=.035). 76% of variance in team effectiveness is explained by the factors in this model. This model is published in a peer-reviewed academic journal, [Verwijs & Russo, 2023](https://doi.org/10.1145/3571849). The model may still be improved incrementally, but is mostly stable.
+
 ## Effective teams
 
 We consider a team effective when it has satisfied stakeholders (customers, users, internal stakeholders, etc) and when team morale is high. This definition doesn't cover everything (like ROI), but it works across many different teams. It is also [common in team research](https://arxiv.org/pdf/1801.06475.pdf).

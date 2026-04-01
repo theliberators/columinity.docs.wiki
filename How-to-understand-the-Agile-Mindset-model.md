@@ -1,8 +1,10 @@
 How Agile is the mindset in your team(s), and how does it impact team effectiveness? This evidence-based model assesses the attitudes typical to an Agile mindset and investigates to what extent a foundation is present to foster such a mindset. This model is based on research by [Eilers, Peters & Leimester (2022)](http://dx.doi.org/10.1016/j.techfore.2022.121650). Eilers & Verwijs (2025) adapted the questionnaire to the team level.
 
-**IMPORTANT: This model is in the first stage of validation. Once sufficient teams have participated (~100), we will validate fit and improve where possible. Stage two validation involves a re-test with a larger sample (~500), and the final validation step is to publish it to an academic peer-reviewed journal.**
-
 ![image](https://github.com/user-attachments/assets/1c65b450-53e4-41e4-9bdf-d2d23cf69372)
+
+## Validation status
+
+**Beta**. The measurement model for this model has passed a first validation of psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is good (N=, CHI2=226.346, DF=144, CFI=.959, TLI=.946, RMSEA=.064, SRMR=.0606). 61% of variance in team effectiveness is explained by the factors in this model. A second and third validation are pending enough data. Since this model is still in beta, it may undergo significant changes as learn more.
 
 ## Effective teams
 
