@@ -4,7 +4,7 @@ In environments characterised by uncertainty and rapidly changing demands, stabl
 
 ## Validation status
 
-**Stable**. The measurement model for this model has passed three iterations of validation to improve psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is good (N=228, CHI2=1840.139, DF=649, CFI=.935, TLI=.921, RMSEA=.050, SRMR=.046). 81% of variance in team effectiveness is explained by the factors in this model. A publication is being prepared for peer-review in an academic journal (cycle time typically 2-3 years). The model may still be improved incrementally, but is mostly stable.
+**✅ Validated and stable**. The measurement model for this model has passed three iterations of validation to improve psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is good (N=228, CHI2=1840.139, DF=649, CFI=.935, TLI=.921, RMSEA=.050, SRMR=.046). 81% of variance in team effectiveness is explained by the factors in this model. A publication is being prepared for peer-review in an academic journal (cycle time typically 2-3 years). The model may still be improved incrementally, but is mostly stable.
 
 ## Effective teams
 

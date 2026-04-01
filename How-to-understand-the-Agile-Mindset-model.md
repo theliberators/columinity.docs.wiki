@@ -4,7 +4,7 @@ How Agile is the mindset in your team(s), and how does it impact team effectiven
 
 ## Validation status
 
-**Beta**. The measurement model for this model has passed a first validation of psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is good (N=, CHI2=226.346, DF=144, CFI=.959, TLI=.946, RMSEA=.064, SRMR=.0606). 61% of variance in team effectiveness is explained by the factors in this model. A second and third validation are pending enough data. Since this model is still in beta, it may undergo significant changes as learn more.
+**☑️ Validated, but beta**. The measurement model for this model has passed a first validation of psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is good (N=, CHI2=226.346, DF=144, CFI=.959, TLI=.946, RMSEA=.064, SRMR=.0606). 61% of variance in team effectiveness is explained by the factors in this model. A second and third validation are pending enough data. Since this model is still in beta, it may undergo significant changes as learn more.
 
 ## Effective teams
 

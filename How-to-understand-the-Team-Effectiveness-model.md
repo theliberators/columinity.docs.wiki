@@ -4,7 +4,7 @@ The model behind the Columinity offers guidance on what to improve. We developed
 
 ## Validation status
 
-**Stable**. The measurement model for this model has passed three iterations of validation to improve psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is excellent (N=1.978, CHI2=2757.805, DF=710, CFI=.959, TLI=.95, RMSEA=.038, SRMR=.035). 76% of variance in team effectiveness is explained by the factors in this model. This model is published in a peer-reviewed academic journal, [Verwijs & Russo, 2023](https://doi.org/10.1145/3571849). The model may still be improved incrementally, but is mostly stable.
+**✅ Validated and stable**. The measurement model for this model has passed three iterations of validation to improve psychometric scales, discriminant and convergent validity and explained variance. Current statistical fit is excellent (N=1.978, CHI2=2757.805, DF=710, CFI=.959, TLI=.95, RMSEA=.038, SRMR=.035). 76% of variance in team effectiveness is explained by the factors in this model. This model is published in a peer-reviewed academic journal, [Verwijs & Russo, 2023](https://doi.org/10.1145/3571849). The model may still be improved incrementally, but is mostly stable.
 
 ## Effective teams
 
