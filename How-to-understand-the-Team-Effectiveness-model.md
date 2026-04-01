@@ -18,6 +18,8 @@ What makes some teams more effective than others? With data from over 2.000 team
 
 The gray spheres in the model visualization represent the core factors. The score for each is calculated from the lower-order factors, which are represented as the white squares. For example, **Team Autonomy** is based on **Self-Management** and **Cross-Functionality**.
 
+Note that **Management Support** is measured a little differently than the other core factors, as explained [here](https://github.com/theliberators/columinity.docs/wiki/How-to-understand-the-Team-Effectiveness-model).
+
 ## Effects
 
 We also investigated how the core factors work together to determine how effective teams can be. For example, **Stakeholder Concern** and **Responsiveness** contribute directly to team effectiveness. But the effect of **Team Autonomy** is indirect. It encourages **Continuous Improvement** in teams, which in turn increases **Stakeholder Concern** and **Responsiveness**. **Management Support** boosts all core factors, but particularly **Team Autonomy**. These effects can guide our improvements.

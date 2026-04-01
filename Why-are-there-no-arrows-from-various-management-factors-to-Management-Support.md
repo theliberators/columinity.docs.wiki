@@ -1,1 +1,0 @@
-This is temporary. We originally measured management support with 3 questions that aimed to understand to what extent teams felt understood and supported by management. This is the score we still show under Management Support.

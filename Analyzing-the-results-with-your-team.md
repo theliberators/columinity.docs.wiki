@@ -172,6 +172,6 @@ Once you start accumulating more scans for your team, Columinity allows you to a
 
 ## Next steps
 
-- [Setting up a repeat survey for an existing team](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Setting up a repeat scan for an existing team](https://columinity.com/wiki/Setting-up-a-repeat-scan-for-an-existing-team)
 - [Subscribing to Columinity](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
 - [Managing many teams in the Teams Dashboard](https://columinity.com/wiki/Managing-teams-in-the-teams-dashboard)

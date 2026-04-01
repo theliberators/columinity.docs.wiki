@@ -8,6 +8,7 @@ The Columinity API offers [endpoints](https://externalapi.columinity.com/docs/) 
 - Add, update, delete and archive teams
 - Add, update, and delete coaches to/from Coaching Centers
 - Add, update, and delete users to/from Teams Dashboards
+- Retrieve actions / interventions created by teams in your organization(s)
 - Retrieve scores for factors from our various models for teams in your organization(s)
 - Export (.csv) reports also available in the app
 
@@ -230,7 +231,7 @@ Authorization: Bearer [access_token]
 If the operation succeeds, a 200/OK is returned with an empty body. A 400/BadRequest is returned with a description if an error occurs. This operation is performed asynchronously, as described under 'Creating a team'.
 
 ## Retrieving factor scores for a Teams Dashboard
-To load factor scores for sampling windows, you can q
+To load factor scores for sampling windows, you can query:
 
 ```
 POST /v1/factorscores/[organizationkey]/organization 
@@ -267,37 +268,44 @@ This returns the factor score for the selected factor ("Responsiveness") for the
                 {
                     "name": "Stakeholder",
                     "score": 46,
-                    "type": "Segment"
+                    "type": "Segment",
+                    "sampleSize": 10
                 },
                 {
                     "name": "TeamMember",
                     "score": 51,
-                    "type": "Segment"
+                    "type": "Segment",
+                    "sampleSize": 12
                 },
                 {
                     "name": "Anonymized",
                     "score": 46,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Columinity Fifth Team",
                     "score": 50,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Columinity Fourth Team",
                     "score": 58,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Columinity Second Team",
                     "score": 49,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 },
                 {
                     "name": "Demo Team for Columinity",
                     "score": 37,
-                    "type": "Team"
+                    "type": "Team",
+                    "sampleSize": 1
                 }
             ],
             "delta": {
@@ -353,6 +361,67 @@ Sep 2024-Dec 2024,Stakeholder Concern,Columinity Second Team,,47
 Sep 2024-Dec 2024,Stakeholder Concern,Demo Team for Columinity,,45
 ```
 
+
+## Retrieving actions from a Teams Dashboard
+To load the actions and interventions created by teams in a Teams Dashboard, you can query:
+
+```
+POST /v1/actions/[organizationkey]/organization 
+HTTP/1.1
+Host: localhost:8093
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer [access_token]
+
+{
+   "State": "Open"
+}
+```
+
+This returns a 200/OK with the relevant actions as JSON, for example:
+
+```
+{
+  "items": [
+    {
+      "publicKey": "k5Lpfvn5DDis9IUFJ5cBEYsJBz",
+      "description": "Call 3 stakeholders that youd expect to join every Sprint Review, but are never there. Ask them for 2 changes you can make to make it more useful to them.",
+      "url": "https://google.com",
+      "teamName": "Demo Team for Columinity",
+      "teamKey": "5e78b53a-7eca-49b7-8a11-41b16ad04839",
+      "due": "2025-04-13T00:00:00",
+      "created": "2024-01-25T16:22:12.802987",
+      "changed": "2025-06-06T08:35:11.120603",
+      "type": "InvolveOthers",
+      "owner": "Management",
+      "state": "Open",
+      "factorKeys": [
+        "87b104d2-b4c4-400b-a435-e37ba989ba19"
+      ]
+    },
+    {
+      "publicKey": "Kaj8455L3wTYXIrCCJmHdIA5oA",
+      "description": "Schedule your next Sprint Review to be at a place and time that suits your most important stakeholder, and go there with the whole team (or do it remotely).",
+      "url": "jira",
+      "teamName": "Demo Team for Columinity",
+      "teamKey": "5e78b53a-7eca-49b7-8a11-41b16ad04839",
+      "due": "2025-03-21T23:00:00",
+      "created": "2024-01-25T16:21:39.501304",
+      "changed": "2025-11-20T13:09:06.923095",
+      "type": "RunExperiment",
+      "owner": "ProductPerson",
+      "state": "Impeded",
+      "factorKeys": [
+        "87b104d2-b4c4-400b-a435-e37ba989ba19"
+      ]
+    }
+  ],
+  "pageSize": 25,
+  "page": 0,
+  "totalItems": 2
+}
+```
+
 Please consult our [endpoint documentation](https://externalapi.columinity.com/docs/index.html) to learn the available exports and filters.
 
 ## Other operations
@@ -374,7 +443,6 @@ The Columinity API follows the same approach for most other entities. Consult ou
 # Limitations 
 
 - Rate limits apply (typically 30 calls per minute). Please ensure your client can handle a 'TooManyRequests' response and pause operations for a minute.
-- This API is in beta. If you experience bugs or other issues, please let us know.
 - Use of the API is monitored. Abuse will result in a ban.
 - We don't return email addresses from the API to protect and prevent privacy and anonimity, also in case of breaches.
 

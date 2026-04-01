@@ -2,15 +2,15 @@ The tables below show how the questions in our questionnaires for team members, 
 
 ## License
 
-**Our questionnaires are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You can learn from them or develop and share derivatives, provided you share derivatives under the same BY-NC-SA 4.0 license and correctly attribute the source. Commercial use is not allowed without explicit written permission.**
+**The Agile Team Effectiveness and Teamwork Quality models and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by The Lucid Institute for Organizational Science (LIOS, CoC# 98537350), a non-profit that aims to advance the use of scientific insights in organizational change. The foundation permits us to use the models and scales in Columinity, provided they are attributed properly and we make anonymized and aggregated data available to the foundation for continued scientific research. Commercial use by others is not allowed without permission from the foundation.**
 
-## ⚠️ Caution: don't focus too much on individual questions ⚠️
+**The Agile Mindset Model and associated scales are licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) by Dr. Karen Eilers and Christiaan Verwijs. They permit us to use the model and scales in Columinity, provided they are attributed properly and we make anonymized and aggregated data available to them for continued scientific research. Commercial use by others is not allowed without permission from the foundation.**
 
-Sometimes, teams want to understand precisely how each question relates to each factor. However, we'd like to caution against such a detailed approach. It can easily make teams too preoccupied with the details to the detriment of the bigger picture. It's also important to note that while this survey is a validated way to assess teams with more objectivity, no survey can account for all possible scenarios, interpretations, and cultural contexts. Some questions will work well for some teams and not so well for others. We work hard to retain those questions that work best for most teams. If you obtain results for some factors that don't align with your shared experience as a team, acknowledge this and proceed to another factor. Otherwise, you can get bogged down in details that don't help you move forward either. Keep the eye on the bigger picture; is your team becoming more effective or less, and why?
+**Academics are explicitly encouraged to use the scales or derivatives for scientific research, provided they are properly attributed and made available under the same BY-NC-SA 4.0 license.**
 
 ## ⚠️ Caution: psychometric scales ⚠️
 
-It might be tempting to lift a few questions from this survey and use them in your internal surveys. This is very risky if you lack statistical skills and are unaware of how psychometric scales are developed, used, and validated. The sets of items we use to measure each topic are "Scales", and they are created through a rigorous iterative process of validation [as described here](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf). The essence of scales is that you are measuring underlying concepts with multiple questions, and use statistical techniques to calculate the "score" for that concept as well as test the reliability of your measurements.
+It may be tempting to take a few questions from this survey and use them in your own internal surveys. However, this is risky if you don’t have statistical expertise or an understanding of how psychometric scales are built and validated. Each group of questions we use to measure a topic is a scale, created through a careful, iterative validation process (as explained in [this article](https://medium.com/the-liberators/how-not-to-construct-a-proper-questionnaire-d9e17fa771bf). Scales work by measuring an underlying concept through multiple questions, then using statistical methods to calculate a score for that concept and check whether the measurement is reliable.
 
 ## Models
 
@@ -32,6 +32,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Your Team             |                                  | Iteration Length                 | How long is a typical iteration (i.e. sprint, timebox) for this team? |
 | Your Team             |                                  | Agile Framework                  | Which Agile methodology most closely describes how your team works? |
 | Your Team             |                                  | Type Of Product                  | Where are the people that this team works for - like users and customers - mostly based? |
+| Your Team             |                                  | AI Usage Frequency (beta)        | How often does your team typically use artificial intelligence (AI) as part of their work? |
 | Your Team             |                                  | Team Change                      | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
 | Your Organization     |                                  | Organisation Sector              | Which sector is this organisation mostly active in? |
 | Your Organization     |                                  | Organisation Size                | What is the size of this organisation? |
@@ -46,7 +47,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Continuous Improvement| Retrospective Quality            | SRPQ2                            | During retrospectives, this team openly talks about improvements. |
 | Continuous Improvement| Retrospective Quality            | SRPQ3                            | This team uses retrospectives to explore solutions for persistent challenges. |
 | Continuous Improvement| Learning Environment             | LE1                              | In and around this team, people are given time to support learning. |
-| Continuous Improvement| Learning Environment             | LE2                              | In and around this team, people are rewarded (i.e. compliments, appreciation, bonuses) for learning. |
+| Continuous Improvement| Learning Environment             | LE2                              | In and around this team, people are encouraged to learn (i.e. through compliments, appreciation and other encouragements). |
 | Continuous Improvement| Learning Environment             | LE3                              | In and around this team, people are encouraged to learn new skills, techniques or practices. |
 | Continuous Improvement| Learning Environment             | LE4                              | In and around this team, people see learning as a part of their work. |
 | Continuous Improvement| Psychological Safety             | PS1                              | In and around this team, people give open and honest feedback to each other. |
@@ -66,6 +67,11 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Responsiveness        | Release Frequency                | RF1                              | For this team, most iterations result in something (i.e. increment, feature, deliverable) that can be released to users. |
 | Responsiveness        | Release Frequency                | RF2                              | The majority of iterations of this team result in something (i.e. increment, feature, deliverable) that can be delivered to stakeholders. |
 | Responsiveness        | Release Frequency                | RF3                              | For most of its iterations, this team is able to deliver something new (i.e. increment, feature, deliverable) to stakeholders. |
+| Responsiveness        | AI Usage (beta)                | AI1                              | Our team uses artificial intelligence (AI) to deliver, deploy or release work more quickly |
+| Responsiveness        | AI Usage (beta)                | AI2                              | Our team uses artificial intelligence (AI) to identify areas of improvement for our team. |
+| Responsiveness        | AI Usage (beta)                | AI3                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
+| Responsiveness        | AI Usage (beta)                | AI4                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
+| Responsiveness        | AI Usage (beta)                | AI5                              | Management in my organization encourages the use of artificial intelligence (AI) in our daily work. |
 | Team Autonomy         | Self-Management                  | SM1                              | This team has control over the scheduling of teamwork. |
 | Team Autonomy         | Self-Management                  | SM2                              | This team is free to choose the method(s) to use in carrying out work. |
 | Team Autonomy         | Self-Management                  | SM3                              | This team is able to choose the way to go about its work. |
@@ -84,16 +90,12 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Stakeholder Concern   | Stakeholder Collaboration        | SC1                              | Members of this team frequently meet with users or customers of what this team creates. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC2                              | People from this team often invite or visit people that use what this team works on. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC3                              | People in this team closely collaborate with users, customers and other stakeholders. |
-| Stakeholder Concern   | Stakeholder Collaboration        | SC4                              | This team frequently runs experiments or workshops to discover how people (want to) use the product. |
 | Stakeholder Concern   | Stakeholder Collaboration        | SC5                              | This team frequently runs experiments or workshops to discover what stakeholders need. |
-| Management Support    | Management Support               | MS1                              | People in a management position generally understand why this team uses an Agile approach (i.e. Scrum, XP, LeSS). |
-| Management Support    | Management Support               | MS2                              | People in a management position help this team work with Agile (i.e. Scrum, XP, LeSS). |
-| Management Support    | Support for Stakeholder Concern  | SUPSC1                           | People in a management position actively support this team to work (more) closely with stakeholders. |
-| Management Support    | Support for Stakeholder Concern  | SUPSC2                           | People in a management position help this team to understand why our work is important. |
-| Management Support    | Support for Team Autonomy        | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
-| Management Support    | Support for Team Autonomy        | SUPTA2                           | People in a management position actively support this team to manage how we do our work. |
-| Management Support    | Support for Responsiveness       | SUPRES1                          | People in a management position do what they can to help this team to release more frequently. |
-| Management Support    | Support for Responsiveness       | SUPRES2                          | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
+| Management Support    | Support for Agility  | SUPSC1                           | People in a management position actively support this team to work (more) closely with stakeholders. |
+| Management Support    | Support for Agility  | SUPSC2                           | People in a management position help this team to understand why our work is important. |
+| Management Support    | Support for Agility       | SUPRES1                          | People in a management position do what they can to help this team to release more frequently. |
+| Management Support    | Support for Agility       | SUPRES2                          | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
+| Management Support    | Support for Continuous Improvement        | SUPTA1                           | People in a management position encourage this team to make our own choices rather than being told what to do. |
 | Management Support    | Support for Continuous Improvement | SUPCI1                        | People in a management position encourage this team to improve our processes, technologies and work methods. |
 | Management Support    | Support for Continuous Improvement | SUPCI2                        | People in a management position create an environment for this team to learn, experiment and improve. |
 | Outcomes              | Scrum Experience                 | Experience   | I consider this team to be very experienced with the work method they use (i.e. Scrum, Agile, Kanban). |
@@ -130,32 +132,13 @@ Learn more about this model and how to understand it [here](https://columinity.c
 
 | Core Factor        | Sub Factor                          | Question Name | Question Label                                                                 |
 |--------------------|--------------------------------------|---------------|--------------------------------------------------------------------------------|
-| Management Support | Management Support                   | BENF1         | Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies. |
-| Management Support | Management Support                   | BENF2         | Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies. |
-| Management Support | Management Support                   | BENF3         | Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product. |
-| Management Support | Management Support                   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
-| Management Support | Management Support                   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
-| Management Support | Management Support                   | SUPL1         | It is important for me to create a sense of community among employees.         |
-| Management Support | Management Support                   | SUPL2         | I spend time to form quality relationships with this team.                     |
-| Management Support | Management Support                   | SUPL3         | I frequently interact with this team to learn where they need my support.      |
-| Management Support | Management Support                   | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
-| Management Support | Management Support                   | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
-| Management Support | Management Support                   | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
-| Management Support | Management Support                   | SUPSC2L       | I make sure that this team knows why their work is important.                  |
-| Management Support | Management Support                   | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
-| Management Support | Management Support                   | SUPTA2L       | I actively support this team to manage how they do their work.                 |
 | Management Support | Supporting Leadership                | SUPL1         | It is important for me to create a sense of community among employees.         |
-| Management Support | Supporting Leadership                | SUPL2         | I spend time to form quality relationships with this team.                     |
 | Management Support | Supporting Leadership                | SUPL3         | I frequently interact with this team to learn where they need my support.      |
-| Management Support | Benefits Of Agile                    | BENF1         | Agile methodologies generally allow teams to deliver more value to stakeholders compared to plan-based methodologies. |
-| Management Support | Benefits Of Agile                    | BENF2         | Agile methodologies generally allow teams to adapt more quickly to changes compared to plan-based methodologies. |
-| Management Support | Benefits Of Agile                    | BENF3         | Compared to plan-based methodologies, Agile methodologies allow teams to reduce the risk of building the wrong product. |
-| Management Support | Support for Stakeholder Concern      | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
-| Management Support | Support for Stakeholder Concern      | SUPSC2L       | I make sure that this team knows why their work is important.                  |
-| Management Support | Support for Team Autonomy            | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
-| Management Support | Support for Team Autonomy            | SUPTA2L       | I actively support this team to manage how they do their work.                 |
-| Management Support | Support for Responsiveness           | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
-| Management Support | Support for Responsiveness           | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
+| Management Support | Support for Agility      | SUPSC1L       | I actively support this team to work (more) closely with stakeholders.         |
+| Management Support | Support for Agility            | SUPSC2L       | I make sure that this team knows why their work is important.                  |
+| Management Support | Support for Agility            | SUPRES1L      | I do what I can to help this team to release more frequently.                  |
+| Management Support | Support for Agility            | SUPRES2L      | I remove obstacles that make it hard for this team to release (more) frequently. |
+| Management Support | Support for Continuous Improvement   | SUPTA1L       | I encourage this team to make their own choices rather than being told what to do. |
 | Management Support | Support for Continuous Improvement   | SUPCI1L       | I encourage this team to improve their processes, technologies and work methods. |
 | Management Support | Support for Continuous Improvement   | SUPCI2L       | I create an environment for this team where they can learn, experiment and improve. |
 | You                |                                      | SupporterRole | What role best describes your supporting role towards this team?              |
@@ -193,16 +176,14 @@ Learn more about this model and how to understand it [here](https://columinity.c
 - Scale for "Refinement": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Release Frequency": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Stakeholders: Release Frequency": Verwijs, C., & Russo, D. (2024). Do Agile scaling approaches make a difference? an empirical comparison of team effectiveness across popular scaling approaches. Empirical Software Engineering, 29(4), 75.
+- Scale for "AI Usage": Verwijs, C., & Russo, D. (2025).
 
 #### Management Support
 
 - Scale for "Experienced Management Support": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
 - Scale for "Supporting Leadership": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Benefits of Agile": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Team Autonomy": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Stakeholder Concern": Verwijs (2024). Not yet published in a peer-reviewed study.
+- Scale for "Support for Agility": Verwijs (2024). Not yet published in a peer-reviewed study.
 - Scale for "Support for Continuous Improvement": Verwijs (2024). Not yet published in a peer-reviewed study.
-- Scale for "Support for Responsiveness": Verwijs (2024). Not yet published in a peer-reviewed study.
 
 #### Team Effectiveness
 
@@ -307,7 +288,6 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | Core Factor       | Sub Factor                 | Question Name | Question Label                                                                  |
 |-------------------|----------------------------|---------------|----------------------------------------------------------------------------------|
 | Support structures| Supporting Leadership      | SUPL1         | It is important for me to create a sense of community among employees.          |
-| Support structures| Supporting Leadership      | SUPL2         | I spend time to form quality relationships with this team.                      |
 | Support structures| Supporting Leadership      | SUPL3         | I frequently interact with this team to learn where they need my support.       |
 | Teaming Support   | Reteaming Support          | DYNAMICRETEAMINGSUPPORT1         | This organization invests in the formation of new teams (e.g. teambuilding, setting up work agreements). |
 | Teaming Support   | Reteaming Support          | DYNAMICRETEAMINGSUPPORT2         | Our organization trains people in skills that support teamwork (e.g. communication, conflict navigation, collaboration). |
@@ -371,6 +351,7 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Your team             |                                     | Team Stability               | In a normal situation, how often do new members join, or existing members leave, your current team? |
 | Your team             |                                     | Team Work Type               | What kind of work best describes what your team does most of the time?                          |
 | Your team             |                                     | Team Change                  | In the past 2 months, what changes in your team have impacted your team's ability to work together effectively? |
+| Your Team             |                                  | AI Usage Frequency (beta)        | How often does your team typically use artificial intelligence (AI) as part of their work? |
 | Your team             |                                     | Location                     | Where is this team based?                                                                        |
 | Your organization     |                                     | Organisation Sector          | Which sector is this organisation mostly active in?                                              |
 | Your organization     |                                     | Organisation Size            | What is the size of this organisation?                                                           |
@@ -399,6 +380,11 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Work design           | Value Focus                         | VF2                          | The work backlog for this team is prioritized with a longer-term strategy in mind.              |
 | Work design           | Value Focus                         | VF3                          | Our team's decisions about which work to prioritize are guided by a clear strategy or vision.   |
 | Work design           | Value Focus                         | VF4                          | This team has a clear strategy or vision for determining the value of potential work.           |
+| Work design | AI Usage (beta)                | AI1                              | Our team uses artificial intelligence (AI) to deliver, deploy or release work more quickly |
+| Work design| AI Usage (beta)                | AI2                              | Our team uses artificial intelligence (AI) to identify areas of improvement for our team. |
+| Work design| AI Usage (beta)                | AI3                              | Artificial intelligence (AI) has improved our ability to work together as a team. |
+| Work design| AI Usage (beta)                | AI4                              | The use of artificial intelligence (AI) allows our team to better focus on what is important to stakeholders. |
+| Work design| AI Usage (beta)                | AI5                              | Management in my organization encourages the use of 
 | Leadership            | Experienced management support      | MS1                          | People in a management position generally understand why this team uses an Agile approach (i.e. Scrum, XP, LeSS). |
 | Leadership            | Experienced management support      | MS2                          | People in a management position help this team work with Agile (i.e. Scrum, XP, LeSS).          |
 | Leadership            | Support for continuous improvement  | SUPCI1                       | People in a management position encourage this team to improve our processes, technologies and work methods. |
@@ -407,26 +393,27 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Leadership            | Support for responsiveness          | SUPRES2                      | People in a management position remove obstacles that make it harder for this team to release (more) frequently. |
 | Leadership            | Support for stakeholder collaboration | SUPSC1                    | People in a management position actively support this team to work (more) closely with stakeholders. |
 | Leadership            | Support for stakeholder collaboration | SUPSC2                    | People in a management position help this team to understand why our work is important.         |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION1          | It is important to our team that we involve customers from the start.                           |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION2          | Our team strives to understand what customers need by interacting with them directly.           |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION3          | Members in my team find it essential to interact with customers frequently.                     |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION4          | It is important for our team to evaluate our work with customers.                               |
-| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION5          | It is essential for our team to get frequent feedback from customers.                           |
-| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE1       | Our team prefers to address work problems openly.                                                |
-| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE2       | When our team encounters difficulties, we find it important to discuss solutions together.      |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION1          | It is important to our team that we involve internal or external customers from the start.                           |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION2          | Our team strives to understand what internal or external customers need by interacting with them directly.           |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION3          | Members in my team find it essential to interact with internal or external customers frequently.                     |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION4          | It is important for our team to evaluate our work with internal or external customers.                               |
+| Mindset               | Customer Co-creation                | CUSTOMERCOCREATION6          | In this team, we see feedback from internal / external customers as essential to be successful.                           |
 | Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE3       | Our team members like to share their thoughts when someone in the team seeks advice.            |
 | Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE4       | Members in our team find it valuable to ask each other for advice on work problems.             |
 | Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE5       | As a team, we like to seek input from each other when tackling complex issues.                  |
-| Mindset               | Learning Spirit                     | LEARNINGSPIRIT1              | Members of this team like to come up with new ideas to better complete our tasks.               |
-| Mindset               | Learning Spirit                     | LEARNINGSPIRIT2              | Our team sees the value in trying new approaches to learn from them.                            |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE6       | Our team actively build on each other’s suggestions when solving problems.                                                |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE7       | Our team encourages open dialogue rather than keeping ideas to ourselves.      |
+| Mindset               | Collaborative Exchange              | COLLABORATIVEEXCHANGE8       | In this team, we like to encourage each other to bring up work-related issues      |
 | Mindset               | Learning Spirit                     | LEARNINGSPIRIT3              | It is important to our team to learn lessons from new problems we face at work.                 |
 | Mindset               | Learning Spirit                     | LEARNINGSPIRIT4              | Members of this team like to explore new ways to better complete our work.                      |
 | Mindset               | Learning Spirit                     | LEARNINGSPIRIT5              | When our team runs into difficulties at work, we like to search for different ways to overcome them. |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT6              | Our team wants to reflect on past work to improve how we approach future tasks.               |
+| Mindset               | Learning Spirit                     | LEARNINGSPIRIT7              | Members of this team are open to insights from other areas (e.g. disciplines, domains, departments) to enhance our teamwork.                            |
 | Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE1       | We want to be accountable for the work we do as a team.                                          |
-| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE2       | Our team prefers to have the autonomy to contribute to decisions on how to proceed.             |
-| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE3       | Our team prefers to decide together how best to approach our work.                              |
 | Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE4       | It is important for our team to contribute to setting goals for the work we do.                 |
 | Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE5       | Our team likes to take initiative in organizing tasks and responsibilities.                     |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE6       | Members of our team want to take responsibility for maintaining high quality in our work.             |
+| Mindset               | Empowered Self-Guidance             | EMPOWEREDSELFGUIDANCE7       | Members of this team like to take initiative to solve problems without waiting to be told what to do.                              |
 | Outcomes              | Team Performance                    | TEAMPERFORMANCE1             | This team achieves its assigned performance goals.                                               |
 | Outcomes              | Team Performance                    | TEAMPERFORMANCE2             | This team produces quality work.                                                                |
 | Outcomes              | Team Performance                    | TEAMPERFORMANCE3             | This team is productive.                                                                        |
@@ -468,7 +455,6 @@ Learn more about this model and how to understand it [here](https://github.com/t
 | Leadership   | Support for stakeholder collaboration | SUPSC1L  | I actively support this team to work (more) closely with stakeholders.    |
 | Leadership   | Support for stakeholder collaboration | SUPSC2L  | I make sure that this team knows why their work is important.             |
 | Leadership   | Supporting leadership              | SUPL1     | It is important for me to create a sense of community among employees.    |
-| Leadership   | Supporting leadership              | SUPL2     | I spend time to form quality relationships with this team.                |
 | Leadership   | Supporting leadership              | SUPL3     | I frequently interact with this team to learn where they need my support. |
 | You          |                                   | SupporterRole  | What role best describes your supporting role towards this team?          |
 | You          |                                   | SpanOfControl  | How many teams are you supporting?                                        |
@@ -485,6 +471,7 @@ Learn more about this model and how to understand it [here](https://github.com/t
 - Scale for "Self-Management": Revalidated and adapted to Agile teams from Langfred (2005). Autonomy and performance in teams: The multilevel moderating effect of task interdependence. Journal of management 31.4 (2005): 513-529.
 - Scale for "Shared Goals": Revalidated and adapted to Agile teams from Van der Hoek, Groeneveld & Kuipers (2016). Goal setting in teams: Goal clarity and team performance in the public sector. Review of public personnel administration 38.4 (2018): 472-493.
 - Scale for "Value Focus": Verwijs, C., & Russo, D. (2023). A theory of scrum team effectiveness. ACM Transactions on Software Engineering and Methodology, 32(3), 1-51.
+- Scale for "AI Usage": Verwijs, C., & Russo, D. (2025).
 
 ### Leadership
 
