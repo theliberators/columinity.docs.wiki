@@ -79,6 +79,29 @@ You can reset MFA for a dashboard account:
 
 On the next login, the user must reconfigure Google Authenticator (or similar) to continue.
 
-## 5. Single sign-on (SSO) ("Enterprise"-plan)
+## 5. Single Sign-On (SSO) ("Enterprise"-plan)
 
-Single Sign-On (SSO) is a technology that allows users to access Columinity with their company accounts. This is more convenient and secure because companies can enforce their log-in policies and manage accounts centrally. Columinity supports Single Sign-On for commonly used technologies. SSO is only available as a paid add-on for users on the "Enterprise"-plan. If you want more information, please contact us at [info@columinity.com](mailto:info@columinity.com).
+Single Sign-On (SSO) is a technology that allows users to access Columinity with their company accounts. This is more convenient and secure because companies can enforce their log-in policies and manage accounts centrally. Columinity supports Single Sign-On for commonly used technologies, but only for customers on our "Enterprise" plan and with at least 25 teams.
+
+### Create a new user with Single Sign-On
+
+1. Click "Users".
+2. Click "New".
+3. Enter the user details. In the field "Account Type", choose "Single sign-on". If this option is grayed out, SSO is not available for your subscription.
+4. Click "Save". This creates the user and sends an invitation email to the specified e-mail address.
+5. If needed, you can re-send the invitation by choosing "(Re)enroll for SSO" in the action menu for the newly created user.
+6. You can monitor enrollment status with the key icon next to the username. If it is filled, SSO is enabled and the user is enrolled. It it is not filled, the user has not yet enrolled for SSO.
+
+<img width="695" height="769" alt="image" src="https://github.com/user-attachments/assets/7e694b36-67ae-4820-bc3a-3f62349ad26a" />
+
+When the user clicks "Activate account", they enter a wizard to connect their company account to the Columinity account with relevant permissions. To do so, the user has to log in with their company credentials in a secure dialog that runs on their company's infrastructure. If the credentials are correct, the company's identity server returns a confirmation and we link the Columinity account to that 
+
+<img width="1277" height="1163" alt="image" src="https://github.com/user-attachments/assets/a3b66083-a772-498a-9214-1602ad36cb09" />
+
+When the wizard completes, the user is returned to Columinity and logged in automatically.
+
+### How to enable Single Sign-On for existing users
+
+Existing users can be invited to enroll for Single Sign-On. To do this, click "(Re)enroll for SSO":
+
+<img width="1634" height="799" alt="image" src="https://github.com/user-attachments/assets/641d3633-ef28-4ac6-bce7-0452f01d3ebc" />
