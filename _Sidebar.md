@@ -26,6 +26,7 @@
 - [Managing coaches](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center)
 - [Apply custom branding](https://columinity.com/wiki/Apply-company-branding-to-columinity)
 - [Getting started with our API](https://columinity.com/wiki/Getting-Started-with-the-API)
+- [Single Sign-On (SSO)](https://columinity.com/wiki/Single-Sign‐On-(SSO)-for-Columinity)
 
 **Enduring change initiatives**
 - [Facilitation guide](https://scrumteamsurvey.org/scrumteamsurvey/assets/workshop.pdf)
