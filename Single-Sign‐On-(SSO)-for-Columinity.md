@@ -4,6 +4,7 @@ Single Sign-On (SSO) is a technology that allows users to access Columinity with
 Single Sign-On basically replaces our authentication process with yours. Typically, when a user logs in, we verify their username and password before they can continue. But with Single Sign-On, this verification process is performed by your company's Identity Provider (IdP). So when a user logs in to Columinity that belongs to your organization (based on their email domain), we basically go to your company's IdP and ask them "Do you know this user?". The IdP then asks the user to perform whatever authentication is needed by your organization. If this passes, the IdP returns a "Yes, we know this user as [someuniquecode]". Because [someuniquecode] is linked to a user account in Columinity, we can then safely assume is that user without performing authentication ourselves.
 
 Important to note:
+- The above is a simplified description. Strong cryptographic protocols are followed to ensure a safe login procedure.
 - Columinity never has access to your login information (password, hardware keys, MFA, etc).
 - If your company account is removed, you can no longer access Columinity.
 
