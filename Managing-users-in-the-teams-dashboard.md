@@ -92,9 +92,7 @@ Single Sign-On (SSO) is a technology that allows users to access Columinity with
 5. If needed, you can re-send the invitation by choosing "(Re)enroll for SSO" in the action menu for the newly created user.
 6. You can monitor enrollment status with the key icon next to the username. If it is filled, SSO is enabled and the user is enrolled. It it is not filled, the user has not yet enrolled for SSO.
 
-![image](https://github.com/user-attachments/assets/7e694b36-67ae-4820-bc3a-3f62349ad26a)
-
-When the user clicks "Activate account", they enter a wizard to connect their company account to the Columinity account with relevant permissions. To do so, the user has to log in with their company credentials in a secure dialog that runs on their company's infrastructure. If the credentials are correct, the company's identity server returns a confirmation and we link the Columinity account to that 
+When the user clicks "Activate account" in the amil, they enter a wizard to connect their company account to the Columinity account with relevant permissions. To do so, the user has to log in with their company credentials in a secure dialog that runs on their company's infrastructure. If the credentials are correct, the company's identity server returns a confirmation and we link the Columinity account to that 
 
 ![image](https://github.com/user-attachments/assets/a3b66083-a772-498a-9214-1602ad36cb09)
 
