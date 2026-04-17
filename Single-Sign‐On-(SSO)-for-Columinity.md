@@ -7,6 +7,7 @@ Important to note:
 - The above is a simplified description. Strong cryptographic protocols are followed to ensure a safe login procedure.
 - Columinity never has access to your login information (password, hardware keys, MFA, etc).
 - If your company account is removed, you can no longer access Columinity.
+- SSO has to be configured manually on both ends. It is not available automatically. Contact us to [learn more](mailto:info@columinity.com).
 
 ## Requirements
 Because Single Sign-On (SSO) requires manual configuration work on both our sides, we require a minimum scale:
