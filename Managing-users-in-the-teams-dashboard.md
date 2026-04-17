@@ -81,7 +81,7 @@ On the next login, the user must reconfigure Google Authenticator (or similar) t
 
 ## 5. Single Sign-On (SSO) ("Enterprise"-plan)
 
-Single Sign-On (SSO) is a technology that allows users to access Columinity with their company accounts. This is more convenient and secure because companies can enforce their log-in policies and manage accounts centrally. Columinity supports Single Sign-On for commonly used technologies, but only for customers on our "Enterprise" plan and with at least 25 teams.
+Single Sign-On (SSO) is a technology that allows users to access Columinity with their company accounts. This is more convenient and secure because companies can enforce their log-in policies and manage accounts centrally. Single Sign-On is available to customers on our Enterprise plan with at least 25 teams. More information is [available here](https://columinity.com/wiki/Single-Sign‐On-(SSO)-for-Columinity).
 
 ### Create a new user with Single Sign-On
 
