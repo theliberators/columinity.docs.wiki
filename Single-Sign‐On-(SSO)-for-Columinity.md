@@ -41,4 +41,4 @@ Supported, but not yet verified with customers:
 ## How to log in with SSO
 
 - Teams Dashboard: Learn how to invite existing users for SSO, and to create new users with SSO, [on this page](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard#5-single-sign-on-sso-enterprise-plan).
-- Coaching Center: Learn how to invite existing coaches for SSO, and to create new coaches with SSO, [on this page](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center).
+- Coaching Center: Learn how to invite existing coaches for SSO, and to create new coaches with SSO, [on this page](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center#5-single-sign-on-sso-enterprise-plan).
