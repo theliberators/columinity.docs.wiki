@@ -37,3 +37,8 @@ Supported, but not yet verified with customers:
 5. You provide us with a ClientID / Client Secret (in a secure manner, so not in plain-text email!)
 6. We test the connection together
 7. Once the tests complete, you can begin enabling SSO for existing user accounts and/or create new accounts.
+
+## How to log in with SSO
+
+- Teams Dashboard: Learn how to invite existing users for SSO, and to create new users with SSO, [on this page](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard#5-single-sign-on-sso-enterprise-plan).
+- Coaching Center: Learn how to invite existing coaches for SSO, and to create new coaches with SSO, [on this page](https://columinity.com/wiki/Managing-coaches-in-the-coaching-center).
