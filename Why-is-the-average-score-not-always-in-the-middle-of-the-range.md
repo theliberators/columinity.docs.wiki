@@ -1,4 +1,4 @@
-Teams with a subscription can see their team's range of scores in addition to the average result. This is useful for getting a sense of the distribution of scores. If the average score is 70 and the range falls between 65 and 75, the team has a high level of consensus. But if the range goes from 30 to 90 with the same average, it means that some people gave very low scores and others gave very high ones.
+Teams can see their team's range of scores in addition to the average result. This is useful for getting a sense of the distribution of scores. If the average score is 70 and the range falls between 65 and 75, the team has a high level of consensus. But if the range goes from 30 to 90 with the same average, it means that some people gave very low scores and others gave very high ones.
 
 An extreme example is shown below and is useful to explain why this happens. 
 
