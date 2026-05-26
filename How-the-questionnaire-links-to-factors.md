@@ -261,7 +261,7 @@ Learn more about this model and how to understand it [here](https://columinity.c
 | You               |                                    | Age Group                        | What is your age? (why we ask this)                                           |
 | You               |                                    | Role                             | What role best describes what you do in this team? (why we ask this)          |
 | Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING1                | Teams in our organization generally remain together for a year or more.       |
-| Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING2                | In our organizaton, teams change frequently.                                  |
+| Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING2                | In our organization, teams change frequently.                                  |
 | Control Variable  | Dynamic Reteaming                  | DYNAMICRETEAMING4                | The members of a team mostly remain with that team for a long time.           |
 
 ### Stakeholder Questionnaire
