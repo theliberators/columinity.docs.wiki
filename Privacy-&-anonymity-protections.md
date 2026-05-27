@@ -23,10 +23,10 @@ Columinity applies a privacy-first principle in its codebase. This means that pe
 
 Below are the rules we follow when purging data:
 
-- Expired subscriptions are removed after 31 days. This includes settings, associated resources and user accounts. Teams are reverted to the free plan, and normal anonymization policy applies there.
+- Expired subscriptions are removed after 31 days. This includes settings, associated resources and user accounts. Teams are reverted to the free plan.
 - Uncompleted surveys are removed after 14 days.
-- Email addresses (stored only in encrypted form) for surveys are removed after 4 months. This effectively means that they are fully anonymized.
-- Email addressed (stored only in encrypted form) for teams are removed after 12 months of inactivity (no new snapshots), unless a reminder is set for them in the future or when the team is part of a paid subscription.
+- For survey participants, email addresses (stored only in encrypted form) are removed after 4 months if they were provided.
+- For teams, email addresses (stored only in encrypted form) are removed after 6 months without new snapshots, unless a reminder is set for them in the future or when the team is part of a paid subscription.
 - Snapshot invites are removed after 6 months, regardless of whether or not someone is subscribed.
 
 ## Only participants can see their answers/factor scores
