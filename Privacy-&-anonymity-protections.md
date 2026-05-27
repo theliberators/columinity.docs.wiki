@@ -18,10 +18,18 @@ Columinity allows all participants to take a survey fully anonymously. We do not
 - Allowing a participant to come back and change their answers later.
 - When someone sends you an invite through Columinity to participate, we use the e-mail address as an additional way to determine if the invite is fulfilled.
 
-E-mail addresses are stored with strong encryption. We automatically remove them after six months of completion.
+## Conservative data retention and progressive purging of personal data
+Columinity applies a privacy-first principle in its codebase. This means that personal data - or most specifically an email address - is collected only when there is no viable user-friendly alternative and purged as soon as possible. Personal data is always stored in an encrypted form. This strategy protects your privacy and anonymity and also ensures that there is nothing of value to steal in the unlikely event of a security breach.
 
-## Only participants can see their answers/factor scores:
+Below are the rules we follow when purging data:
 
+- Expired subscriptions are removed after 31 days. This includes settings, associated resources and user accounts. Teams are reverted to the free plan, and normal anonymization policy applies there.
+- Uncompleted surveys are removed after 14 days.
+- Email addresses (stored only in encrypted form) for surveys are removed after 4 months. This effectively means that they are fully anonymized.
+- Email addressed (stored only in encrypted form) for teams are removed after 12 months of inactivity (no new snapshots), unless a reminder is set for them in the future or when the team is part of a paid subscription.
+- Snapshot invites are removed after 6 months, regardless of whether or not someone is subscribed.
+
+## Only participants can see their answers/factor scores
 As a rule, only the person who provides the answers can see them. We never share individual answers with teams, managers, clients, or customers. Any data we show in the Team Report, Teams Dashboard, or Coaching Center is based on aggregated data from teams. We also do not show personal average scores for factors (e.g., "Team Morale") to anyone who provided the answers.
 
 There are three notes about this:
@@ -51,3 +59,5 @@ When you choose to let us send invites, it is essential to note that we do not s
 
 ## Low-trust mode
 Finally, Columinity features a 'low-trust mode'. Teams can enable it when they have concerns about how the data might be used within the organization. Consult [this guide how to turn this on](https://columinity.com/wiki/Enabling-stronger-anonimity-protections-in-Columinity).
+
+
