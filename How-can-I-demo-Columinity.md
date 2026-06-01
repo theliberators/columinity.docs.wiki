@@ -6,7 +6,7 @@ The best way to experience what Columinity can do is by trying it. Browse to [qu
 ## Option 2: View a demo Team Report
 Visit one of the read-only demo team reports. Columinity provides scans based on different scientific models, each with its own demo report:
 
-- [Agile Team Effectiveness Scan](https://teamreport.columinity.com/snapshot/2V21XY7cDefzbWXNqJD3KgKefgJSDx8dFwk5H5FxYfMqJpemyt)
+- [Agile Team Effectiveness scan](https://teamreport.columinity.com/snapshot/2V21XY7cDefzbWXNqJD3KgKefgJSDx8dFwk5H5FxYfMqJpemyt)
 - [Teaming Success scan](https://teamreport.columinity.com/snapshot/fN5URj3RhZj1RvwbEQV3NKUxR2ajPG5ZtrDUFypPPbGu7HRKQE)
 - [Agile Mindset scan](https://teamreport.columinity.com/snapshot/bYG5pPSc0MUYgPqXHHHMCTEqQ6SnkivgnH0ceDJn8btgVqryix)
 
