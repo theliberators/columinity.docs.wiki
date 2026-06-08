@@ -15,7 +15,7 @@ Prepare by answering the following questions, ideally with your team:
 - When will the results be **interpreted and discussed** together? Teams understandably resent scans because they rarely see any results or feedback at all. Columinity is very different because it shares results and feedback with teams directly. Its good to emphasize this.
 - Some of the questions in the team scans use terms that may need to clarified to avoid confusion, particularly:
   - “**Stakeholders**”: Stakeholders are the people that a team delivers outcomes to, like users, customers or internal stakeholders. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
-  - “**Management**”: Management are the people who manage this team and what it works on. It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
+  - “**Supporters**”: Supporters are the people who support this team and what it works on. These are typically people in a management position, but it can also be external team coaches (that are not team members). It helps to clarify what roles or groups of people this entails. Don’t use person names, as we’re not evaluating individuals.
   - To catch terms that might be too unclear, you could consider doing a test run first.
 
 Before sending any invitations to scans, we recommend to fill in [the canvas](https://cdn.columinity.com/cdn/assets/posters/kickoff.png) below together:
