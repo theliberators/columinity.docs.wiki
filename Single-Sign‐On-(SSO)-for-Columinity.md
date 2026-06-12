@@ -38,6 +38,11 @@ Supported, but not yet verified with customers:
 6. We test the connection together
 7. Once the tests complete, you can begin enabling SSO for existing user accounts and/or create new accounts.
 
+### For EntraID / Azure
+
+1. We need the scopes "openid email profile User.Read".
+2. We do not use any role information in the session. Roles are exclusively managed in Columinity.
+
 ## How to log in with SSO
 
 - Teams Dashboard: Learn how to invite existing users for SSO, and to create new users with SSO, [on this page](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard#5-single-sign-on-sso-enterprise-plan).
