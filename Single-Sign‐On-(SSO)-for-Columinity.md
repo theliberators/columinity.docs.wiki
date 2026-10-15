@@ -14,7 +14,6 @@ Because Single Sign-On (SSO) requires manual configuration work on both our side
 
 - Annual enterprise plan
 - A minimum of 15 teams
-- For client authentication, we support "JWT signed with private key" (most secure) or "Client secret" (less secure), depending on what your infrastructure can support
 
 ## Supported platforms
 Verified with customers:
@@ -29,15 +28,24 @@ Supported, but not yet verified with customers:
 - OAuth v2
 - GitHub / GitLab
 
+Supported client authentication mechanisms:
+
+- *JWT signed with private key* (most secure). We provide you a URL with a public key we control, which allows your SSO provider to verify origin.
+- *JWT signed with client secret*. You create a clientID/secret pair and provide it to us. Our SSO provider encodes messages with the secret, so that your provider can verify origin.
+- *Client secret sent in the request body*. You create a clientID/secret pair and provide it to us. Our SSO provider adds the secret to messages so that your provider can verify origin.
+- *Client secret sent as HTTP Basic Authentication*. You create a clientID/secret pair and provide it to us. Our SSO provider adds the secret to messages so that your provider can verify origin.
+
+The first option is the most secure as we don't need to receive any secret from your side. However, not all platforms support this.
+
 ## Implementation steps
 
 1. We create an Identity Provider integration for your required integration
 2. You receive a redirect URL from us
 3. You create an integration on your end, using our redirect URL.
-4. You provide the domain names for which users should log in with your SSO Provider (typically @yourcompany.com).
-5. You provide us with a ClientID / Client Secret (in a secure manner, so not in plain-text email!) OR we use JWT signing with a private key, with the public key exposed on a public endpoint on our end.
+4. You provide the domain names for which users should log in with your SSO Provider (typically @yourcompany.com). This allows user that try to log in with a @yourcompany.com account to redirect to your SSO provider automatically.
+5. You provide us with a ClientID / Client Secret (in a secure manner, so not in plain-text email!) OR we use JWT signing with a private key, with a public key we control on our end (we provide you the URL for this public key).
 6. We test the connection together
-7. Once the tests complete, you can begin enabling SSO for existing user accounts and/or create new accounts.
+7. Once the tests complete, you can begin enabling SSO for existing user accounts and/or create new accounts. 
 
 ### For EntraID / Azure
 
