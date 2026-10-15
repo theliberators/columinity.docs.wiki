@@ -35,7 +35,7 @@ Supported, but not yet verified with customers:
 2. You receive a redirect URL from us
 3. You create an integration on your end, using our redirect URL.
 4. You provide the domain names for which users should log in with your SSO Provider (typically @yourcompany.com).
-5. You provide us with a ClientID / Client Secret (in a secure manner, so not in plain-text email!)
+5. You provide us with a ClientID / Client Secret (in a secure manner, so not in plain-text email!) OR we use JWT signing with a private key, with the public key exposed on a public endpoint on our end.
 6. We test the connection together
 7. Once the tests complete, you can begin enabling SSO for existing user accounts and/or create new accounts.
 
