@@ -13,7 +13,8 @@ Important to note:
 Because Single Sign-On (SSO) requires manual configuration work on both our sides, we require a minimum scale:
 
 - Annual enterprise plan
-- A minimum of 25 teams
+- A minimum of 15 teams
+- For client authentication, we support "JWT signed with private key" (most secure) or "Client secret" (less secure), depending on what your infrastructure can support
 
 ## Supported platforms
 Verified with customers:
