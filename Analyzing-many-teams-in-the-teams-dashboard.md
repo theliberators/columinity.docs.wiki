@@ -151,6 +151,33 @@ Once you start accumulating scans for your teams, Columinity allows you to analy
 
 ![image](https://github.com/user-attachments/assets/ae7bf7af-93ea-4830-a1ff-ef4fd01a75ac)
 
+## 11. Advanced: Inviting stakeholders or supporters once, and use their results for multiple teams
+Sometimes, different teams work for the same stakeholders or receive support from the same supporters. If those teams all invite their stakeholders and/or supporters, it may lead to many similar surveys being sent to the same people. We still recommend this approach as each team is unique and deserves unique feedback. If feedback is provided to a group of teams rather than individual teams, it can lead to diffusion of responsibility. 
+
+However, Columinity provides the "Merging"-feature for those scenarios where stakeholders or supporters are unable to distinguish between teams. This allows you to set up dedicated teams for stakeholders and/or supporters, invite them for a survey, and the merge their results into snapshots from other teams. 
+
+Let us assume you have a group of stakeholders called "Product A Stakeholders" and "Team A", "Team B" and "Team C" that work for these stakeholders. You can set up the merging as follows:
+
+1. Click "Teams"
+2. Create a dedicated team for stakeholders called "Product A Stakeholders".
+3. Set up a snapshot for this team as described in [Step 8](#8-managing-the-team-scans-and-inviting-participants), just as you normally would, and distribute only the stakeholder survey.
+4. Find "Team A" in the Team Dashboard, and click "Edit". Under "Advanced options" and "Merge results ...", add "Stakeholder Team" (see below).
+5. Click "Save".
+6. Repeat for "Team B" and "Team C".
+
+<img width="1623" height="386" alt="image" src="https://github.com/user-attachments/assets/0a35c71e-b88e-46eb-b1c5-905e16559017" />
+
+What this does:
+
+- For any team report of "Team A", "Team B" or "Team C", Columinity also includes all participants from the most recent snapshot for "Stakeholder Team" in the analysis. Only snapshots that happened in *the 12 months before the snapshot date* of this Team Report, and *up to 1 month after this date*, are included. Practically, this means that if start a snapshot for "Team A", you have one month to also start a snapshot for "Stakeholder Team" if you want to be able to include their results in the team report for "Team A".
+- The merge feature does not apply to results in the Teams Dashboard. This is because the aggregation we do here normally already includes the stakeholders from "Stakeholder Team" if the results for "Team A", "Team B", "Team C" (and other teams) are shown. It also avoids that the results become highly biased because the same set of stakeholder responses are included in the results of "Team A", "Team B" and "Team C".
+
+There are some caveats for this feature:
+
+- Any dedicated teams you create for stakeholders and/or supporters count toward your subscription volume.
+- As described above, using the merge feature can result in score differences between the Team Report and those reported for a team in the Teams Dashboard for topics related to stakeholders and/or supporters.
+- It is technically possible to merge results from more teams into another team. However, this can get very complicated so we do not recommend it.
+
 ## Next steps
 
 - [Managing users in the Teams Dashboard](https://columinity.com/wiki/Managing-users-in-the-teams-dashboard)
