@@ -165,7 +165,7 @@ Let us assume you have a group of stakeholders called "Product A Stakeholders" a
 5. Click "Save".
 6. Repeat for "Team B" and "Team C".
 
-<img width="1623" height="386" alt="image" src="https://github.com/user-attachments/assets/0a35c71e-b88e-46eb-b1c5-905e16559017" />
+<img alt="image" src="https://github.com/user-attachments/assets/0a35c71e-b88e-46eb-b1c5-905e16559017" />
 
 What this does:
 
