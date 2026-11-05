@@ -20,7 +20,7 @@ This step-by-step guide explains how to set up a repeat survey (or a new "snapsh
 
 ## 2. Review information about your team
 
-1. Review the information about your team and update if something has changed. Consult the [guide to create a new team](https://columinity.com/wiki/Setting-up-a-survey-for-a-new-team#2-about-your-team) to learn what the fields are for.
+1. Review the information about your team and update if something has changed. Consult the [guide to create a new team](https://columinity.com/wiki/Setting-up-a-scan-for-a-new-team#5-select-topics) to learn what the fields are for.
 2. Click "Next" if you are ready.
 
 ![image](https://github.com/user-attachments/assets/2a359399-4b05-403b-ab64-3557c1213a62)
