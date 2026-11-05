@@ -160,7 +160,7 @@ Let us assume you have a group of stakeholders called "Product A Stakeholders" a
 
 1. Click "Teams"
 2. Create a dedicated team for stakeholders called "Product A Stakeholders".
-3. Set up a snapshot for this team as described in [Step 8](#8-managing-the-team-scans-and-inviting-participants), just as you normally would, and distribute only the stakeholder survey.
+3. Set up a snapshot for this team as described in Step 8, just as you normally would, and distribute only the stakeholder survey.
 4. Find "Team A" in the Team Dashboard, and click "Edit". Under "Advanced options" and "Merge results ...", add "Stakeholder Team" (see below).
 5. Click "Save".
 6. Repeat for "Team B" and "Team C".
