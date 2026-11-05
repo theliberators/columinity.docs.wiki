@@ -9,7 +9,7 @@
 
 - [Setting up a survey for a new team](https://columinity.com/wiki/Setting-up-a-scan-for-a-new-team)
 - [Analyzing results in the Team Report](https://columinity.com/wiki/Analyzing-the-results-with-your-team)
-- [Setting up a repeat survey for your team](https://columinity.com/wiki/Setting-up-a-repeat-survey-for-an-existing-team)
+- [Setting up a repeat survey for your team](https://columinity.com/wiki/Setting-up-a-repeat-scan-for-an-existing-team)
 - [Subscribing to Columinity](https://columinity.com/wiki/Subscribing-to-Columinity-and-managing-the-subscription)
 - [Enabling stronger anonymity protections](https://columinity.com/wiki/Enabling-stronger-anonimity-protections-in-Columinity)
 
