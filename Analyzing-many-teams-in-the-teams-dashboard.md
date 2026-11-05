@@ -167,10 +167,10 @@ Let us assume you have a group of stakeholders called "Product A Stakeholders" a
 
 <img alt="image" src="https://github.com/user-attachments/assets/0a35c71e-b88e-46eb-b1c5-905e16559017" />
 
-What this does:
+You can apply the same principle to a "Supporter Team". What this feature does under the hood:
 
 - For any team report of "Team A", "Team B" or "Team C", Columinity also includes all participants from the most recent snapshot for "Stakeholder Team" in the analysis. Only snapshots that happened in *the 12 months before the snapshot date* of this Team Report, and *up to 1 month after this date*, are included. Practically, this means that if start a snapshot for "Team A", you have one month to also start a snapshot for "Stakeholder Team" if you want to be able to include their results in the team report for "Team A".
-- The merge feature does not apply to results in the Teams Dashboard. This is because the aggregation we do here normally already includes the stakeholders from "Stakeholder Team" if the results for "Team A", "Team B", "Team C" (and other teams) are shown. It also avoids that the results become highly biased because the same set of stakeholder responses are included in the results of "Team A", "Team B" and "Team C".
+- The merge feature does not apply to results in the Teams Dashboard. This is because the aggregation we do here already includes the stakeholders from "Stakeholder Team" unless a filter is used that doesn't include that team. It also avoids that the results become inflated because the same set of stakeholder responses are included in the results of "Team A", "Team B" and "Team C".
 
 There are some caveats for this feature:
 
