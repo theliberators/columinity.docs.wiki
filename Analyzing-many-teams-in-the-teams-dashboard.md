@@ -151,7 +151,7 @@ Once you start accumulating scans for your teams, Columinity allows you to analy
 
 ![image](https://github.com/user-attachments/assets/ae7bf7af-93ea-4830-a1ff-ef4fd01a75ac)
 
-## 11. Advanced: Inviting stakeholders or supporters once, and use their results for multiple teams
+## 11. Inviting stakeholders or supporters once, and use their results for multiple teams
 Sometimes, different teams work for the same stakeholders or receive support from the same supporters. If those teams all invite their stakeholders and/or supporters, it may lead to many similar surveys being sent to the same people. We still recommend this approach as each team is unique and deserves unique feedback. If feedback is provided to a group of teams rather than individual teams, it can lead to diffusion of responsibility. 
 
 However, Columinity provides the "Merging"-feature for those scenarios where stakeholders or supporters are unable to distinguish between teams. This allows you to set up dedicated teams for stakeholders and/or supporters, invite them for a survey, and the merge their results into snapshots from other teams. 
